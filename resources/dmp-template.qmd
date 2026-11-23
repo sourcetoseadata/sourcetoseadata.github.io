@@ -1,0 +1,165 @@
+---
+title: "Data management plan template for BC health research"
+subtitle: "A plain-language template, with guidance and example wording"
+author: "Emma Branch, Source to Sea Data"
+date: 2026-11-23
+date-format: "D MMMM YYYY"
+format:
+  html:
+    toc: true
+    toc-title: "Sections"
+    toc-location: right
+    body-classes: s2s-doc
+  docx:
+    toc: false
+format-links: false
+license: "CC BY"
+---
+
+```{=html}
+<div class="s2s-dl">
+  <a class="s2s-btn sun" href="dmp-template.docx">Download the Word version</a>
+  <a class="s2s-btn" href="../resources.qmd">All resources</a>
+</div>
+```
+
+::: {.s2s-note}
+**Before you start.** This template is a starting point, not legal, privacy, or ethics advice. Funders, institutions, and ethics boards each have their own requirements, so check yours. Shared under CC BY 4.0: use and adapt it freely, with credit to Source to Sea Data.
+:::
+
+## How to use this template
+
+A data management plan (DMP) explains how you'll collect, look after, protect, and eventually share or dispose of your research data. In Canada, some funding opportunities from CIHR, NSERC, and SSHRC ask for one with your application, under the Tri-Agency Research Data Management Policy. Check the funding opportunity itself to see whether yours does. CIHR is still adding DMP requirements to individual funding opportunities, so check ResearchNet too.
+
+Many institutions ask you to write your DMP in the DMP Assistant, the free national tool run by the Digital Research Alliance of Canada, and some have their own templates in it. UBC, for example, has a short pre-funding template for grant applications and a fuller one for after funding is awarded. You can use this template to draft your answers in plain language first, then paste them in.
+
+For each section you'll find:
+
+- **What reviewers want to know**, in a sentence or two
+- **Things to decide** before you write
+- **Example wording** for a fictional study, with [square brackets] where your details go
+
+Delete the guidance as you go, and keep your answers short and specific. A good DMP is usually a few pages, not a few dozen.
+
+The example study throughout is fictional: a three-year cohort study of [topic] in pregnant people in BC, collecting survey data in REDCap and linking it to provincial administrative health data.
+
+## 1. Project and data overview
+
+**What reviewers want to know:** what data you'll use or create, roughly how much, and what form it takes.
+
+**Things to decide**
+
+- Which data you'll collect yourself, and which already exist
+- File types and approximate sizes
+- Whether any data could identify a person
+
+**Example wording**
+
+> This project will collect new survey data from approximately [number] participants using REDCap, and will link these to existing provincial administrative health data. Survey data will be stored as REDCap projects and exported as CSV files. Analysis code will be written in R. The total size of the data is expected to be under [size]. Survey data will include direct identifiers, which will be stored separately from study data as described in section 4.
+
+## 2. Data collection and documentation
+
+**What reviewers want to know:** how you'll collect data consistently, and how someone else could understand it later.
+
+**Things to decide**
+
+- Collection tools (REDCap, paper forms, instruments, interviews)
+- Naming conventions for files and variables
+- What documentation you'll keep: a data dictionary, a codebook, a README, version notes
+
+**Example wording**
+
+> Survey data will be collected in a REDCap project with field validation and required fields to reduce errors. Variables will follow a documented naming convention, and the REDCap data dictionary will serve as the codebook. Each data release will be versioned and described in a README file recording its date, source, and any changes. All data cleaning and analysis will be done in scripted code, so every step can be reviewed and rerun.
+
+## 3. Storage and backup
+
+**What reviewers want to know:** where the data will live during the project, who can get to it, and what happens if something fails.
+
+**Things to decide**
+
+- Where active data will be stored: an institutional server, REDCap, or a secure research environment
+- How it's backed up, and how often
+- Who has access, and how access is removed when people leave
+
+**Example wording**
+
+> Active data will be stored on [institution]'s secure research servers, which are backed up [daily] by [IT service]. REDCap is hosted by [institution] within Canada. Access will be limited to named members of the research team, managed through institutional accounts, and reviewed every [six months]. No study data will be stored on personal devices or personal cloud accounts.
+
+## 4. Privacy, ethics, and security
+
+**What reviewers want to know:** how you'll protect participants' privacy, and that you have the right approvals.
+
+**Things to decide**
+
+- Which ethics board will review the study, and whether a privacy impact assessment is needed
+- Which privacy law applies. In BC, public bodies such as health authorities and universities usually fall under the *Freedom of Information and Protection of Privacy Act*, and private organisations under the *Personal Information Protection Act*. Your privacy office can confirm which applies.
+- How you'll separate identifiers from study data, and who holds the linking key
+- Whether linked or administrative data must stay in a secure research environment
+
+**Example wording**
+
+> The study will be reviewed by [research ethics board] and a privacy impact assessment will be completed with [institution]'s privacy office before data collection begins. Direct identifiers will be stored in a separate, access-restricted REDCap instrument and replaced with study IDs in all analysis files. The linking key will be held by [role] only. Linked administrative data will be analysed only within [secure research environment] and will not be downloaded; only aggregate results that meet its disclosure rules will be released.
+
+## 5. Indigenous data
+
+**What reviewers want to know:** whether the project involves data about First Nations, Métis, or Inuit people or communities, and how their rights over that data will be respected.
+
+**Things to decide**
+
+- Whether the project involves Indigenous data at all, including through linked administrative data
+- Who should be involved, and when, before the project starts
+- Whether data governance or sharing agreements with communities or organisations are needed
+
+Indigenous communities and organisations are the authorities on their own data. The First Nations principles of OCAP® (ownership, control, access, and possession) are explained by the First Nations Information Governance Centre (FNIGC), and Métis and Inuit organisations have their own approaches. Raise this early: the Tri-Agency policy also requires DMPs for research by and with First Nations, Métis, and Inuit communities to be co-developed with them. Follow the guidance of the communities involved rather than any template, including this one.
+
+**Example wording**
+
+> The study will include data about First Nations, Métis, and Inuit participants through [source]. Before data collection, the team will engage with [organisations or communities] to agree how these data are governed, analysed, and reported, and will follow the principles they identify, including OCAP® where it applies. Any results specific to Indigenous participants will be shared with [organisations or communities] before publication.
+
+## 6. Sharing, retention, and disposal
+
+**What reviewers want to know:** what you'll keep, for how long, what you'll share, and how you'll dispose of the rest.
+
+**Things to decide**
+
+- How long data must be kept under your institution's and ethics board's rules
+- What can be shared, and how: open data, data available on request, or code only
+- Where you'd deposit anything shareable, such as an institutional repository, Borealis, or the Federated Research Data Repository (FRDR)
+- How data will be securely destroyed at the end
+- Whether your funder asks you to deposit data. The Tri-Agency policy plans to require depositing the data that supports publications, but this isn't in force yet, so check what your funding opportunity asks for.
+
+**Example wording**
+
+> Study data will be retained for [number] years after the last publication, as required by [institution or ethics board], and then securely destroyed by [method], with destruction recorded. Because the data include health information, individual-level data will not be shared openly. Analysis code and a data dictionary will be deposited in [repository] at publication, with a description of how qualified researchers can request access through [route].
+
+## 7. Responsibilities and resources
+
+**What reviewers want to know:** who's in charge of the data, and whether you've budgeted for looking after it.
+
+**Things to decide**
+
+- Who is responsible for the DMP and for each part of it
+- What happens to the data if a key person leaves
+- Costs: storage, REDCap, secure environment fees, data access fees, and staff time
+
+**Example wording**
+
+> The principal investigator is responsible for this plan and will review it [annually]. The study data manager will maintain documentation and access lists. If team members leave, their access will be removed and their responsibilities reassigned. The budget includes [amount] for secure research environment fees and data access costs, and [amount] of data manager time.
+
+## Checklist before you submit
+
+- Every [square bracket] is filled in or deleted
+- The plan matches your ethics application and privacy impact assessment
+- Storage locations, retention periods, and repositories are real and confirmed
+- Indigenous data governance has been discussed with the right people, if it applies
+- Someone outside the project has read it and understood it
+
+---
+
+::: {.content-visible when-format="html"}
+*Template by Source to Sea Data, shared under CC BY 4.0. Need this done for your project? The [DMP review or write](../services.qmd#data-plans) package starts at $750.*
+:::
+
+::: {.content-visible unless-format="html"}
+*Template by Source to Sea Data, shared under CC BY 4.0.*
+:::

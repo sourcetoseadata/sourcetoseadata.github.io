@@ -65,14 +65,14 @@ Work I've done for others stays confidential, so these are personal projects bui
   </div>
   <div class="s2s-card big s2s-proj s2s-exp stipple">
     <div class="s2s-proj-top"><span class="s2s-sticker">Professional experience</span><span class="s2s-icon"><img src="assets/motifs/sparkle.svg" alt=""></span></div>
-    <h2 class="s2s-proj-title">Ten years on real projects</h2>
+    <h2 class="s2s-proj-title">Ten years in health research data</h2>
     <ul>
       <li>Running a provincial perinatal registry's research data access</li>
       <li>Building REDCap databases for multi-site studies</li>
       <li>Setting up hospital infection surveillance</li>
     </ul>
     <p>The details stay confidential, but I'm happy to talk about how I'd approach yours.</p>
-    <a class="s2s-exp-link" href="contact.qmd">Get in touch</a>
+    <a class="s2s-exp-link" href="about.qmd">How I work</a>
   </div>
 </div>
 <p class="mono" style="font-size:0.85rem;color:#5A544A;margin:1.5rem 0 0">These projects aren't affiliated with or endorsed by the organisations whose data they use.</p>

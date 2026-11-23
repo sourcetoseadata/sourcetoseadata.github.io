@@ -1,10 +1,136 @@
 [
   {
-    "objectID": "privacy.html",
-    "href": "privacy.html",
-    "title": "Privacy",
+    "objectID": "resources/dmp-template.html",
+    "href": "resources/dmp-template.html",
+    "title": "Data management plan template for BC health research",
     "section": "",
-    "text": "Placeholder: this page arrives in Step 11."
+    "text": "Download the Word version\n  All resources"
+  },
+  {
+    "objectID": "resources/dmp-template.html#how-to-use-this-template",
+    "href": "resources/dmp-template.html#how-to-use-this-template",
+    "title": "Data management plan template for BC health research",
+    "section": "How to use this template",
+    "text": "How to use this template\nA data management plan (DMP) explains how you’ll collect, look after, protect, and eventually share or dispose of your research data. In Canada, some funding opportunities from CIHR, NSERC, and SSHRC ask for one with your application, under the Tri-Agency Research Data Management Policy. Check the funding opportunity itself to see whether yours does. CIHR is still adding DMP requirements to individual funding opportunities, so check ResearchNet too.\nMany institutions ask you to write your DMP in the DMP Assistant, the free national tool run by the Digital Research Alliance of Canada, and some have their own templates in it. UBC, for example, has a short pre-funding template for grant applications and a fuller one for after funding is awarded. You can use this template to draft your answers in plain language first, then paste them in.\nFor each section you’ll find:\n\nWhat reviewers want to know, in a sentence or two\nThings to decide before you write\nExample wording for a fictional study, with [square brackets] where your details go\n\nDelete the guidance as you go, and keep your answers short and specific. A good DMP is usually a few pages, not a few dozen.\nThe example study throughout is fictional: a three-year cohort study of [topic] in pregnant people in BC, collecting survey data in REDCap and linking it to provincial administrative health data."
+  },
+  {
+    "objectID": "resources/dmp-template.html#project-and-data-overview",
+    "href": "resources/dmp-template.html#project-and-data-overview",
+    "title": "Data management plan template for BC health research",
+    "section": "1. Project and data overview",
+    "text": "1. Project and data overview\nWhat reviewers want to know: what data you’ll use or create, roughly how much, and what form it takes.\nThings to decide\n\nWhich data you’ll collect yourself, and which already exist\nFile types and approximate sizes\nWhether any data could identify a person\n\nExample wording\n\nThis project will collect new survey data from approximately [number] participants using REDCap, and will link these to existing provincial administrative health data. Survey data will be stored as REDCap projects and exported as CSV files. Analysis code will be written in R. The total size of the data is expected to be under [size]. Survey data will include direct identifiers, which will be stored separately from study data as described in section 4."
+  },
+  {
+    "objectID": "resources/dmp-template.html#data-collection-and-documentation",
+    "href": "resources/dmp-template.html#data-collection-and-documentation",
+    "title": "Data management plan template for BC health research",
+    "section": "2. Data collection and documentation",
+    "text": "2. Data collection and documentation\nWhat reviewers want to know: how you’ll collect data consistently, and how someone else could understand it later.\nThings to decide\n\nCollection tools (REDCap, paper forms, instruments, interviews)\nNaming conventions for files and variables\nWhat documentation you’ll keep: a data dictionary, a codebook, a README, version notes\n\nExample wording\n\nSurvey data will be collected in a REDCap project with field validation and required fields to reduce errors. Variables will follow a documented naming convention, and the REDCap data dictionary will serve as the codebook. Each data release will be versioned and described in a README file recording its date, source, and any changes. All data cleaning and analysis will be done in scripted code, so every step can be reviewed and rerun."
+  },
+  {
+    "objectID": "resources/dmp-template.html#storage-and-backup",
+    "href": "resources/dmp-template.html#storage-and-backup",
+    "title": "Data management plan template for BC health research",
+    "section": "3. Storage and backup",
+    "text": "3. Storage and backup\nWhat reviewers want to know: where the data will live during the project, who can get to it, and what happens if something fails.\nThings to decide\n\nWhere active data will be stored: an institutional server, REDCap, or a secure research environment\nHow it’s backed up, and how often\nWho has access, and how access is removed when people leave\n\nExample wording\n\nActive data will be stored on [institution]’s secure research servers, which are backed up [daily] by [IT service]. REDCap is hosted by [institution] within Canada. Access will be limited to named members of the research team, managed through institutional accounts, and reviewed every [six months]. No study data will be stored on personal devices or personal cloud accounts."
+  },
+  {
+    "objectID": "resources/dmp-template.html#privacy-ethics-and-security",
+    "href": "resources/dmp-template.html#privacy-ethics-and-security",
+    "title": "Data management plan template for BC health research",
+    "section": "4. Privacy, ethics, and security",
+    "text": "4. Privacy, ethics, and security\nWhat reviewers want to know: how you’ll protect participants’ privacy, and that you have the right approvals.\nThings to decide\n\nWhich ethics board will review the study, and whether a privacy impact assessment is needed\nWhich privacy law applies. In BC, public bodies such as health authorities and universities usually fall under the Freedom of Information and Protection of Privacy Act, and private organisations under the Personal Information Protection Act. Your privacy office can confirm which applies.\nHow you’ll separate identifiers from study data, and who holds the linking key\nWhether linked or administrative data must stay in a secure research environment\n\nExample wording\n\nThe study will be reviewed by [research ethics board] and a privacy impact assessment will be completed with [institution]’s privacy office before data collection begins. Direct identifiers will be stored in a separate, access-restricted REDCap instrument and replaced with study IDs in all analysis files. The linking key will be held by [role] only. Linked administrative data will be analysed only within [secure research environment] and will not be downloaded; only aggregate results that meet its disclosure rules will be released."
+  },
+  {
+    "objectID": "resources/dmp-template.html#indigenous-data",
+    "href": "resources/dmp-template.html#indigenous-data",
+    "title": "Data management plan template for BC health research",
+    "section": "5. Indigenous data",
+    "text": "5. Indigenous data\nWhat reviewers want to know: whether the project involves data about First Nations, Métis, or Inuit people or communities, and how their rights over that data will be respected.\nThings to decide\n\nWhether the project involves Indigenous data at all, including through linked administrative data\nWho should be involved, and when, before the project starts\nWhether data governance or sharing agreements with communities or organisations are needed\n\nIndigenous communities and organisations are the authorities on their own data. The First Nations principles of OCAP® (ownership, control, access, and possession) are explained by the First Nations Information Governance Centre (FNIGC), and Métis and Inuit organisations have their own approaches. Raise this early: the Tri-Agency policy also requires DMPs for research by and with First Nations, Métis, and Inuit communities to be co-developed with them. Follow the guidance of the communities involved rather than any template, including this one.\nExample wording\n\nThe study will include data about First Nations, Métis, and Inuit participants through [source]. Before data collection, the team will engage with [organisations or communities] to agree how these data are governed, analysed, and reported, and will follow the principles they identify, including OCAP® where it applies. Any results specific to Indigenous participants will be shared with [organisations or communities] before publication."
+  },
+  {
+    "objectID": "resources/dmp-template.html#sharing-retention-and-disposal",
+    "href": "resources/dmp-template.html#sharing-retention-and-disposal",
+    "title": "Data management plan template for BC health research",
+    "section": "6. Sharing, retention, and disposal",
+    "text": "6. Sharing, retention, and disposal\nWhat reviewers want to know: what you’ll keep, for how long, what you’ll share, and how you’ll dispose of the rest.\nThings to decide\n\nHow long data must be kept under your institution’s and ethics board’s rules\nWhat can be shared, and how: open data, data available on request, or code only\nWhere you’d deposit anything shareable, such as an institutional repository, Borealis, or the Federated Research Data Repository (FRDR)\nHow data will be securely destroyed at the end\nWhether your funder asks you to deposit data. The Tri-Agency policy plans to require depositing the data that supports publications, but this isn’t in force yet, so check what your funding opportunity asks for.\n\nExample wording\n\nStudy data will be retained for [number] years after the last publication, as required by [institution or ethics board], and then securely destroyed by [method], with destruction recorded. Because the data include health information, individual-level data will not be shared openly. Analysis code and a data dictionary will be deposited in [repository] at publication, with a description of how qualified researchers can request access through [route]."
+  },
+  {
+    "objectID": "resources/dmp-template.html#responsibilities-and-resources",
+    "href": "resources/dmp-template.html#responsibilities-and-resources",
+    "title": "Data management plan template for BC health research",
+    "section": "7. Responsibilities and resources",
+    "text": "7. Responsibilities and resources\nWhat reviewers want to know: who’s in charge of the data, and whether you’ve budgeted for looking after it.\nThings to decide\n\nWho is responsible for the DMP and for each part of it\nWhat happens to the data if a key person leaves\nCosts: storage, REDCap, secure environment fees, data access fees, and staff time\n\nExample wording\n\nThe principal investigator is responsible for this plan and will review it [annually]. The study data manager will maintain documentation and access lists. If team members leave, their access will be removed and their responsibilities reassigned. The budget includes [amount] for secure research environment fees and data access costs, and [amount] of data manager time."
+  },
+  {
+    "objectID": "resources/dmp-template.html#checklist-before-you-submit",
+    "href": "resources/dmp-template.html#checklist-before-you-submit",
+    "title": "Data management plan template for BC health research",
+    "section": "Checklist before you submit",
+    "text": "Checklist before you submit\n\nEvery [square bracket] is filled in or deleted\nThe plan matches your ethics application and privacy impact assessment\nStorage locations, retention periods, and repositories are real and confirmed\nIndigenous data governance has been discussed with the right people, if it applies\nSomeone outside the project has read it and understood it\n\n\nTemplate by Source to Sea Data, shared under CC BY 4.0. Need this done for your project? The DMP review or write package starts at $750."
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Placeholder: this page arrives in Step 10."
+  },
+  {
+    "objectID": "resources.html",
+    "href": "resources.html",
+    "title": "Resources",
+    "section": "",
+    "text": "Free to steal, with credit\n\n\n\nTemplates, checklists, and wording blocks for research data work in BC. Free to use and adapt under a Creative Commons licence. New ones get added every so often."
+  },
+  {
+    "objectID": "resources.html#the-small-print",
+    "href": "resources.html#the-small-print",
+    "title": "Resources",
+    "section": "The small print",
+    "text": "The small print\n\nLicence. Everything here is shared under CC BY 4.0. Use it, adapt it, and share it, including for paid work, as long as you credit Source to Sea Data.\nA starting point, not advice. These templates aren’t legal, privacy, or ethics advice. Requirements vary between institutions and funders, and your ethics board and privacy office make the final call.\nOut of date? Rules change. If you spot something that’s moved on, please let me know."
+  },
+  {
+    "objectID": "services.html",
+    "href": "services.html",
+    "title": "What I do",
+    "section": "",
+    "text": "Services and prices\n\n\n\nFive services, from the first database field to the final map. Take one on its own, or several in a row. I work with researchers, health authorities, nonprofits, and community organisations.\n\n\n  REDCap\n  Data plans and access\n  Analysis\n  Visualisation\n  Indicators\n  How it works\n  Data and confidentiality\n  FAQ"
+  },
+  {
+    "objectID": "services.html#how-it-works",
+    "href": "services.html#how-it-works",
+    "title": "What I do",
+    "section": "How it works",
+    "text": "How it works\n\n\nEmail me or use the contact form. A few lines about your project is plenty.\nWe talk it through, by email or a short video call.\nYou get a written quote with a fixed price, what’s included, and a timeline.\nI do the work, with check-ins at the points we agree.\nYou get everything: files, code, and documentation, ready to use without me."
+  },
+  {
+    "objectID": "services.html#data-and-confidentiality",
+    "href": "services.html#data-and-confidentiality",
+    "title": "What I do",
+    "section": "Data and confidentiality",
+    "text": "Data and confidentiality\n\nI prefer to work inside your secure systems, so identifiable data never leaves them. Where that isn’t possible, I ask for the minimum data needed, sign a confidentiality agreement first, keep everything encrypted, and securely delete it at the end of the project. I follow BC privacy law and your ethics approval."
+  },
+  {
+    "objectID": "services.html#faq",
+    "href": "services.html#faq",
+    "title": "What I do",
+    "section": "FAQ",
+    "text": "FAQ\n\n\nWhat does “from” mean on the prices?\n\nIt’s the starting price for a typical, well-defined project. You’ll always get a fixed quote before any work starts, so there are no surprises.\n\n\n\nWhat currency are your prices in?\n\nAll prices are in Canadian dollars.\n\n\n\nWhat about small jobs?\n\nSmall jobs, quick fixes, and anything outside an agreed scope are $110 an hour, agreed in advance.\n\n\n\nDo you do phone calls?\n\nNo. Email or a video call works best, and gives us both a record of what we agreed.\n\n\n\nHow quickly do you reply?\n\nUsually within two working days.\n\n\n\nWho owns the work?\n\nYou do. Once the final invoice is paid, everything I make for your project is yours: files, code, reports, and the REDCap project. Your data is always yours. I keep the right to reuse my own general tools and templates, and I’ll only mention your project elsewhere with your permission.\n\n\n\nWhat about projects with First Nations data?\n\nI’ll raise OCAP and data governance early, and point you to the First Nations Information Governance Centre (FNIGC) and the communities involved as the authorities. I don’t speak for them."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Research data, start to finish.",
+    "section": "",
+    "text": "Independent research data consultancy · BC\n\nResearch data, start to finish.\n\nFrom database design to the final map. REDCap builds, data plans, analysis in R and SAS, and maps people actually look at.\n\n\nTell me about your project See the work\n\n\n\n\n  \n    Flash sheet no. 2\n    Source → Sea\n  \n  \n    Fell\n    Dog rose\n    Thistle\n    Salmon\n    Jellyfish\n    Seal\n  \n  Walk-ins welcome. Data sets by appointment.\n\n\nREDCap Data plans Data access R and SAS Maps Dashboards Scrollytelling Indicators REDCap Data plans Data access R and SAS Maps Dashboards Scrollytelling Indicators\n\n\n  \n    The showpiece\n    More whales, or more watchers?\n    Whale sightings in the Salish Sea keep climbing. So does the number of people looking. A scrolling data story about telling the two apart, with sound.\n    Read the story\n  \n  \n\n\n\nWhat I doFive things, done properly. Pick one, or pick the lot.\n\n  \n    01\n    REDCap design, setup, and training\n    Databases built properly the first time, with a data dictionary a human can read.\n    Builds the hive.\n  \n  \n    02\n    Data management plans and data access\n    DMPs, Population Data BC requests, PIAs, and OCAP, sorted before the deadline rather than after it.\n    Prickly paperwork, handled.\n  \n  \n    03\n    Data analysis, cleaning, and quality checks in R or SAS\n    Reproducible code, tidy data, and checks that catch the odd 999 before a reviewer does.\n    Swims upstream through messy data.\n  \n  \n    04\n    Data visualisation, maps, dashboards, and scrollytelling\n    Figures for papers, maps for funders, and stories for everyone else.\n    Makes it look good.\n  \n  \n    05\n    Program monitoring and indicators\n    Indicator frameworks and reporting that survive contact with real data.\n    Drifts along, keeping count.\n  \n\nMore about each service\n\n\n\n  \n    Packages, from\n    Fixed prices, because grant budgets don't do surprises. Anything else is by quote, and odds and ends are $110 an hour.\n  \n  \n    DMP review or writefrom $750\n    Data access application supportfrom $1,000\n    REDCap project buildfrom $1,500\n    Single map or figure setfrom $900\n    Dashboardfrom $2,500\n  \n\n\n\nFree to stealWith credit, please. Templates, checklists, and wording blocks.\n\n  \n    Word + web · CC BY 4.0\n    DMP template for BC health research\n    A plain-language template with example wording.\n    Have a look\n  \n  \n    Word + web · CC BY 4.0\n    REDCap starter pack\n    Dictionary template, naming conventions, and a pre-launch testing checklist.\n    Have a look\n  \n  \n    Word + web · CC BY 4.0\n    Ethics application wording blocks\n    Generic text for storage, retention, de-identification, and linkage.\n    Have a look\n  \n\n\n\n\n  \n    Grant deadline looming?\n    Email or a video call. No phone calls, for everyone's sake. I usually reply within two working days.\n  \n  Get in touch"
+  },
+  {
+    "objectID": "work.html",
+    "href": "work.html",
+    "title": "The work",
+    "section": "",
+    "text": "Selected projects\n\nThe work\n\nWork I’ve done for others stays confidential, so these are personal projects built on open or synthetic data. They show how I work before we start. Each one links to the full thing.\n\n\n\n\n\n  \n    The showpiece\n    More whales, or more watchers?\n    Whale sightings in the Salish Sea keep climbing, and so does the number of people looking. A scrolling data story, with sound, about telling the two apart.\n    OBIS sightings · R · D3 · Quarto\n    VisualisationMapsAnalysis\n    Read the story\n  \n  \n    Open data\n    BC Salmon Explorer\n    Decades of salmon spawner counts across BC, explored by conservation unit, with trend models and flags where the data are thin.\n    R · Shiny\n    DashboardsAnalysis\n    Open the app\n  \n  \n    Open data\n    BC lightstation sea temperatures\n    Decades of lightstation sea temperatures, run through automated quality checks, documented, and published as a citable dataset, mapping the 2014 to 2016 marine heatwave.\n    R · Quarto\n    Data managementQuality checks\n    See the project\n  \n  \n    Synthetic data\n    REDCap starter kit\n    Pulls records from REDCap, uses the project's own data dictionary to clean and label them, runs data quality checks, and renders a status report. Shown on a fictional pregnancy cohort.\n    REDCapR · R · Quarto\n    REDCapAnalysis\n    See the project\n  \n  \n    Open data\n    BC housing indicators\n    Tracks progress on housing for the 40 BC municipalities with provincial housing targets, in one scorecard with clear indicator definitions.\n    R · Quarto\n    IndicatorsDashboards\n    See the project\n  \n  \n    Open data\n    VCH climate equity profile\n    Social vulnerability and access to green space across Vancouver Coastal Health communities, mapped side by side.\n    R · Quarto · leaflet\n    MapsIndicators\n    See the project\n  \n  \n    Professional experience\n    Ten years in health research data\n    \n      Running a provincial perinatal registry's research data access\n      Building REDCap databases for multi-site studies\n      Setting up hospital infection surveillance\n    \n    The details stay confidential, but I'm happy to talk about how I'd approach yours.\n    How I work\n  \n\nThese projects aren't affiliated with or endorsed by the organisations whose data they use.\n\n\n\n  \n    Want something like this for your project?\n    Tell me what you're working on and I'll tell you what's possible.\n  \n  Get in touch"
   },
   {
     "objectID": "about.html",
@@ -42,59 +168,10 @@
     "text": "Why “source to sea”?\n\n  →\n  →\n  →\n  →\n  \n\nSalmon make the whole journey, from the headwaters to the ocean and back. I like data the same way: from the first field in a database to the last map in a report. Most people only want help with one stretch of the river, and that’s fine too."
   },
   {
-    "objectID": "work.html",
-    "href": "work.html",
-    "title": "The work",
+    "objectID": "privacy.html",
+    "href": "privacy.html",
+    "title": "Privacy",
     "section": "",
-    "text": "Selected projects\n\nThe work\n\nWork I’ve done for others stays confidential, so these are personal projects built on open or synthetic data. They show how I work before we start. Each one links to the full thing.\n\n\n\n\n\n  \n    The showpiece\n    More whales, or more watchers?\n    Whale sightings in the Salish Sea keep climbing, and so does the number of people looking. A scrolling data story, with sound, about telling the two apart.\n    OBIS sightings · R · D3 · Quarto\n    VisualisationMapsAnalysis\n    Read the story\n  \n  \n    Open data\n    BC Salmon Explorer\n    Decades of salmon spawner counts across BC, explored by conservation unit, with trend models and flags where the data are thin.\n    R · Shiny\n    DashboardsAnalysis\n    Open the app\n  \n  \n    Open data\n    BC lightstation sea temperatures\n    Decades of lightstation sea temperatures, run through automated quality checks, documented, and published as a citable dataset, mapping the 2014 to 2016 marine heatwave.\n    R · Quarto\n    Data managementQuality checks\n    See the project\n  \n  \n    Synthetic data\n    REDCap starter kit\n    Pulls records from REDCap, uses the project's own data dictionary to clean and label them, runs data quality checks, and renders a status report. Shown on a fictional pregnancy cohort.\n    REDCapR · R · Quarto\n    REDCapAnalysis\n    See the project\n  \n  \n    Open data\n    BC housing indicators\n    Tracks progress on housing for the 40 BC municipalities with provincial housing targets, in one scorecard with clear indicator definitions.\n    R · Quarto\n    IndicatorsDashboards\n    See the project\n  \n  \n    Open data\n    VCH climate equity profile\n    Social vulnerability and access to green space across Vancouver Coastal Health communities, mapped side by side.\n    R · Quarto · leaflet\n    MapsIndicators\n    See the project\n  \n  \n    Professional experience\n    Ten years on real projects\n    \n      Running a provincial perinatal registry's research data access\n      Building REDCap databases for multi-site studies\n      Setting up hospital infection surveillance\n    \n    The details stay confidential, but I'm happy to talk about how I'd approach yours.\n    Get in touch\n  \n\nThese projects aren't affiliated with or endorsed by the organisations whose data they use.\n\n\n\n  \n    Want something like this for your project?\n    Tell me what you're working on and I'll tell you what's possible.\n  \n  Get in touch"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Research data, start to finish.",
-    "section": "",
-    "text": "Independent research data consultancy · BC\n\nResearch data, start to finish.\n\nFrom database design to the final map. REDCap builds, data plans, analysis in R and SAS, and maps people actually look at.\n\n\nTell me about your project See the work\n\n\n\n\n  \n    Flash sheet no. 2\n    Source → Sea\n  \n  \n    Fell\n    Dog rose\n    Thistle\n    Salmon\n    Jellyfish\n    Seal\n  \n  Walk-ins welcome. Data sets by appointment.\n\n\nREDCap Data plans Data access R and SAS Maps Dashboards Scrollytelling Indicators REDCap Data plans Data access R and SAS Maps Dashboards Scrollytelling Indicators\n\n\n  \n    The showpiece\n    More whales, or more watchers?\n    Whale sightings in the Salish Sea keep climbing. So does the number of people looking. A scrolling data story about telling the two apart, with sound.\n    Read the story\n  \n  \n\n\n\nWhat I doFive things, done properly. Pick one, or pick the lot.\n\n  \n    01\n    REDCap design, setup, and training\n    Databases built properly the first time, with a data dictionary a human can read.\n    Builds the hive.\n  \n  \n    02\n    Data management plans and data access\n    DMPs, Population Data BC requests, PIAs, and OCAP, sorted before the deadline rather than after it.\n    Prickly paperwork, handled.\n  \n  \n    03\n    Data analysis, cleaning, and quality checks in R or SAS\n    Reproducible code, tidy data, and checks that catch the odd 999 before a reviewer does.\n    Swims upstream through messy data.\n  \n  \n    04\n    Data visualisation, maps, dashboards, and scrollytelling\n    Figures for papers, maps for funders, and stories for everyone else.\n    Makes it look good.\n  \n  \n    05\n    Program monitoring and indicators\n    Indicator frameworks and reporting that survive contact with real data.\n    Drifts along, keeping count.\n  \n\nMore about each service\n\n\n\n  \n    Packages, from\n    Fixed prices, because grant budgets don't do surprises. Anything else is by quote, and odds and ends are $110 an hour.\n  \n  \n    DMP review or writefrom $750\n    Data access application supportfrom $1,000\n    REDCap project buildfrom $1,500\n    Single map or figure setfrom $900\n    Dashboardfrom $2,500\n  \n\n\n\nFree to stealWith credit, please. Templates, checklists, and wording blocks.\n\n  \n    Word + web · CC BY 4.0\n    DMP template for BC health research\n    A plain-language template with example wording.\n    Have a look\n  \n  \n    Word + web · CC BY 4.0\n    REDCap starter pack\n    Dictionary template, naming conventions, and a pre-launch testing checklist.\n    Have a look\n  \n  \n    Word + web · CC BY 4.0\n    Ethics application wording blocks\n    Generic text for storage, retention, de-identification, and linkage.\n    Have a look\n  \n\n\n\n\n  \n    Grant deadline looming?\n    Email or a video call. No phone calls, for everyone's sake. I usually reply within two working days.\n  \n  Get in touch"
-  },
-  {
-    "objectID": "services.html",
-    "href": "services.html",
-    "title": "What I do",
-    "section": "",
-    "text": "Services and prices\n\n\n\nFive services, from the first database field to the final map. Take one on its own, or several in a row. I work with researchers, health authorities, nonprofits, and community organisations.\n\n\n  REDCap\n  Data plans and access\n  Analysis\n  Visualisation\n  Indicators\n  How it works\n  Data and confidentiality\n  FAQ"
-  },
-  {
-    "objectID": "services.html#how-it-works",
-    "href": "services.html#how-it-works",
-    "title": "What I do",
-    "section": "How it works",
-    "text": "How it works\n\n\nEmail me or use the contact form. A few lines about your project is plenty.\nWe talk it through, by email or a short video call.\nYou get a written quote with a fixed price, what’s included, and a timeline.\nI do the work, with check-ins at the points we agree.\nYou get everything: files, code, and documentation, ready to use without me."
-  },
-  {
-    "objectID": "services.html#data-and-confidentiality",
-    "href": "services.html#data-and-confidentiality",
-    "title": "What I do",
-    "section": "Data and confidentiality",
-    "text": "Data and confidentiality\n\nI prefer to work inside your secure systems, so identifiable data never leaves them. Where that isn’t possible, I ask for the minimum data needed, sign a confidentiality agreement first, keep everything encrypted, and securely delete it at the end of the project. I follow BC privacy law and your ethics approval."
-  },
-  {
-    "objectID": "services.html#faq",
-    "href": "services.html#faq",
-    "title": "What I do",
-    "section": "FAQ",
-    "text": "FAQ\n\n\nWhat does “from” mean on the prices?\n\nIt’s the starting price for a typical, well-defined project. You’ll always get a fixed quote before any work starts, so there are no surprises.\n\n\n\nWhat currency are your prices in?\n\nAll prices are in Canadian dollars.\n\n\n\nWhat about small jobs?\n\nSmall jobs, quick fixes, and anything outside an agreed scope are $110 an hour, agreed in advance.\n\n\n\nDo you do phone calls?\n\nNo. Email or a video call works best, and gives us both a record of what we agreed.\n\n\n\nHow quickly do you reply?\n\nUsually within two working days.\n\n\n\nWho owns the work?\n\nYou do. Once the final invoice is paid, everything I make for your project is yours: files, code, reports, and the REDCap project. Your data is always yours. I keep the right to reuse my own general tools and templates, and I’ll only mention your project elsewhere with your permission.\n\n\n\nWhat about projects with First Nations data?\n\nI’ll raise OCAP and data governance early, and point you to the First Nations Information Governance Centre (FNIGC) and the communities involved as the authorities. I don’t speak for them."
-  },
-  {
-    "objectID": "resources.html",
-    "href": "resources.html",
-    "title": "Resources",
-    "section": "",
-    "text": "Placeholder: this page arrives in Step 9."
-  },
-  {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact",
-    "section": "",
-    "text": "Placeholder: this page arrives in Step 10."
+    "text": "Placeholder: this page arrives in Step 11."
   }
 ]

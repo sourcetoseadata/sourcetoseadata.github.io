@@ -117,7 +117,7 @@ From database design to the final map. REDCap builds, data plans, analysis in R 
 ```{=html}
 <div class="s2s-section-head"><h2>Free to steal</h2><p>With credit, please. Templates, checklists, and wording blocks.</p></div>
 <div class="s2s-grid">
-  <a class="s2s-card s2s-res" href="resources.qmd">
+  <a class="s2s-card s2s-res" href="resources/dmp-template.qmd">
     <span class="s2s-label">Word + web · CC BY 4.0</span>
     <strong style="font-size:1.35rem;line-height:1.2">DMP template for BC health research</strong>
     <span>A plain-language template with example wording.</span>
