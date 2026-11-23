@@ -1,7 +1,322 @@
 ---
-title: "Services"
+pagetitle: "Services | Source to Sea Data"
 ---
 
-::: {.s2s-todo}
-Placeholder: this page arrives in Step 6.
+::: {.s2s-page-head .column-page}
+[Services and prices]{.s2s-sticker}
+
+# What I do
+
+::: {.lede}
+Five services, from the first database field to the final map. Take one on its own, or several in a row. I work with researchers, health authorities, nonprofits, and community organisations.
+:::
+
+```{=html}
+<nav class="s2s-jump" aria-label="Jump to a service">
+  <a href="#redcap"><img src="assets/motifs/bumblebee.svg" alt="">REDCap</a>
+  <a href="#data-plans"><img src="assets/motifs/thistle.svg" alt="">Data plans and access</a>
+  <a href="#analysis"><img src="assets/motifs/salmon.svg" alt="">Analysis</a>
+  <a href="#visualisation"><img src="assets/motifs/dog-rose.svg" alt="">Visualisation</a>
+  <a href="#indicators"><img src="assets/motifs/jellyfish.svg" alt="">Indicators</a>
+  <a href="#how-it-works">How it works</a>
+  <a href="#data">Data and confidentiality</a>
+  <a href="#faq">FAQ</a>
+</nav>
+```
+:::
+
+<!-- ============================ 01 REDCap ============================ -->
+
+:::: {#redcap .s2s-svc-block .column-page}
+
+```{=html}
+<div class="s2s-svc-head"><span class="s2s-num">01</span><img src="assets/motifs/bumblebee.svg" alt=""><h2>REDCap design, setup, and training</h2></div>
+```
+
+::: {.s2s-split}
+
+::: {}
+REDCap is brilliant when it's built well and painful when it isn't. I've set up a lot of REDCap projects, and I build them so your data comes out clean, labelled, and ready to analyse.
+
+**What's included**
+
+- Turning your protocol or paper forms into instruments, with sensible field names and validation
+- Branching logic, calculated fields, and longitudinal events or repeating instruments where you need them
+- User roles, data access groups, and surveys
+- A data dictionary you can read, and a pre-launch test run
+- A short training session for your team, by video
+
+**Good for:** research teams starting a new study, or rescuing one that's already a bit of a tangle.
+:::
+
+::: {.s2s-card .ink-sun .s2s-pkg}
+[Package]{.s2s-label}
+
+[REDCap project build]{.s2s-pkg-title}
+
+[from $1,500]{.s2s-price}
+
+A complete build for a typical study, tested and handed over with training. Bigger or multi-site projects are quoted.
+
+[Ask about this](contact.qmd){.s2s-btn}
+:::
+
+:::
+
+::::
+
+<!-- ====================== 02 Data plans and access ====================== -->
+
+:::: {#data-plans .s2s-svc-block .column-page}
+
+```{=html}
+<div class="s2s-svc-head"><span class="s2s-num">02</span><img src="assets/motifs/thistle.svg" alt=""><h2>Data management plans and data access</h2></div>
+```
+
+::: {.s2s-split}
+
+::: {}
+The paperwork that decides whether a project gets funded, approved, and given its data. I help you get it right first time, in plain language.
+
+**What's included**
+
+- Writing or reviewing data management plans for funders
+- Preparing data access requests, including Population Data BC applications
+- Getting ready for privacy impact assessments
+- Raising OCAP and data governance early when a project involves First Nations data, and pointing you to the right authorities
+- Practical data management: file structures, naming, documentation, and data dictionaries
+
+**Good for:** grant deadlines, ethics submissions, and anyone who'd rather not read the guidance three times.
+:::
+
+:::: {}
+::: {.s2s-card .ink-pink .s2s-pkg}
+[Package]{.s2s-label}
+
+[DMP review or write]{.s2s-pkg-title}
+
+[from $750]{.s2s-price}
+
+A funder-ready data management plan, written with you or reviewed and tightened.
+
+[Ask about this](contact.qmd){.s2s-btn}
+:::
+
+::: {.s2s-card .ink-pink .s2s-pkg style="margin-top:1.5rem"}
+[Package]{.s2s-label}
+
+[Data access application support]{.s2s-pkg-title}
+
+[from $1,000]{.s2s-price}
+
+Help preparing a data access request, from the variable list to the final submission.
+
+[Ask about this](contact.qmd){.s2s-btn}
+:::
+::::
+
+:::
+
+::::
+
+<!-- ============================ 03 Analysis ============================ -->
+
+:::: {#analysis .s2s-svc-block .column-page}
+
+```{=html}
+<div class="s2s-svc-head"><span class="s2s-num">03</span><img src="assets/motifs/salmon.svg" alt=""><h2>Data analysis, cleaning, and quality checks in R or SAS</h2></div>
+```
+
+::: {.s2s-split}
+
+::: {}
+Most of the work in any analysis is the bit before the analysis. I clean and check your data properly, then run the analysis in reproducible code you can rerun yourself.
+
+**What's included**
+
+- Cleaning, recoding, and linking data, with every step written down
+- Data quality checks: missing values, impossible values, duplicates, and the odd 999
+- Descriptive and epidemiological analysis in R or SAS
+- Tables and figures ready for a report or paper
+- Code and documentation handed over at the end
+
+**Good for:** health and population research, program data, and anyone with a spreadsheet they've stopped trusting.
+:::
+
+::: {.s2s-card .ink-kelp .s2s-pkg}
+[Pricing]{.s2s-label}
+
+[Fixed quote]{.s2s-pkg-title}
+
+[based on $110 an hour]{.s2s-price}
+
+Every dataset is different, so analysis is quoted as a fixed price once I've seen what you've got.
+
+[Ask about this](contact.qmd){.s2s-btn}
+:::
+
+:::
+
+::::
+
+<!-- ========================= 04 Visualisation ========================= -->
+
+:::: {#visualisation .s2s-svc-block .column-page}
+
+```{=html}
+<div class="s2s-svc-head"><span class="s2s-num">04</span><img src="assets/motifs/dog-rose.svg" alt=""><h2>Data visualisation, maps, dashboards, and scrollytelling</h2></div>
+```
+
+::: {.s2s-split}
+
+::: {}
+Figures people understand, maps people look at, and stories people actually finish reading. See the [whales story](https://emmabranch.github.io/salish-sea-whales/) for the scrolling kind.
+
+**What's included**
+
+- Publication-quality figures and figure sets
+- Maps, from a single figure to an interactive map
+- Dashboards and interactive reports in R and Quarto
+- Scrolling data stories for a general audience
+- Accessible colours and plain-language labels as standard
+
+**Good for:** papers, funder reports, community reports, and websites.
+:::
+
+:::: {}
+::: {.s2s-card .ink-cobalt .s2s-pkg}
+[Package]{.s2s-label}
+
+[Single map or figure set]{.s2s-pkg-title}
+
+[from $900]{.s2s-price}
+
+A map or a matched set of figures, ready to publish.
+
+[Ask about this](contact.qmd){.s2s-btn}
+:::
+
+::: {.s2s-card .ink-cobalt .s2s-pkg style="margin-top:1.5rem"}
+[Package]{.s2s-label}
+
+[Dashboard]{.s2s-pkg-title}
+
+[from $2,500]{.s2s-price}
+
+An interactive dashboard or report built in R and Quarto. Scrolling stories are quoted.
+
+[Ask about this](contact.qmd){.s2s-btn}
+:::
+::::
+
+:::
+
+::::
+
+<!-- =========================== 05 Indicators =========================== -->
+
+:::: {#indicators .s2s-svc-block .column-page}
+
+```{=html}
+<div class="s2s-svc-head"><span class="s2s-num">05</span><img src="assets/motifs/jellyfish.svg" alt=""><h2>Program monitoring and indicators</h2></div>
+```
+
+::: {.s2s-split}
+
+::: {}
+Knowing whether a program is doing what it says on the tin. I help you choose indicators you can actually measure, then build the reporting to track them.
+
+**What's included**
+
+- Indicator frameworks, with clear definitions and data sources
+- Regular reporting, automated where it makes sense
+- Data systems to collect what you need, and nothing you don't
+
+**Good for:** health programs, community organisations, and funders asking for numbers.
+:::
+
+::: {.s2s-card .ink-tomato .s2s-pkg}
+[Pricing]{.s2s-label}
+
+[Fixed quote]{.s2s-pkg-title}
+
+[based on $110 an hour]{.s2s-price}
+
+Quoted as a fixed price once we've agreed what you need to measure.
+
+[Ask about this](contact.qmd){.s2s-btn}
+:::
+
+:::
+
+::::
+
+<!-- =========================== How it works =========================== -->
+
+::: {#how-it-works .s2s-svc-block .column-page}
+## How it works
+
+::: {.s2s-steps}
+1. **Email me** or use the contact form. A few lines about your project is plenty.
+2. **We talk it through,** by email or a short video call.
+3. **You get a written quote** with a fixed price, what's included, and a timeline.
+4. **I do the work,** with check-ins at the points we agree.
+5. **You get everything:** files, code, and documentation, ready to use without me.
+:::
+:::
+
+<!-- ===================== Data and confidentiality ===================== -->
+
+::: {#data .s2s-svc-block .column-page}
+## Data and confidentiality
+
+::: {.lede style="max-width:60ch"}
+I prefer to work inside your secure systems, so identifiable data never leaves them. Where that isn't possible, I ask for the minimum data needed, sign a confidentiality agreement first, keep everything encrypted, and securely delete it at the end of the project. I follow BC privacy law and your ethics approval.
+:::
+:::
+
+<!-- =============================== FAQ =============================== -->
+
+::: {#faq .s2s-svc-block .s2s-faq .column-page}
+## FAQ
+
+<details><summary>What does "from" mean on the prices?</summary>
+It's the starting price for a typical, well-defined project. You'll always get a fixed quote before any work starts, so there are no surprises.
+</details>
+
+<details><summary>What currency are your prices in?</summary>
+All prices are in Canadian dollars.
+</details>
+
+<details><summary>What about small jobs?</summary>
+Small jobs, quick fixes, and anything outside an agreed scope are $110 an hour, agreed in advance.
+</details>
+
+<details><summary>Do you do phone calls?</summary>
+No. Email or a video call works best, and gives us both a record of what we agreed.
+</details>
+
+<details><summary>How quickly do you reply?</summary>
+Usually within two working days.
+</details>
+
+<details><summary>Who owns the work?</summary>
+You do. Once the final invoice is paid, everything I make for your project is yours: files, code, reports, and the REDCap project. Your data is always yours. I keep the right to reuse my own general tools and templates, and I'll only mention your project elsewhere with your permission.
+</details>
+
+<details><summary>What about projects with First Nations data?</summary>
+I'll raise OCAP and data governance early, and point you to the First Nations Information Governance Centre (FNIGC) and the communities involved as the authorities. I don't speak for them.
+</details>
+:::
+
+::: {.column-page}
+```{=html}
+<div class="s2s-card big ink-tomato stipple s2s-cta" style="margin-top:4rem">
+  <div style="max-width:640px">
+    <h2>Not sure which one you need?</h2>
+    <p style="font-size:1.2rem;line-height:1.5;margin:0">Tell me what you're trying to do and I'll suggest the simplest way to get there.</p>
+  </div>
+  <a class="s2s-btn sun" href="contact.qmd">Get in touch</a>
+</div>
+```
 :::

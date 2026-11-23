@@ -68,7 +68,7 @@ From database design to the final map. REDCap builds, data plans, analysis in R 
   </div>
   <div class="s2s-card s2s-svc ink-pink">
     <div class="s2s-svc-top"><span class="s2s-num">02</span><span class="s2s-icon"><img src="assets/motifs/thistle.svg" alt=""></span></div>
-    <h3>Data management plans, data management, and data access support</h3>
+    <h3>Data management plans and data access</h3>
     <p>DMPs, Population Data BC requests, PIAs, and OCAP, sorted before the deadline rather than after it.</p>
     <p class="mono" style="font-size:0.8rem;font-weight:700">Prickly paperwork, handled.</p>
   </div>

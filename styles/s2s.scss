@@ -171,3 +171,25 @@ body.s2s-no-title #title-block-header { display: none; }
 .s2s-cta { display: flex; justify-content: space-between; align-items: center; gap: 2rem; flex-wrap: wrap; padding: clamp(1.75rem, 5vw, 4rem); }
 .s2s-cta h2 { margin: 0 0 0.75rem; }
 .s2s-split { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); gap: 3rem; }
+
+/* ---------- Services page ---------- */
+.s2s-page-head { margin: 2.5rem 0 1.5rem; }
+.s2s-page-head h1 { margin: 1rem 0 1rem; }
+.s2s-jump { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1.5rem 0 1rem; }
+.s2s-jump a { border: var(--s2s-line); background: #ffffff; color: $s2s-ink; padding: 0.4rem 0.8rem; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; }
+.s2s-jump a:hover { background: $s2s-sun; color: $s2s-ink; }
+.s2s-jump img { width: 26px; height: 26px; }
+.s2s-svc-block { margin: 4rem 0 0; padding-top: 2.5rem; border-top: var(--s2s-line); scroll-margin-top: 90px; }
+.s2s-svc-head { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+.s2s-svc-head h2 { margin: 0; font-size: clamp(1.9rem, 3.6vw, 3.2rem); }
+.s2s-svc-head img { width: 64px; height: 64px; }
+.s2s-pkg { display: flex; flex-direction: column; gap: 0.8rem; align-self: start; }
+.s2s-pkg p { margin: 0; }
+.s2s-pkg-title { display: block; font-size: 1.5rem; font-weight: 800; line-height: 1.15; letter-spacing: -0.02em; }
+.s2s-pkg .s2s-price { display: inline-block; }
+.s2s-steps ol { counter-reset: step; list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); gap: 1.1rem; }
+.s2s-steps ol li { counter-increment: step; border: var(--s2s-line); background: #ffffff; padding: 1.1rem; box-shadow: var(--s2s-shadow); }
+.s2s-steps ol li::before { content: "0" counter(step); display: table; font-family: "Space Mono", monospace; font-weight: 700; background: $s2s-sun; border: var(--s2s-line); padding: 0 0.4rem; margin-bottom: 0.6rem; }
+.s2s-faq details { border: var(--s2s-line); background: #ffffff; padding: 0.9rem 1.1rem; margin-bottom: 0.9rem; }
+.s2s-faq summary { font-weight: 800; font-size: 1.15rem; cursor: pointer; }
+.s2s-faq details[open] summary { margin-bottom: 0.5rem; }
