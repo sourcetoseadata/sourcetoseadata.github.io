@@ -1,0 +1,45 @@
+meta:
+  name: Source to Sea Data
+  link:
+    home: https://sourcetoseadata.github.io/
+color:
+  palette:
+    ink: "#111111"
+    paper: "#F3EEE3"
+    white: "#FFFFFF"
+    tomato: "#FF5A36"
+    cobalt: "#2340FF"
+    sunflower: "#FFD23F"
+    kelp: "#00B386"
+    hotpink: "#FF6FB0"
+    sealgrey: "#8A8F98"
+    muted: "#5A544A"
+  background: paper
+  foreground: ink
+  primary: cobalt
+  secondary: muted
+  success: kelp
+  warning: sunflower
+  danger: tomato
+  light: paper
+  dark: ink
+typography:
+  fonts:
+    - family: Bricolage Grotesque
+      source: google
+      weight: [400, 700, 800]
+      style: [normal]
+    - family: Space Mono
+      source: google
+      weight: [400, 700]
+  base:
+    family: Bricolage Grotesque
+    line-height: 1.55
+  headings:
+    family: Bricolage Grotesque
+    weight: 800
+    color: ink
+  monospace:
+    family: Space Mono
+  link:
+    color: cobalt

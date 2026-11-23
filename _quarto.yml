@@ -1,0 +1,43 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - index.qmd
+    - services.qmd
+    - work.qmd
+    - resources.qmd
+    - about.qmd
+    - contact.qmd
+    - privacy.qmd
+  resources:
+    - .nojekyll
+
+website:
+  title: "Source to Sea Data"
+  favicon: assets/motifs/dog-rose.svg
+  search: false
+  navbar:
+    logo: assets/motifs/dog-rose.svg
+    logo-alt: "Source to Sea Data home"
+    left:
+      - href: services.qmd
+        text: Services
+      - href: work.qmd
+        text: Work
+      - href: resources.qmd
+        text: Resources
+      - href: about.qmd
+        text: About
+      - href: contact.qmd
+        text: Contact
+  page-footer:
+    left: "Emma Branch | Source to Sea Data"
+    center: "[Privacy](privacy.qmd)"
+    right: "British Columbia. Powered by R, SAS, and Cumbrian stubbornness."
+
+format:
+  html:
+    theme: [brand, styles/s2s.scss]
+    toc: false
+    lang: en-GB
+    link-external-newwindow: false

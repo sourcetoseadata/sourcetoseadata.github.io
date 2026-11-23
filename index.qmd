@@ -1,0 +1,43 @@
+---
+pagetitle: "Source to Sea Data | Research data, start to finish"
+---
+
+:::: {.s2s-hero .column-page}
+
+::: {}
+[Independent research data consultancy · BC]{.s2s-sticker}
+
+# Research data, [start to finish.]{.s2s-highlight}
+
+::: {.lede}
+From database design to the final map. REDCap builds, data plans, analysis in R and SAS, and maps people actually look at.
+:::
+
+::: {.s2s-btn-row}
+[Tell me about your project](contact.qmd){.s2s-btn .tomato} [See the work](work.qmd){.s2s-btn}
+:::
+:::
+
+```{=html}
+<div class="s2s-flash stipple">
+  <p style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin:0 0 1rem">
+    <strong style="font-size:1.4rem">Flash sheet no. 2</strong>
+    <span class="s2s-label">Source → Sea</span>
+  </p>
+  <div class="s2s-flash-grid">
+    <div class="s2s-tile"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></div>
+    <div class="s2s-tile"><img src="assets/motifs/dog-rose.svg" alt=""><span class="s2s-label">Dog rose</span></div>
+    <div class="s2s-tile"><img src="assets/motifs/thistle.svg" alt=""><span class="s2s-label">Thistle</span></div>
+    <div class="s2s-tile"><img src="assets/motifs/salmon.svg" alt=""><span class="s2s-label">Salmon</span></div>
+    <div class="s2s-tile"><img src="assets/motifs/jellyfish.svg" alt=""><span class="s2s-label">Jellyfish</span></div>
+    <div class="s2s-tile"><img src="assets/motifs/seal.svg" alt=""><span class="s2s-label">Seal</span></div>
+  </div>
+  <p class="mono" style="font-size:0.85rem;margin:1rem 0 0">Walk-ins welcome. Data sets by appointment.</p>
+</div>
+```
+
+::::
+
+::: {.s2s-todo .column-page}
+Placeholder: the rest of the home page (whales showpiece, services, packages, resources, and contact) arrives in Step 5.
+:::

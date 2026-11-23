@@ -1,0 +1,149 @@
+/* =====================================================================
+   s2s.scss: Source to Sea Data site styles ("Flash sheet" design, A2)
+   Colours and fonts live in _brand.yml. This file adds the look:
+   thick ink outlines, hard offset shadows, flat bright inks, stickers,
+   the flash sheet, and a light dotwork texture.
+   Full notes: DESIGN.md
+   ===================================================================== */
+
+/*-- scss:defaults --*/
+$s2s-ink: #111111;
+$s2s-paper: #F3EEE3;
+$s2s-white: #FFFFFF;
+$s2s-tomato: #FF5A36;
+$s2s-cobalt: #2340FF;
+$s2s-sun: #FFD23F;
+$s2s-kelp: #00B386;
+$s2s-pink: #FF6FB0;
+$s2s-muted: #5A544A;
+
+$border-radius: 0;
+$border-radius-sm: 0;
+$border-radius-lg: 0;
+$navbar-bg: $s2s-paper;
+$navbar-fg: $s2s-ink;
+$navbar-hl: $s2s-ink;
+$footer-bg: $s2s-ink;
+$footer-fg: $s2s-paper;
+
+/*-- scss:rules --*/
+:root {
+  --s2s-ink: #{$s2s-ink};
+  --s2s-paper: #{$s2s-paper};
+  --s2s-line: 3px solid #{$s2s-ink};
+  --s2s-shadow: 6px 6px 0 #{$s2s-ink};
+  --s2s-shadow-lg: 10px 10px 0 #{$s2s-ink};
+}
+
+/* ---------- Type ---------- */
+h1, h2, h3, .display-title { letter-spacing: -0.035em; line-height: 1.02; font-weight: 800; }
+h1 { font-size: clamp(2.8rem, 6.5vw, 6.5rem); }
+h2 { font-size: clamp(2.2rem, 4.6vw, 4.4rem); margin-top: 3rem; }
+h3 { font-size: 1.5rem; line-height: 1.15; }
+.mono, .s2s-label { font-family: "Space Mono", monospace; }
+.s2s-label { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+.lede { font-size: 1.35rem; line-height: 1.5; max-width: 36ch; }
+
+/* ---------- Links and focus ---------- */
+a { text-underline-offset: 0.18em; }
+a:focus-visible, button:focus-visible, .btn:focus-visible {
+  outline: 3px solid #{$s2s-cobalt};
+  outline-offset: 3px;
+}
+
+/* ---------- Navbar ---------- */
+.navbar { border-bottom: var(--s2s-line); box-shadow: none; }
+.navbar .nav-link { font-weight: 700; color: $s2s-ink; }
+.navbar .nav-link.active { box-shadow: inset 0 -4px 0 #{$s2s-pink}; }
+.navbar-brand { display: flex; align-items: center; gap: 0.6rem; }
+.navbar-title { font-weight: 800; letter-spacing: -0.02em; }
+
+/* ---------- Buttons: outlined, hard shadow, pressed on hover ---------- */
+.s2s-btn {
+  display: inline-flex; align-items: center; min-height: 52px; padding: 0 1.5rem;
+  border: var(--s2s-line); box-shadow: var(--s2s-shadow);
+  font-weight: 800; font-size: 1.1rem; color: $s2s-ink; text-decoration: none;
+  background: $s2s-white; transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.s2s-btn:hover { transform: translate(3px, 3px); box-shadow: 3px 3px 0 #{$s2s-ink}; color: $s2s-ink; }
+.s2s-btn.tomato { background: $s2s-tomato; }
+.s2s-btn.sun { background: $s2s-sun; }
+.s2s-btn.kelp { background: $s2s-kelp; }
+.s2s-btn.pink { background: $s2s-pink; }
+.s2s-btn-row, .s2s-btn-row > p { display: flex; flex-wrap: wrap; gap: 1.1rem; }
+.s2s-btn-row { margin: 1.5rem 0; }
+.s2s-btn-row > p { margin: 0; }
+
+/* ---------- Cards and ink fills ---------- */
+.s2s-card { border: var(--s2s-line); box-shadow: var(--s2s-shadow); background: $s2s-white; padding: 1.5rem; }
+.s2s-card.big { box-shadow: var(--s2s-shadow-lg); }
+.ink-tomato { background: $s2s-tomato; color: $s2s-ink; }
+.ink-cobalt { background: $s2s-cobalt; color: $s2s-white; }
+.ink-cobalt a { color: $s2s-white; }
+.ink-sun { background: $s2s-sun; color: $s2s-ink; }
+.ink-kelp { background: $s2s-kelp; color: $s2s-ink; }
+.ink-pink { background: $s2s-pink; color: $s2s-ink; }
+.ink-black { background: $s2s-ink; color: $s2s-paper; }
+.s2s-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 1.5rem; }
+
+/* ---------- Stickers, number tags, and the highlight ---------- */
+.s2s-sticker {
+  display: inline-block; border: var(--s2s-line); padding: 0.3rem 0.75rem;
+  font-family: "Space Mono", monospace; font-weight: 700; font-size: 0.85rem;
+  background: $s2s-sun; color: $s2s-ink; transform: rotate(-3deg);
+}
+.s2s-num { font-family: "Space Mono", monospace; font-weight: 700; background: $s2s-white; color: $s2s-ink; border: var(--s2s-line); padding: 0.1rem 0.5rem; }
+.s2s-highlight { display: inline-block; background: $s2s-tomato; border: var(--s2s-line); padding: 0 0.6rem; transform: rotate(-1.5deg); }
+.s2s-icon { display: inline-flex; background: $s2s-white; border: var(--s2s-line); border-radius: 999px; padding: 6px; }
+.s2s-icon img { width: 52px; height: 52px; }
+
+/* ---------- Flash sheet ---------- */
+.s2s-flash { border: var(--s2s-line); box-shadow: var(--s2s-shadow); padding: 1.5rem; }
+.s2s-flash-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.9rem; }
+.s2s-tile { background: $s2s-white; border: var(--s2s-line); display: flex; flex-direction: column; align-items: center; gap: 0.35rem; padding: 0.9rem 0.5rem; }
+.s2s-tile img { width: 96px; height: 96px; }
+
+/* ---------- Dotwork texture (a nod to the tattoos) ---------- */
+.stipple {
+  background-image: radial-gradient(rgba(17, 17, 17, 0.22) 1.1px, transparent 1.4px);
+  background-size: 7px 7px;
+}
+
+/* ---------- Service ticker band (static, no motion) ---------- */
+.s2s-band {
+  background: $s2s-ink; color: $s2s-sun; border-top: var(--s2s-line); border-bottom: var(--s2s-line);
+  overflow: hidden; white-space: nowrap; padding: 1rem 0; font-weight: 800; font-size: 1.6rem;
+}
+
+/* ---------- Price list ---------- */
+.s2s-prices { border-top: var(--s2s-line); }
+.s2s-prices .row-item { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; padding: 1.1rem 0; border-bottom: var(--s2s-line); font-size: 1.35rem; font-weight: 700; }
+.s2s-price { background: $s2s-sun; border: var(--s2s-line); padding: 0.3rem 0.85rem; font-family: "Space Mono", monospace; font-size: 1.1rem; transform: rotate(-2deg); }
+
+/* ---------- Footer ---------- */
+.nav-footer { border-top: var(--s2s-line); }
+.nav-footer, .nav-footer a { color: $s2s-paper; }
+
+/* ---------- Phones: slightly lighter shadows ---------- */
+@media (max-width: 575.98px) {
+  :root { --s2s-shadow: 4px 4px 0 #{$s2s-ink}; --s2s-shadow-lg: 6px 6px 0 #{$s2s-ink}; }
+  .s2s-flash-grid { gap: 0.6rem; }
+  .s2s-tile img { width: 64px; height: 64px; }
+  .s2s-tile .s2s-label { font-size: 0.62rem; letter-spacing: 0; text-align: center; }
+}
+
+/* ---------- Anyone who turns motion off gets none ---------- */
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+  .s2s-btn:hover { transform: none; }
+}
+
+/* ---------- Page layout helpers ---------- */
+/* Home page hero: words on the left, flash sheet on the right; stacks on phones */
+.s2s-hero { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 3rem; align-items: center; margin: 2.5rem 0 3.5rem; }
+.s2s-hero h1 { margin-top: 1rem; font-size: clamp(2.6rem, 4.6vw, 4.4rem); }
+@media (min-width: 992px) { .s2s-hero { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); } }
+/* Pages with no visible title block */
+body.s2s-no-title #title-block-header { display: none; }
+/* Placeholder note while the site is being built */
+.s2s-todo { border: var(--s2s-line); background: #ffffff; padding: 1rem 1.25rem; font-family: "Space Mono", monospace; font-size: 0.95rem; margin: 2rem 0; }
