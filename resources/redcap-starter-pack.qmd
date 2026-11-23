@@ -1,0 +1,171 @@
+---
+title: "REDCap starter pack"
+subtitle: "A data dictionary template, naming conventions, a pre-launch testing checklist, and ethics form wording"
+author: "Emma Branch, Source to Sea Data"
+date: 2026-11-23
+date-format: "D MMMM YYYY"
+format:
+  html:
+    toc: true
+    toc-title: "Sections"
+    toc-location: right
+    body-classes: s2s-doc
+  docx:
+    toc: false
+format-links: false
+license: "CC BY"
+---
+
+```{=html}
+<div class="s2s-dl">
+  <a class="s2s-btn sun" href="redcap-starter-pack.docx">Download the Word version</a>
+  <a class="s2s-btn kelp" href="redcap-dictionary-template.csv" download>Download the dictionary template (CSV)</a>
+  <a class="s2s-btn" href="../resources.qmd">All resources</a>
+</div>
+```
+
+::: {.s2s-note}
+**Before you start.** This pack is a starting point, not official REDCap guidance. Every institution runs its own REDCap with its own settings, version, and rules, so check with your REDCap administrator. Shared under CC BY 4.0: use and adapt it freely, with credit to Source to Sea Data.
+:::
+
+## How to use this pack
+
+REDCap is brilliant when it's built well and painful when it isn't. Most of the pain comes from decisions made in the first week: variable names, coding, and what gets tested before real data goes in. This pack covers those decisions.
+
+It has four parts:
+
+1. **A data dictionary template** you can download, edit in Excel, and upload to a new project
+2. **Naming conventions** that keep your data tidy for analysis
+3. **A pre-launch testing checklist** to run before you move to production
+4. **Ethics form wording** for the REDCap section of your application
+
+## 1. Data dictionary template
+
+The data dictionary is a spreadsheet that describes every field in your project. You can build a whole project by uploading one, which is often faster and more consistent than clicking through the Online Designer.
+
+The template is an example REDCap data dictionary in CSV format, with two short instruments (enrolment and baseline). It shows the patterns you'll use most:
+
+- A record ID as the first field, which REDCap requires
+- Dates with validation and a sensible minimum and maximum
+- A yes/no field that controls branching logic
+- Identifiers flagged, so they can be removed on export
+- Numbers with units in the variable name and limits that catch typos
+- A multiple choice field with consistent codes
+
+**To use it**
+
+1. Download the CSV and open it in Excel or another spreadsheet program.
+2. Replace the example rows with your own fields, keeping the column headers exactly as they are.
+3. Save as CSV UTF-8 so accents and special characters survive, and check Excel hasn't turned codes into dates or dropped leading zeros. Then upload it in your project under Designer, then Data Dictionary.
+4. Fix anything REDCap flags, and check the result in the Online Designer.
+
+**Columns you'll use most**
+
+| Column | What goes in it |
+|---|---|
+| Variable / Field Name | The variable name (see the naming conventions below) |
+| Form Name | The instrument the field belongs to, in lower case |
+| Field Type | text, notes, radio, dropdown, checkbox, yesno, calc, and so on |
+| Field Label | The question as people will see it |
+| Choices, Calculations, OR Slider Labels | For choice fields, each code and label, with choices separated by a vertical bar (see the template) |
+| Text Validation Type | date_ymd, integer, number, email, and so on |
+| Text Validation Min and Max | Limits that catch impossible values |
+| Identifier? | `y` for anything that could identify a person |
+| Branching Logic | When to show the field, like `[consent_yn] = '1'` |
+| Required Field? | `y` if it must be answered |
+| Field Annotation | Notes for the team, and action tags like `@TODAY` |
+
+## 2. Naming conventions
+
+Good names make analysis faster and mistakes rarer. Pick a convention before you build, write it down, and stick to it.
+
+**Variables**
+
+- Lower case letters, numbers, and underscores only, starting with a letter: `bl_wt_kg`, not `Weight (kg)`
+- Short but readable. Under 26 characters is a good rule, so names survive export to SAS, Stata, SPSS, and R
+- A prefix for each instrument or time point: `bl_` for baseline, `fu1_` for the first follow-up
+- Keep checkbox names extra short: REDCap adds `___1`, `___2`, and so on to each option when you export
+- Units in the name where they matter: `_kg`, `_cm`, `_yrs`
+- Dates end in `_date`, and yes/no questions end in `_yn`
+- The same question gets the same name stem at every time point: `bl_smoke`, `fu1_smoke`
+
+**Codes**
+
+- Yes is always `1` and no is always `0`
+- The same answer gets the same code across every question
+- Missing values are handled consistently. Many REDCap installations offer missing data codes in the project settings, which is better than typing 999 into a number field
+
+**Instruments, events, and groups**
+
+- Instrument names are short, lower case, and describe the content: `baseline`, `delivery`, `followup_6m`
+- Event names say when: `baseline`, `month_6`, `month_12`
+- REDCap adds the arm to unique event names (`baseline_arm_1`), so use those in logic and code
+- Data access group names match how your sites refer to themselves
+
+**Exported files**
+
+- Include the project, the content, and the date: `cohortstudy_baseline_2026-03-01.csv`
+- Never overwrite an export. Keep the raw export and clean a copy
+
+## 3. Pre-launch testing checklist
+
+Run this in development mode, before any real data goes in. Changes are much easier before you move to production.
+
+**Build**
+
+- Every field has a clear label, and the right field type and validation
+- Every choice list uses consistent codes, and the codes match your analysis plan
+- Identifiers are flagged with `y`
+- Calculated fields give the right answer for a few worked examples
+- Required fields are genuinely required, and nothing else is
+
+**Logic**
+
+- Every branching logic rule shows and hides the right fields
+- Skip patterns work for every route through each instrument
+- Validation limits accept real values and reject impossible ones
+
+**Test records**
+
+- At least three test records entered, by different people if possible, following different routes through the instruments
+- One deliberately messy record with edge cases: the youngest and oldest allowed ages, missing answers, and the longest text
+- For longitudinal projects, test records taken through every event
+
+**Surveys and alerts**
+
+- Survey links, invitations, reminders, and completion messages tested by email
+- Alerts and notifications fire when they should, and go to the right people
+
+**Users and exports**
+
+- User roles give each person only the access they need
+- Data access groups separate sites correctly
+- A test export opens cleanly in your analysis software, with the labels and codes you expect
+- A de-identified export removes everything flagged as an identifier
+
+**Before you move to production**
+
+- Test records deleted, or clearly marked
+- The data dictionary saved and versioned as your build record
+- The team trained, with a short guide on data entry rules
+- A plan for changes after launch: who requests them, who approves them, and who checks them in draft mode before they're submitted for approval
+
+## 4. Ethics form wording
+
+Most ethics applications ask how and where electronic data will be collected and stored. This generic wording is a starting point. Confirm every detail with your REDCap administrator and privacy office, and delete anything that doesn't apply.
+
+> Study data will be collected and managed using REDCap (Research Electronic Data Capture), a secure, web-based application for building and managing online surveys and databases. REDCap is hosted by [institution] on servers located in Canada, and is maintained by [institution's IT or research computing service].
+>
+> Access to the study's REDCap project is restricted to named members of the research team, using individual institutional accounts. Each person's access is limited to the data and functions they need for their role, and access is removed when they leave the study. REDCap records an audit trail of all data entry, changes, and exports.
+>
+> Direct identifiers will be stored in a separate instrument with restricted access, and will be flagged as identifiers so they can be removed from exported data. Data exported for analysis will be de-identified and stored on [secure location]. Data will be retained for [number] years after [event], as required by [policy], and then securely destroyed.
+
+---
+
+::: {.content-visible when-format="html"}
+*Starter pack by Source to Sea Data, shared under CC BY 4.0. REDCap is developed by Vanderbilt University; this pack isn't affiliated with or endorsed by REDCap or Vanderbilt. Need a project built properly? The [REDCap project build](../services.qmd#redcap) package starts at $1,500.*
+:::
+
+::: {.content-visible unless-format="html"}
+*Starter pack by Source to Sea Data, shared under CC BY 4.0. REDCap is developed by Vanderbilt University; this pack isn't affiliated with or endorsed by REDCap or Vanderbilt.*
+:::

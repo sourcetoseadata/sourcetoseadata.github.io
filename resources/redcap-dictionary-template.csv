@@ -1,0 +1,12 @@
+Variable / Field Name,Form Name,Section Header,Field Type,Field Label,"Choices, Calculations, OR Slider Labels",Field Note,Text Validation Type OR Show Slider Number,Text Validation Min,Text Validation Max,Identifier?,Branching Logic (Show field only if...),Required Field?,Custom Alignment,Question Number (surveys only),Matrix Group Name,Matrix Ranking?,Field Annotation
+record_id,enrolment,,text,Record ID,,,,,,,,,,,,,
+enrol_date,enrolment,Enrolment,text,Date of enrolment,,,date_ymd,2026-01-01,today,,,y,,,,,@TODAY
+consent_yn,enrolment,,yesno,Has the participant given written consent?,,,,,,,,y,,,,,
+consent_date,enrolment,,text,Date consent was signed,,,date_ymd,,today,,[consent_yn] = '1',y,,,,,
+first_name,enrolment,Contact details,text,First name,,,,,,y,[consent_yn] = '1',,,,,,
+email,enrolment,,text,Email address,,,email,,,y,[consent_yn] = '1',,,,,,
+bl_age_yrs,baseline,Demographics,text,Age,,In completed years,integer,16,55,,,y,,,,,
+bl_wt_kg,baseline,,text,Weight,,In kilograms,number_1dp,30,250,,,,,,,,
+bl_smoke,baseline,,radio,Do you currently smoke?,"1, Yes, daily | 2, Yes, sometimes | 0, No",,,,,,,y,,,,,
+bl_smoke_n,baseline,,text,"How many cigarettes a day, on average?",,,integer,0,100,,[bl_smoke] = '1' or [bl_smoke] = '2',,,,,,
+bl_notes,baseline,,notes,Anything else we should know?,,,,,,,,,,,,,

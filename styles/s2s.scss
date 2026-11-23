@@ -241,3 +241,6 @@ body.s2s-no-title #title-block-header { display: none; }
 .s2s-doc blockquote p { margin: 0 0 0.6rem; }
 .s2s-doc blockquote p:last-child { margin: 0; }
 .s2s-dl { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1.5rem 0; }
+
+/* Inline code: ink on white, to match the outlines */
+p code, li code, td code { color: $s2s-ink; background: #ffffff; border: 1px solid #{$s2s-ink}; padding: 0.05rem 0.3rem; }

@@ -21,11 +21,12 @@ Templates, checklists, and wording blocks for research data work in BC. Free to 
     <span>A plain-language data management plan template, with guidance and example wording for each section.</span>
     <span style="font-weight:800;text-decoration:underline">Have a look</span>
   </a>
-  <div class="s2s-card s2s-res s2s-soon">
-    <span class="s2s-label">Coming soon</span>
+  <a class="s2s-card s2s-res ink-kelp" href="resources/redcap-starter-pack.qmd">
+    <span class="s2s-label">Word + web + CSV · CC BY 4.0</span>
     <strong style="font-size:1.35rem;line-height:1.2">REDCap starter pack</strong>
-    <span>Dictionary template, naming conventions, and a pre-launch testing checklist.</span>
-  </div>
+    <span>A data dictionary template, naming conventions, a pre-launch testing checklist, and ethics form wording.</span>
+    <span style="font-weight:800;text-decoration:underline">Have a look</span>
+  </a>
   <div class="s2s-card s2s-res s2s-soon">
     <span class="s2s-label">Coming soon</span>
     <strong style="font-size:1.35rem;line-height:1.2">Ethics application wording blocks</strong>

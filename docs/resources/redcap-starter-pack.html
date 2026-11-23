@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-GB" xml:lang="en-GB"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Emma Branch, Source to Sea Data">
+<meta name="dcterms.date" content="2026-11-23">
+
+<title>REDCap starter pack – Source to Sea Data</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<link href="../assets/motifs/dog-rose.svg" rel="icon" type="image/svg+xml">
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-06df27c8158acedd5d263560cd4ba62e.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-07e23dae4c3757ea2bcd5d8a79ca1ee5.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-06df27c8158acedd5d263560cd4ba62e.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-f26efb3d22ab1bb97b2befb66f5a5fbe.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-293f9d2ccad2eb5253c0a432a26cae97.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-f26efb3d22ab1bb97b2befb66f5a5fbe.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-fixed s2s-doc quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../assets/motifs/dog-rose.svg" alt="Source to Sea Data home" class="navbar-logo light-content">
+    <img src="../assets/motifs/dog-rose.svg" alt="Source to Sea Data home" class="navbar-logo dark-content">
+    </a>
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Source to Sea Data</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../services.html"> 
+<span class="menu-text">Services</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../work.html"> 
+<span class="menu-text">Work</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../resources.html"> 
+<span class="menu-text">Resources</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../contact.html"> 
+<span class="menu-text">Contact</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Sections</h2>
+   
+  <ul>
+  <li><a href="#how-to-use-this-pack" id="toc-how-to-use-this-pack" class="nav-link active" data-scroll-target="#how-to-use-this-pack">How to use this pack</a></li>
+  <li><a href="#data-dictionary-template" id="toc-data-dictionary-template" class="nav-link" data-scroll-target="#data-dictionary-template">1. Data dictionary template</a></li>
+  <li><a href="#naming-conventions" id="toc-naming-conventions" class="nav-link" data-scroll-target="#naming-conventions">2. Naming conventions</a></li>
+  <li><a href="#pre-launch-testing-checklist" id="toc-pre-launch-testing-checklist" class="nav-link" data-scroll-target="#pre-launch-testing-checklist">3. Pre-launch testing checklist</a></li>
+  <li><a href="#ethics-form-wording" id="toc-ethics-form-wording" class="nav-link" data-scroll-target="#ethics-form-wording">4. Ethics form wording</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">REDCap starter pack</h1>
+<p class="subtitle lead">A data dictionary template, naming conventions, a pre-launch testing checklist, and ethics form wording</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Emma Branch, Source to Sea Data </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">23 November 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="s2s-dl">
+  <a class="s2s-btn sun" href="redcap-starter-pack.docx">Download the Word version</a>
+  <a class="s2s-btn kelp" href="redcap-dictionary-template.csv" download="">Download the dictionary template (CSV)</a>
+  <a class="s2s-btn" href="../resources.html">All resources</a>
+</div>
+<div class="s2s-note">
+<p><strong>Before you start.</strong> This pack is a starting point, not official REDCap guidance. Every institution runs its own REDCap with its own settings, version, and rules, so check with your REDCap administrator. Shared under CC BY 4.0: use and adapt it freely, with credit to Source to Sea Data.</p>
+</div>
+<section id="how-to-use-this-pack" class="level2">
+<h2 class="anchored" data-anchor-id="how-to-use-this-pack">How to use this pack</h2>
+<p>REDCap is brilliant when it’s built well and painful when it isn’t. Most of the pain comes from decisions made in the first week: variable names, coding, and what gets tested before real data goes in. This pack covers those decisions.</p>
+<p>It has four parts:</p>
+<ol type="1">
+<li><strong>A data dictionary template</strong> you can download, edit in Excel, and upload to a new project</li>
+<li><strong>Naming conventions</strong> that keep your data tidy for analysis</li>
+<li><strong>A pre-launch testing checklist</strong> to run before you move to production</li>
+<li><strong>Ethics form wording</strong> for the REDCap section of your application</li>
+</ol>
+</section>
+<section id="data-dictionary-template" class="level2">
+<h2 class="anchored" data-anchor-id="data-dictionary-template">1. Data dictionary template</h2>
+<p>The data dictionary is a spreadsheet that describes every field in your project. You can build a whole project by uploading one, which is often faster and more consistent than clicking through the Online Designer.</p>
+<p>The template is an example REDCap data dictionary in CSV format, with two short instruments (enrolment and baseline). It shows the patterns you’ll use most:</p>
+<ul>
+<li>A record ID as the first field, which REDCap requires</li>
+<li>Dates with validation and a sensible minimum and maximum</li>
+<li>A yes/no field that controls branching logic</li>
+<li>Identifiers flagged, so they can be removed on export</li>
+<li>Numbers with units in the variable name and limits that catch typos</li>
+<li>A multiple choice field with consistent codes</li>
+</ul>
+<p><strong>To use it</strong></p>
+<ol type="1">
+<li>Download the CSV and open it in Excel or another spreadsheet program.</li>
+<li>Replace the example rows with your own fields, keeping the column headers exactly as they are.</li>
+<li>Save as CSV UTF-8 so accents and special characters survive, and check Excel hasn’t turned codes into dates or dropped leading zeros. Then upload it in your project under Designer, then Data Dictionary.</li>
+<li>Fix anything REDCap flags, and check the result in the Online Designer.</li>
+</ol>
+<p><strong>Columns you’ll use most</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Column</th>
+<th>What goes in it</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Variable / Field Name</td>
+<td>The variable name (see the naming conventions below)</td>
+</tr>
+<tr class="even">
+<td>Form Name</td>
+<td>The instrument the field belongs to, in lower case</td>
+</tr>
+<tr class="odd">
+<td>Field Type</td>
+<td>text, notes, radio, dropdown, checkbox, yesno, calc, and so on</td>
+</tr>
+<tr class="even">
+<td>Field Label</td>
+<td>The question as people will see it</td>
+</tr>
+<tr class="odd">
+<td>Choices, Calculations, OR Slider Labels</td>
+<td>For choice fields, each code and label, with choices separated by a vertical bar (see the template)</td>
+</tr>
+<tr class="even">
+<td>Text Validation Type</td>
+<td>date_ymd, integer, number, email, and so on</td>
+</tr>
+<tr class="odd">
+<td>Text Validation Min and Max</td>
+<td>Limits that catch impossible values</td>
+</tr>
+<tr class="even">
+<td>Identifier?</td>
+<td><code>y</code> for anything that could identify a person</td>
+</tr>
+<tr class="odd">
+<td>Branching Logic</td>
+<td>When to show the field, like <code>[consent_yn] = '1'</code></td>
+</tr>
+<tr class="even">
+<td>Required Field?</td>
+<td><code>y</code> if it must be answered</td>
+</tr>
+<tr class="odd">
+<td>Field Annotation</td>
+<td>Notes for the team, and action tags like <code>@TODAY</code></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="naming-conventions" class="level2">
+<h2 class="anchored" data-anchor-id="naming-conventions">2. Naming conventions</h2>
+<p>Good names make analysis faster and mistakes rarer. Pick a convention before you build, write it down, and stick to it.</p>
+<p><strong>Variables</strong></p>
+<ul>
+<li>Lower case letters, numbers, and underscores only, starting with a letter: <code>bl_wt_kg</code>, not <code>Weight (kg)</code></li>
+<li>Short but readable. Under 26 characters is a good rule, so names survive export to SAS, Stata, SPSS, and R</li>
+<li>A prefix for each instrument or time point: <code>bl_</code> for baseline, <code>fu1_</code> for the first follow-up</li>
+<li>Keep checkbox names extra short: REDCap adds <code>___1</code>, <code>___2</code>, and so on to each option when you export</li>
+<li>Units in the name where they matter: <code>_kg</code>, <code>_cm</code>, <code>_yrs</code></li>
+<li>Dates end in <code>_date</code>, and yes/no questions end in <code>_yn</code></li>
+<li>The same question gets the same name stem at every time point: <code>bl_smoke</code>, <code>fu1_smoke</code></li>
+</ul>
+<p><strong>Codes</strong></p>
+<ul>
+<li>Yes is always <code>1</code> and no is always <code>0</code></li>
+<li>The same answer gets the same code across every question</li>
+<li>Missing values are handled consistently. Many REDCap installations offer missing data codes in the project settings, which is better than typing 999 into a number field</li>
+</ul>
+<p><strong>Instruments, events, and groups</strong></p>
+<ul>
+<li>Instrument names are short, lower case, and describe the content: <code>baseline</code>, <code>delivery</code>, <code>followup_6m</code></li>
+<li>Event names say when: <code>baseline</code>, <code>month_6</code>, <code>month_12</code></li>
+<li>REDCap adds the arm to unique event names (<code>baseline_arm_1</code>), so use those in logic and code</li>
+<li>Data access group names match how your sites refer to themselves</li>
+</ul>
+<p><strong>Exported files</strong></p>
+<ul>
+<li>Include the project, the content, and the date: <code>cohortstudy_baseline_2026-03-01.csv</code></li>
+<li>Never overwrite an export. Keep the raw export and clean a copy</li>
+</ul>
+</section>
+<section id="pre-launch-testing-checklist" class="level2">
+<h2 class="anchored" data-anchor-id="pre-launch-testing-checklist">3. Pre-launch testing checklist</h2>
+<p>Run this in development mode, before any real data goes in. Changes are much easier before you move to production.</p>
+<p><strong>Build</strong></p>
+<ul>
+<li>Every field has a clear label, and the right field type and validation</li>
+<li>Every choice list uses consistent codes, and the codes match your analysis plan</li>
+<li>Identifiers are flagged with <code>y</code></li>
+<li>Calculated fields give the right answer for a few worked examples</li>
+<li>Required fields are genuinely required, and nothing else is</li>
+</ul>
+<p><strong>Logic</strong></p>
+<ul>
+<li>Every branching logic rule shows and hides the right fields</li>
+<li>Skip patterns work for every route through each instrument</li>
+<li>Validation limits accept real values and reject impossible ones</li>
+</ul>
+<p><strong>Test records</strong></p>
+<ul>
+<li>At least three test records entered, by different people if possible, following different routes through the instruments</li>
+<li>One deliberately messy record with edge cases: the youngest and oldest allowed ages, missing answers, and the longest text</li>
+<li>For longitudinal projects, test records taken through every event</li>
+</ul>
+<p><strong>Surveys and alerts</strong></p>
+<ul>
+<li>Survey links, invitations, reminders, and completion messages tested by email</li>
+<li>Alerts and notifications fire when they should, and go to the right people</li>
+</ul>
+<p><strong>Users and exports</strong></p>
+<ul>
+<li>User roles give each person only the access they need</li>
+<li>Data access groups separate sites correctly</li>
+<li>A test export opens cleanly in your analysis software, with the labels and codes you expect</li>
+<li>A de-identified export removes everything flagged as an identifier</li>
+</ul>
+<p><strong>Before you move to production</strong></p>
+<ul>
+<li>Test records deleted, or clearly marked</li>
+<li>The data dictionary saved and versioned as your build record</li>
+<li>The team trained, with a short guide on data entry rules</li>
+<li>A plan for changes after launch: who requests them, who approves them, and who checks them in draft mode before they’re submitted for approval</li>
+</ul>
+</section>
+<section id="ethics-form-wording" class="level2">
+<h2 class="anchored" data-anchor-id="ethics-form-wording">4. Ethics form wording</h2>
+<p>Most ethics applications ask how and where electronic data will be collected and stored. This generic wording is a starting point. Confirm every detail with your REDCap administrator and privacy office, and delete anything that doesn’t apply.</p>
+<blockquote class="blockquote">
+<p>Study data will be collected and managed using REDCap (Research Electronic Data Capture), a secure, web-based application for building and managing online surveys and databases. REDCap is hosted by [institution] on servers located in Canada, and is maintained by [institution’s IT or research computing service].</p>
+<p>Access to the study’s REDCap project is restricted to named members of the research team, using individual institutional accounts. Each person’s access is limited to the data and functions they need for their role, and access is removed when they leave the study. REDCap records an audit trail of all data entry, changes, and exports.</p>
+<p>Direct identifiers will be stored in a separate instrument with restricted access, and will be flagged as identifiers so they can be removed from exported data. Data exported for analysis will be de-identified and stored on [secure location]. Data will be retained for [number] years after [event], as required by [policy], and then securely destroyed.</p>
+</blockquote>
+<hr>
+<p><em>Starter pack by Source to Sea Data, shared under CC BY 4.0. REDCap is developed by Vanderbilt University; this pack isn’t affiliated with or endorsed by REDCap or Vanderbilt. Need a project built properly? The <a href="../services.html#redcap">REDCap project build</a> package starts at $1,500.</em></p>
+
+
+</section>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by/4.0/deed.en_gb">CC BY 4.0</a></div></div></section></div></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Emma Branch | Source to Sea Data</p>
+</div>   
+    <div class="nav-footer-center">
+<p><a href="../privacy.html">Privacy</a></p>
+</div>
+    <div class="nav-footer-right">
+<p>British Columbia. Powered by R, SAS, and Cumbrian stubbornness.</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

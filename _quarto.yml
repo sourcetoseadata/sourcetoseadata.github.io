@@ -10,8 +10,10 @@ project:
     - contact.qmd
     - privacy.qmd
     - resources/dmp-template.qmd
+    - resources/redcap-starter-pack.qmd
   resources:
     - .nojekyll
+    - resources/redcap-dictionary-template.csv
 
 website:
   title: "Source to Sea Data"

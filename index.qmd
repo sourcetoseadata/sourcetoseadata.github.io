@@ -123,7 +123,7 @@ From database design to the final map. REDCap builds, data plans, analysis in R 
     <span>A plain-language template with example wording.</span>
     <span style="font-weight:800;text-decoration:underline">Have a look</span>
   </a>
-  <a class="s2s-card s2s-res" href="resources.qmd">
+  <a class="s2s-card s2s-res" href="resources/redcap-starter-pack.qmd">
     <span class="s2s-label">Word + web · CC BY 4.0</span>
     <strong style="font-size:1.35rem;line-height:1.2">REDCap starter pack</strong>
     <span>Dictionary template, naming conventions, and a pre-launch testing checklist.</span>
