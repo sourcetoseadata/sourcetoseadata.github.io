@@ -38,6 +38,115 @@ From database design to the final map. REDCap builds, data plans, analysis in R 
 
 ::::
 
-::: {.s2s-todo .column-page}
-Placeholder: the rest of the home page (whales showpiece, services, packages, resources, and contact) arrives in Step 5.
+```{=html}
+<div class="s2s-band column-screen" aria-label="Services at a glance"><div class="s2s-band-inner"><span>REDCap</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Data plans</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Data access</span><img src="assets/motifs/sparkle.svg" alt=""> <span>R and SAS</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Maps</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Dashboards</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Scrollytelling</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Indicators</span><img src="assets/motifs/sparkle.svg" alt=""> <span>REDCap</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Data plans</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Data access</span><img src="assets/motifs/sparkle.svg" alt=""> <span>R and SAS</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Maps</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Dashboards</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Scrollytelling</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Indicators</span><img src="assets/motifs/sparkle.svg" alt=""></div></div>
+```
+
+::: {.s2s-section .column-page}
+```{=html}
+<div class="s2s-show ink-cobalt">
+  <div class="s2s-show-text">
+    <span class="s2s-sticker" style="align-self:flex-start">The showpiece</span>
+    <h2>More whales, or more watchers?</h2>
+    <p style="font-size:1.15rem;line-height:1.55;margin:0">Whale sightings in the Salish Sea keep climbing. So does the number of people looking. A scrolling data story about telling the two apart, with sound.</p>
+    <div><a class="s2s-btn" href="https://emmabranch.github.io/salish-sea-whales/">Read the story</a></div>
+  </div>
+  <div class="s2s-show-img"><img src="assets/img/whales-card.png" alt="Title card for the Whales of the Salish Sea data story"></div>
+</div>
+```
+:::
+
+::: {.s2s-section .column-page}
+```{=html}
+<div class="s2s-section-head"><h2>What I do</h2><p>Five things, done properly. Pick one, or pick the lot.</p></div>
+<div class="s2s-grid">
+  <div class="s2s-card s2s-svc ink-sun">
+    <div class="s2s-svc-top"><span class="s2s-num">01</span><span class="s2s-icon"><img src="assets/motifs/bumblebee.svg" alt=""></span></div>
+    <h3>REDCap design, setup, and training</h3>
+    <p>Databases built properly the first time, with a data dictionary a human can read.</p>
+    <p class="mono" style="font-size:0.8rem;font-weight:700">Builds the hive.</p>
+  </div>
+  <div class="s2s-card s2s-svc ink-pink">
+    <div class="s2s-svc-top"><span class="s2s-num">02</span><span class="s2s-icon"><img src="assets/motifs/thistle.svg" alt=""></span></div>
+    <h3>Data management plans, data management, and data access support</h3>
+    <p>DMPs, Population Data BC requests, PIAs, and OCAP, sorted before the deadline rather than after it.</p>
+    <p class="mono" style="font-size:0.8rem;font-weight:700">Prickly paperwork, handled.</p>
+  </div>
+  <div class="s2s-card s2s-svc ink-kelp">
+    <div class="s2s-svc-top"><span class="s2s-num">03</span><span class="s2s-icon"><img src="assets/motifs/salmon.svg" alt=""></span></div>
+    <h3>Data analysis, cleaning, and quality checks in R or SAS</h3>
+    <p>Reproducible code, tidy data, and checks that catch the odd 999 before a reviewer does.</p>
+    <p class="mono" style="font-size:0.8rem;font-weight:700">Swims upstream through messy data.</p>
+  </div>
+  <div class="s2s-card s2s-svc ink-cobalt">
+    <div class="s2s-svc-top"><span class="s2s-num">04</span><span class="s2s-icon"><img src="assets/motifs/dog-rose.svg" alt=""></span></div>
+    <h3>Data visualisation, maps, dashboards, and scrollytelling</h3>
+    <p>Figures for papers, maps for funders, and stories for everyone else.</p>
+    <p class="mono" style="font-size:0.8rem;font-weight:700">Makes it look good.</p>
+  </div>
+  <div class="s2s-card s2s-svc ink-tomato">
+    <div class="s2s-svc-top"><span class="s2s-num">05</span><span class="s2s-icon"><img src="assets/motifs/jellyfish.svg" alt=""></span></div>
+    <h3>Program monitoring and indicators</h3>
+    <p>Indicator frameworks and reporting that survive contact with real data.</p>
+    <p class="mono" style="font-size:0.8rem;font-weight:700">Drifts along, keeping count.</p>
+  </div>
+</div>
+<p style="margin-top:1.5rem"><a href="services.qmd" style="font-weight:800">More about each service</a></p>
+```
+:::
+
+::: {.s2s-section .column-page}
+```{=html}
+<div class="s2s-split">
+  <div>
+    <h2 style="margin-top:0">Packages, from</h2>
+    <p class="lede">Fixed prices, because grant budgets don't do surprises. Anything else is by quote, and odds and ends are $110 an hour.</p>
+  </div>
+  <div class="s2s-prices">
+    <div class="row-item"><span>DMP review or write</span><span class="s2s-price">from $750</span></div>
+    <div class="row-item"><span>Data access application support</span><span class="s2s-price">from $1,000</span></div>
+    <div class="row-item"><span>REDCap project build</span><span class="s2s-price">from $1,500</span></div>
+    <div class="row-item"><span>Single map or figure set</span><span class="s2s-price">from $900</span></div>
+    <div class="row-item"><span>Dashboard</span><span class="s2s-price">from $2,500</span></div>
+  </div>
+</div>
+```
+:::
+
+::: {.s2s-section .column-page}
+```{=html}
+<div class="s2s-section-head"><h2>Free to steal</h2><p>With credit, please. Templates, checklists, and wording blocks.</p></div>
+<div class="s2s-grid">
+  <a class="s2s-card s2s-res" href="resources.qmd">
+    <span class="s2s-label">Word + web · CC BY 4.0</span>
+    <strong style="font-size:1.35rem;line-height:1.2">DMP template for BC health research</strong>
+    <span>A plain-language template with example wording.</span>
+    <span style="font-weight:800;text-decoration:underline">Have a look</span>
+  </a>
+  <a class="s2s-card s2s-res" href="resources.qmd">
+    <span class="s2s-label">Word + web · CC BY 4.0</span>
+    <strong style="font-size:1.35rem;line-height:1.2">REDCap starter pack</strong>
+    <span>Dictionary template, naming conventions, and a pre-launch testing checklist.</span>
+    <span style="font-weight:800;text-decoration:underline">Have a look</span>
+  </a>
+  <a class="s2s-card s2s-res" href="resources.qmd">
+    <span class="s2s-label">Word + web · CC BY 4.0</span>
+    <strong style="font-size:1.35rem;line-height:1.2">Ethics application wording blocks</strong>
+    <span>Generic text for storage, retention, de-identification, and linkage.</span>
+    <span style="font-weight:800;text-decoration:underline">Have a look</span>
+  </a>
+</div>
+```
+:::
+
+::: {.s2s-section .column-page}
+```{=html}
+<div class="s2s-card big ink-tomato stipple s2s-cta">
+  <div style="max-width:640px">
+    <h2>Grant deadline looming?</h2>
+    <p style="font-size:1.2rem;line-height:1.5;margin:0">Email or a video call. No phone calls, for everyone's sake. I usually reply within [X] working days.</p>
+  </div>
+  <a class="s2s-btn sun" href="contact.qmd">Get in touch</a>
+</div>
+```
 :::
