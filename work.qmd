@@ -1,7 +1,92 @@
 ---
-title: "Work"
+pagetitle: "Work | Source to Sea Data"
 ---
 
-::: {.s2s-todo}
-Placeholder: this page arrives in Step 7.
+::: {.s2s-page-head .column-page}
+[Selected projects]{.s2s-sticker}
+
+# The work
+
+::: {.lede}
+Work I've done for others stays confidential, so these are personal projects built on open or synthetic data. They show how I work before we start. Each one links to the full thing.
+:::
+:::
+
+::: {.column-page}
+```{=html}
+<div class="s2s-work">
+  <div class="s2s-card big s2s-proj featured ink-cobalt">
+    <div class="s2s-proj-top"><span class="s2s-sticker">The showpiece</span><span class="s2s-icon"><img src="assets/motifs/seal.svg" alt=""></span></div>
+    <h2 class="s2s-proj-title">More whales, or more watchers?</h2>
+    <p>Whale sightings in the Salish Sea keep climbing, and so does the number of people looking. A scrolling data story, with sound, about telling the two apart.</p>
+    <p class="s2s-tools">OBIS sightings · R · D3 · Quarto</p>
+    <div class="s2s-tags" aria-label="Related services"><a href="services.qmd#visualisation">Visualisation</a><a href="services.qmd#visualisation">Maps</a><a href="services.qmd#analysis">Analysis</a></div>
+    <a class="s2s-btn sun" href="https://emmabranch.github.io/salish-sea-whales/">Read the story</a>
+  </div>
+  <div class="s2s-card big s2s-proj ink-tomato">
+    <div class="s2s-proj-top"><span class="s2s-sticker">Open data</span><span class="s2s-icon"><img src="assets/motifs/salmon.svg" alt=""></span></div>
+    <h2 class="s2s-proj-title">BC Salmon Explorer</h2>
+    <p>Decades of salmon spawner counts across BC, explored by conservation unit, with trend models and flags where the data are thin.</p>
+    <p class="s2s-tools">R · Shiny</p>
+    <div class="s2s-tags" aria-label="Related services"><a href="services.qmd#visualisation">Dashboards</a><a href="services.qmd#analysis">Analysis</a></div>
+    <a class="s2s-btn sun" href="https://emmabranch.shinyapps.io/bc-salmon-explorer/">Open the app</a>
+  </div>
+  <div class="s2s-card big s2s-proj ">
+    <div class="s2s-proj-top"><span class="s2s-sticker">Open data</span><span class="s2s-icon"><img src="assets/motifs/lighthouse.svg" alt=""></span></div>
+    <h2 class="s2s-proj-title">BC lightstation sea temperatures</h2>
+    <p>Decades of lightstation sea temperatures, run through automated quality checks, documented, and published as a citable dataset, mapping the 2014 to 2016 marine heatwave.</p>
+    <p class="s2s-tools">R · Quarto</p>
+    <div class="s2s-tags" aria-label="Related services"><a href="services.qmd#data-plans">Data management</a><a href="services.qmd#analysis">Quality checks</a></div>
+    <a class="s2s-btn sun" href="https://emmabranch.github.io/bc-lightstation-qc/">See the project</a>
+  </div>
+  <div class="s2s-card big s2s-proj ink-sun">
+    <div class="s2s-proj-top"><span class="s2s-sticker">Synthetic data</span><span class="s2s-icon"><img src="assets/motifs/bumblebee.svg" alt=""></span></div>
+    <h2 class="s2s-proj-title">REDCap starter kit</h2>
+    <p>Pulls records from REDCap, uses the project's own data dictionary to clean and label them, runs data quality checks, and renders a status report. Shown on a fictional pregnancy cohort.</p>
+    <p class="s2s-tools">REDCapR · R · Quarto</p>
+    <div class="s2s-tags" aria-label="Related services"><a href="services.qmd#redcap">REDCap</a><a href="services.qmd#analysis">Analysis</a></div>
+    <a class="s2s-btn sun" href="https://emmabranch.github.io/redcap-starter-kit/">See the project</a>
+  </div>
+  <div class="s2s-card big s2s-proj ink-pink">
+    <div class="s2s-proj-top"><span class="s2s-sticker">Open data</span><span class="s2s-icon"><img src="assets/motifs/house.svg" alt=""></span></div>
+    <h2 class="s2s-proj-title">BC housing indicators</h2>
+    <p>Tracks progress on housing for the 40 BC municipalities with provincial housing targets, in one scorecard with clear indicator definitions.</p>
+    <p class="s2s-tools">R · Quarto</p>
+    <div class="s2s-tags" aria-label="Related services"><a href="services.qmd#indicators">Indicators</a><a href="services.qmd#visualisation">Dashboards</a></div>
+    <a class="s2s-btn sun" href="https://emmabranch.github.io/bc-housing-indicators/">See the project</a>
+  </div>
+  <div class="s2s-card big s2s-proj ink-kelp">
+    <div class="s2s-proj-top"><span class="s2s-sticker">Open data</span><span class="s2s-icon"><img src="assets/motifs/dog-rose.svg" alt=""></span></div>
+    <h2 class="s2s-proj-title">VCH climate equity profile</h2>
+    <p>Social vulnerability and access to green space across Vancouver Coastal Health communities, mapped side by side.</p>
+    <p class="s2s-tools">R · Quarto · leaflet</p>
+    <div class="s2s-tags" aria-label="Related services"><a href="services.qmd#visualisation">Maps</a><a href="services.qmd#indicators">Indicators</a></div>
+    <a class="s2s-btn sun" href="https://emmabranch.github.io/vch-climate-equity-profile/">See the project</a>
+  </div>
+  <div class="s2s-card big s2s-proj s2s-exp stipple">
+    <div class="s2s-proj-top"><span class="s2s-sticker">Professional experience</span><span class="s2s-icon"><img src="assets/motifs/sparkle.svg" alt=""></span></div>
+    <h2 class="s2s-proj-title">Ten years on real projects</h2>
+    <ul>
+      <li>Running a provincial perinatal registry's research data access</li>
+      <li>Building REDCap databases for multi-site studies</li>
+      <li>Setting up hospital infection surveillance</li>
+    </ul>
+    <p>The details stay confidential, but I'm happy to talk about how I'd approach yours.</p>
+    <a class="s2s-exp-link" href="contact.qmd">Get in touch</a>
+  </div>
+</div>
+<p class="mono" style="font-size:0.85rem;color:#5A544A;margin:1.5rem 0 0">These projects aren't affiliated with or endorsed by the organisations whose data they use.</p>
+```
+:::
+
+::: {.column-page}
+```{=html}
+<div class="s2s-card big ink-tomato stipple s2s-cta" style="margin-top:4rem">
+  <div style="max-width:640px">
+    <h2>Want something like this for your project?</h2>
+    <p style="font-size:1.2rem;line-height:1.5;margin:0">Tell me what you're working on and I'll tell you what's possible.</p>
+  </div>
+  <a class="s2s-btn sun" href="contact.qmd">Get in touch</a>
+</div>
+```
 :::
