@@ -80,7 +80,7 @@ From database design to the final map. REDCap builds, data plans, analysis in R 
   </div>
   <div class="s2s-card s2s-svc ink-cobalt">
     <div class="s2s-svc-top"><span class="s2s-num">04</span><span class="s2s-icon"><img src="assets/motifs/dog-rose.svg" alt=""></span></div>
-    <h3>Data visualisation, maps, dashboards, and scrollytelling</h3>
+    <h3>Data visualization, maps, dashboards, and scrollytelling</h3>
     <p>Figures for papers, maps for funders, and stories for everyone else.</p>
     <p class="mono" style="font-size:0.8rem;font-weight:700">Makes it look good.</p>
   </div>
@@ -129,7 +129,7 @@ From database design to the final map. REDCap builds, data plans, analysis in R 
     <span>Dictionary template, naming conventions, and a pre-launch testing checklist.</span>
     <span style="font-weight:800;text-decoration:underline">Have a look</span>
   </a>
-  <a class="s2s-card s2s-res" href="resources.qmd">
+  <a class="s2s-card s2s-res" href="resources/ethics-wording.qmd">
     <span class="s2s-label">Word + web · CC BY 4.0</span>
     <strong style="font-size:1.35rem;line-height:1.2">Ethics application wording blocks</strong>
     <span>Generic text for storage, retention, de-identification, and linkage.</span>

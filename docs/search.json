@@ -1,150 +1,80 @@
 [
   {
-    "objectID": "resources/redcap-starter-pack.html",
-    "href": "resources/redcap-starter-pack.html",
-    "title": "REDCap starter pack",
+    "objectID": "resources/ethics-wording.html",
+    "href": "resources/ethics-wording.html",
+    "title": "Ethics application wording blocks",
     "section": "",
-    "text": "Download the Word version\n  Download the dictionary template (CSV)\n  All resources"
+    "text": "Download the Word version\n  All resources"
   },
   {
-    "objectID": "resources/redcap-starter-pack.html#how-to-use-this-pack",
-    "href": "resources/redcap-starter-pack.html#how-to-use-this-pack",
-    "title": "REDCap starter pack",
-    "section": "How to use this pack",
-    "text": "How to use this pack\nREDCap is brilliant when it’s built well and painful when it isn’t. Most of the pain comes from decisions made in the first week: variable names, coding, and what gets tested before real data goes in. This pack covers those decisions.\nIt has four parts:\n\nA data dictionary template you can download, edit in Excel, and upload to a new project\nNaming conventions that keep your data tidy for analysis\nA pre-launch testing checklist to run before you move to production\nEthics form wording for the REDCap section of your application"
+    "objectID": "resources/ethics-wording.html#how-to-use-these-blocks",
+    "href": "resources/ethics-wording.html#how-to-use-these-blocks",
+    "title": "Ethics application wording blocks",
+    "section": "How to use these blocks",
+    "text": "How to use these blocks\nEthics applications ask the same data questions again and again: where will the data live, who can see it, how will you protect identities, how long will you keep it, and what happens at the end. These blocks give you plain, specific wording for each, so you can spend your time on the parts of the application that are actually about your study.\nEach block has:\n\nWhen to use it\nExample wording, with [square brackets] where your details go\nAdapt it: what to check and change\n\nEthics boards notice wording that’s been copied without being adapted. Treat these as a first draft, make sure every sentence is true for your study, and keep the wording consistent with your data management plan and any privacy impact assessment."
   },
   {
-    "objectID": "resources/redcap-starter-pack.html#data-dictionary-template",
-    "href": "resources/redcap-starter-pack.html#data-dictionary-template",
-    "title": "REDCap starter pack",
-    "section": "1. Data dictionary template",
-    "text": "1. Data dictionary template\nThe data dictionary is a spreadsheet that describes every field in your project. You can build a whole project by uploading one, which is often faster and more consistent than clicking through the Online Designer.\nThe template is an example REDCap data dictionary in CSV format, with two short instruments (enrolment and baseline). It shows the patterns you’ll use most:\n\nA record ID as the first field, which REDCap requires\nDates with validation and a sensible minimum and maximum\nA yes/no field that controls branching logic\nIdentifiers flagged, so they can be removed on export\nNumbers with units in the variable name and limits that catch typos\nA multiple choice field with consistent codes\n\nTo use it\n\nDownload the CSV and open it in Excel or another spreadsheet program.\nReplace the example rows with your own fields, keeping the column headers exactly as they are.\nSave as CSV UTF-8 so accents and special characters survive, and check Excel hasn’t turned codes into dates or dropped leading zeros. Then upload it in your project under Designer, then Data Dictionary.\nFix anything REDCap flags, and check the result in the Online Designer.\n\nColumns you’ll use most\n\n\n\n\n\n\n\nColumn\nWhat goes in it\n\n\n\n\nVariable / Field Name\nThe variable name (see the naming conventions below)\n\n\nForm Name\nThe instrument the field belongs to, in lower case\n\n\nField Type\ntext, notes, radio, dropdown, checkbox, yesno, calc, and so on\n\n\nField Label\nThe question as people will see it\n\n\nChoices, Calculations, OR Slider Labels\nFor choice fields, each code and label, with choices separated by a vertical bar (see the template)\n\n\nText Validation Type\ndate_ymd, integer, number, email, and so on\n\n\nText Validation Min and Max\nLimits that catch impossible values\n\n\nIdentifier?\ny for anything that could identify a person\n\n\nBranching Logic\nWhen to show the field, like [consent_yn] = '1'\n\n\nRequired Field?\ny if it must be answered\n\n\nField Annotation\nNotes for the team, and action tags like @TODAY"
+    "objectID": "resources/ethics-wording.html#data-storage-and-security",
+    "href": "resources/ethics-wording.html#data-storage-and-security",
+    "title": "Ethics application wording blocks",
+    "section": "1. Data storage and security",
+    "text": "1. Data storage and security\nWhen to use it: any study that collects or receives electronic data.\n\nAll study data will be stored on [secure location, for example the institution’s secure research servers], which are located in Canada, access controlled, and backed up [frequency] by [IT service]. Data will not be stored on personal computers, personal cloud accounts, or removable media. Any device used to access study data will be encrypted and protected by a password. Paper records, if any, will be kept in a locked cabinet in a locked office at [location] and scanned into the secure location where possible.\n\nAdapt it\n\nName the actual system, and confirm with your IT service that it’s approved for this kind of data\nIf you use REDCap, see the wording in the REDCap starter pack instead\nIf there’s no paper, delete the last sentence\nIf any data or tools are hosted outside Canada, check your institution’s rules first. BC public bodies have specific requirements for this"
   },
   {
-    "objectID": "resources/redcap-starter-pack.html#naming-conventions",
-    "href": "resources/redcap-starter-pack.html#naming-conventions",
-    "title": "REDCap starter pack",
-    "section": "2. Naming conventions",
-    "text": "2. Naming conventions\nGood names make analysis faster and mistakes rarer. Pick a convention before you build, write it down, and stick to it.\nVariables\n\nLower case letters, numbers, and underscores only, starting with a letter: bl_wt_kg, not Weight (kg)\nShort but readable. Under 26 characters is a good rule, so names survive export to SAS, Stata, SPSS, and R\nA prefix for each instrument or time point: bl_ for baseline, fu1_ for the first follow-up\nKeep checkbox names extra short: REDCap adds ___1, ___2, and so on to each option when you export\nUnits in the name where they matter: _kg, _cm, _yrs\nDates end in _date, and yes/no questions end in _yn\nThe same question gets the same name stem at every time point: bl_smoke, fu1_smoke\n\nCodes\n\nYes is always 1 and no is always 0\nThe same answer gets the same code across every question\nMissing values are handled consistently. Many REDCap installations offer missing data codes in the project settings, which is better than typing 999 into a number field\n\nInstruments, events, and groups\n\nInstrument names are short, lower case, and describe the content: baseline, delivery, followup_6m\nEvent names say when: baseline, month_6, month_12\nREDCap adds the arm to unique event names (baseline_arm_1), so use those in logic and code\nData access group names match how your sites refer to themselves\n\nExported files\n\nInclude the project, the content, and the date: cohortstudy_baseline_2026-03-01.csv\nNever overwrite an export. Keep the raw export and clean a copy"
+    "objectID": "resources/ethics-wording.html#access-and-confidentiality",
+    "href": "resources/ethics-wording.html#access-and-confidentiality",
+    "title": "Ethics application wording blocks",
+    "section": "2. Access and confidentiality",
+    "text": "2. Access and confidentiality\nWhen to use it: every study. Ethics boards want to know exactly who will see identifiable data.\n\nAccess to study data will be limited to authorized members of the research team who need it for their role, using individual accounts. Only [role or roles] will have access to identifiable information. All team members will complete [TCPS 2 CORE or equivalent training] and sign a confidentiality agreement before accessing study data. Access will be reviewed [frequency] and removed when a team member leaves the study.\n\nAdapt it\n\nList roles rather than names, so the wording stays true when people change\nCheck which training your board expects. Many ask for the TCPS 2 tutorial\nStudents and external collaborators may need extra agreements. Check with your research office"
   },
   {
-    "objectID": "resources/redcap-starter-pack.html#pre-launch-testing-checklist",
-    "href": "resources/redcap-starter-pack.html#pre-launch-testing-checklist",
-    "title": "REDCap starter pack",
-    "section": "3. Pre-launch testing checklist",
-    "text": "3. Pre-launch testing checklist\nRun this in development mode, before any real data goes in. Changes are much easier before you move to production.\nBuild\n\nEvery field has a clear label, and the right field type and validation\nEvery choice list uses consistent codes, and the codes match your analysis plan\nIdentifiers are flagged with y\nCalculated fields give the right answer for a few worked examples\nRequired fields are genuinely required, and nothing else is\n\nLogic\n\nEvery branching logic rule shows and hides the right fields\nSkip patterns work for every route through each instrument\nValidation limits accept real values and reject impossible ones\n\nTest records\n\nAt least three test records entered, by different people if possible, following different routes through the instruments\nOne deliberately messy record with edge cases: the youngest and oldest allowed ages, missing answers, and the longest text\nFor longitudinal projects, test records taken through every event\n\nSurveys and alerts\n\nSurvey links, invitations, reminders, and completion messages tested by email\nAlerts and notifications fire when they should, and go to the right people\n\nUsers and exports\n\nUser roles give each person only the access they need\nData access groups separate sites correctly\nA test export opens cleanly in your analysis software, with the labels and codes you expect\nA de-identified export removes everything flagged as an identifier\n\nBefore you move to production\n\nTest records deleted, or clearly marked\nThe data dictionary saved and versioned as your build record\nThe team trained, with a short guide on data entry rules\nA plan for changes after launch: who requests them, who approves them, and who checks them in draft mode before they’re submitted for approval"
+    "objectID": "resources/ethics-wording.html#de-identification-and-identifiers",
+    "href": "resources/ethics-wording.html#de-identification-and-identifiers",
+    "title": "Ethics application wording blocks",
+    "section": "3. De-identification and identifiers",
+    "text": "3. De-identification and identifiers\nWhen to use it: any study that collects names, contact details, health numbers, or other identifiers, even briefly.\n\nEach participant will be assigned a study ID. Direct identifiers (such as name, contact details, and [other identifiers]) will be stored separately from study data, in [location], and linked to study IDs through a key held only by [role]. Analysis files will contain study IDs only. Dates of birth will be converted to age, and full postal codes will be reduced to [the first three characters] before analysis. Results will be reported in aggregate only, and small numbers will be suppressed where they could identify a person.\n\nAdapt it\n\nList every identifier you’ll collect, and why you need each one. Boards often ask you to drop the ones you don’t need\nCheck your board’s or data steward’s small cell rules before promising a specific suppression threshold\nIf you’ll never collect identifiers, say so plainly instead"
   },
   {
-    "objectID": "resources/redcap-starter-pack.html#ethics-form-wording",
-    "href": "resources/redcap-starter-pack.html#ethics-form-wording",
-    "title": "REDCap starter pack",
-    "section": "4. Ethics form wording",
-    "text": "4. Ethics form wording\nMost ethics applications ask how and where electronic data will be collected and stored. This generic wording is a starting point. Confirm every detail with your REDCap administrator and privacy office, and delete anything that doesn’t apply.\n\nStudy data will be collected and managed using REDCap (Research Electronic Data Capture), a secure, web-based application for building and managing online surveys and databases. REDCap is hosted by [institution] on servers located in Canada, and is maintained by [institution’s IT or research computing service].\nAccess to the study’s REDCap project is restricted to named members of the research team, using individual institutional accounts. Each person’s access is limited to the data and functions they need for their role, and access is removed when they leave the study. REDCap records an audit trail of all data entry, changes, and exports.\nDirect identifiers will be stored in a separate instrument with restricted access, and will be flagged as identifiers so they can be removed from exported data. Data exported for analysis will be de-identified and stored on [secure location]. Data will be retained for [number] years after [event], as required by [policy], and then securely destroyed.\n\n\nStarter pack by Source to Sea Data, shared under CC BY 4.0. REDCap is developed by Vanderbilt University; this pack isn’t affiliated with or endorsed by REDCap or Vanderbilt. Need a project built properly? The REDCap project build package starts at $1,500."
+    "objectID": "resources/ethics-wording.html#data-linkage-and-secondary-use",
+    "href": "resources/ethics-wording.html#data-linkage-and-secondary-use",
+    "title": "Ethics application wording blocks",
+    "section": "4. Data linkage and secondary use",
+    "text": "4. Data linkage and secondary use\nWhen to use it: studies that link your data to other sources, such as administrative health data, registries, or another study’s data.\n\nWith participants’ consent, study data will be linked to [data source, for example provincial administrative health data] held by [data steward]. Linkage will be carried out by [the data steward or a trusted third party] using [identifiers], so the research team will not see identifiers from the linked data. Linked data will be accessed and analyzed only within [secure research environment, for example Population Data BC’s Secure Research Environment] and will not be downloaded. Only aggregate results that meet the environment’s disclosure rules will be released.\n\nAdapt it\n\nData linkage has its own section in the national research ethics policy, TCPS 2 (2022), so check what your board expects\nIf you’re linking without consent, explain why consent isn’t practical and how privacy is protected. This needs much more detail than the block above\nData access requests often run in parallel with ethics review. Make sure both describe the linkage the same way"
   },
   {
-    "objectID": "privacy.html",
-    "href": "privacy.html",
-    "title": "Privacy",
-    "section": "",
-    "text": "Placeholder: this page arrives in Step 11."
+    "objectID": "resources/ethics-wording.html#data-transfer",
+    "href": "resources/ethics-wording.html#data-transfer",
+    "title": "Ethics application wording blocks",
+    "section": "5. Data transfer",
+    "text": "5. Data transfer\nWhen to use it: any time data moves between people, sites, or organizations.\n\nData will only be transferred using [approved secure method, for example the institution’s secure file transfer service]. Identifiable data will never be sent by email. Files will be encrypted before transfer where the method does not encrypt them already. Transfers between sites will be covered by a data sharing agreement.\n\nAdapt it\n\nName the specific approved method. “Secure transfer” on its own invites questions\nCheck whether a data sharing agreement is needed, and who signs it"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "Hi, I’m Emma.",
-    "section": "",
-    "text": "About"
+    "objectID": "resources/ethics-wording.html#retention-and-destruction",
+    "href": "resources/ethics-wording.html#retention-and-destruction",
+    "title": "Ethics application wording blocks",
+    "section": "6. Retention and destruction",
+    "text": "6. Retention and destruction\nWhen to use it: every study.\n\nStudy data will be retained for [number] years after [the end of the study or the last publication], in accordance with [institution or funder policy]. After this period, electronic data will be securely deleted using [method], and paper records will be shredded confidentially. Destruction will be recorded by [role].\n\nAdapt it\n\nRetention periods vary by institution, funder, and study type. Check yours rather than guessing\nIf de-identified data will be kept longer, or deposited in a repository, say so here and in your consent form"
   },
   {
-    "objectID": "about.html#what-ive-done",
-    "href": "about.html#what-ive-done",
-    "title": "Hi, I’m Emma.",
-    "section": "What I’ve done",
-    "text": "What I’ve done\n\n  Ran research data access for a provincial perinatal registry, advising researchers, reviewing data access requests, and preparing data for studies.\n  Built REDCap databases, including a registry for a multi-site study, and trained a lot of people to use them.\n  Set up and ran hospital infection surveillance, from the tracking database to the indicators and reports.\n  Wrote privacy impact assessments and data management plans, and ran a registry's data access steering committee.\n  Started out in the UK, in clinical trials, research funding, and an infectious diseases biobank in London."
+    "objectID": "resources/ethics-wording.html#future-use-and-sharing",
+    "href": "resources/ethics-wording.html#future-use-and-sharing",
+    "title": "Ethics application wording blocks",
+    "section": "7. Future use and sharing",
+    "text": "7. Future use and sharing\nWhen to use it: studies that might share data with other researchers or use it for future, unspecified research.\n\nDe-identified data may be shared with other qualified researchers for future research, subject to [approval process, for example ethics approval and a data sharing agreement]. No information that could identify a participant will be shared. Participants will be told about possible future use in the consent form, and can choose whether to allow it.\n\nAdapt it\n\nTCPS 2 sets out how broad consent for future, unspecified research should work, and the 2022 edition expanded that guidance. Check how your board applies it\nMake sure the consent form says the same thing, in plain language\nIf data won’t be shared, say that instead\nIf agreeing to future use is a condition of taking part, say so clearly instead"
   },
   {
-    "objectID": "about.html#how-i-work",
-    "href": "about.html#how-i-work",
-    "title": "Hi, I’m Emma.",
-    "section": "How I work",
-    "text": "How I work\n\n\nPlain language. No jargon unless you want it, and everything explained.\nFixed quotes. You know the price before I start.\nEverything handed over. Files, code, and documentation, so you’re never stuck needing me.\nEmail or video. It keeps a record of what we agreed, and it suits how I work best."
+    "objectID": "resources/ethics-wording.html#indigenous-data",
+    "href": "resources/ethics-wording.html#indigenous-data",
+    "title": "Ethics application wording blocks",
+    "section": "8. Indigenous data",
+    "text": "8. Indigenous data\nWhen to use it: studies involving data about First Nations, Métis, or Inuit people or communities.\nThere’s no generic block for this, on purpose. Wording about Indigenous data should be developed with the communities and organizations involved, not taken from a template. Your application should describe how they were involved in planning, how data will be governed, and what agreements are in place. Chapter 9 of TCPS 2 covers research involving First Nations, Inuit, and Métis peoples, and the First Nations principles of OCAP® are explained by the First Nations Information Governance Centre."
   },
   {
-    "objectID": "about.html#education",
-    "href": "about.html#education",
-    "title": "Hi, I’m Emma.",
-    "section": "Education",
-    "text": "Education\n\nPhD candidate in Population and Public Health, University of British Columbia\nCertificate in Population Health Data Analysis, University of Victoria\nMSc in Mechanistic Biology (Distinction), University of Sheffield\nBSc (Honours) in Biomedical Sciences, University of Manchester"
-  },
-  {
-    "objectID": "about.html#why-source-to-sea",
-    "href": "about.html#why-source-to-sea",
-    "title": "Hi, I’m Emma.",
-    "section": "Why “source to sea”?",
-    "text": "Why “source to sea”?\n\n  →\n  →\n  →\n  →\n  \n\nSalmon make the whole journey, from the headwaters to the ocean and back. I like data the same way: from the first field in a database to the last map in a report. Most people only want help with one stretch of the river, and that’s fine too."
-  },
-  {
-    "objectID": "work.html",
-    "href": "work.html",
-    "title": "The work",
-    "section": "",
-    "text": "Selected projects\n\nThe work\n\nWork I’ve done for others stays confidential, so these are personal projects built on open or synthetic data. They show how I work before we start. Each one links to the full thing.\n\n\n\n\n\n  \n    The showpiece\n    More whales, or more watchers?\n    Whale sightings in the Salish Sea keep climbing, and so does the number of people looking. A scrolling data story, with sound, about telling the two apart.\n    OBIS sightings · R · D3 · Quarto\n    VisualisationMapsAnalysis\n    Read the story\n  \n  \n    Open data\n    BC Salmon Explorer\n    Decades of salmon spawner counts across BC, explored by conservation unit, with trend models and flags where the data are thin.\n    R · Shiny\n    DashboardsAnalysis\n    Open the app\n  \n  \n    Open data\n    BC lightstation sea temperatures\n    Decades of lightstation sea temperatures, run through automated quality checks, documented, and published as a citable dataset, mapping the 2014 to 2016 marine heatwave.\n    R · Quarto\n    Data managementQuality checks\n    See the project\n  \n  \n    Synthetic data\n    REDCap starter kit\n    Pulls records from REDCap, uses the project's own data dictionary to clean and label them, runs data quality checks, and renders a status report. Shown on a fictional pregnancy cohort.\n    REDCapR · R · Quarto\n    REDCapAnalysis\n    See the project\n  \n  \n    Open data\n    BC housing indicators\n    Tracks progress on housing for the 40 BC municipalities with provincial housing targets, in one scorecard with clear indicator definitions.\n    R · Quarto\n    IndicatorsDashboards\n    See the project\n  \n  \n    Open data\n    VCH climate equity profile\n    Social vulnerability and access to green space across Vancouver Coastal Health communities, mapped side by side.\n    R · Quarto · leaflet\n    MapsIndicators\n    See the project\n  \n  \n    Professional experience\n    Ten years in health research data\n    \n      Running a provincial perinatal registry's research data access\n      Building REDCap databases for multi-site studies\n      Setting up hospital infection surveillance\n    \n    The details stay confidential, but I'm happy to talk about how I'd approach yours.\n    How I work\n  \n\nThese projects aren't affiliated with or endorsed by the organisations whose data they use.\n\n\n\n  \n    Want something like this for your project?\n    Tell me what you're working on and I'll tell you what's possible.\n  \n  Get in touch"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Research data, start to finish.",
-    "section": "",
-    "text": "Independent research data consultancy · BC\n\nResearch data, start to finish.\n\nFrom database design to the final map. REDCap builds, data plans, analysis in R and SAS, and maps people actually look at.\n\n\nTell me about your project See the work\n\n\n\n\n  \n    Flash sheet no. 2\n    Source → Sea\n  \n  \n    Fell\n    Dog rose\n    Thistle\n    Salmon\n    Jellyfish\n    Seal\n  \n  Walk-ins welcome. Data sets by appointment.\n\n\nREDCap Data plans Data access R and SAS Maps Dashboards Scrollytelling Indicators REDCap Data plans Data access R and SAS Maps Dashboards Scrollytelling Indicators\n\n\n  \n    The showpiece\n    More whales, or more watchers?\n    Whale sightings in the Salish Sea keep climbing. So does the number of people looking. A scrolling data story about telling the two apart, with sound.\n    Read the story\n  \n  \n\n\n\nWhat I doFive things, done properly. Pick one, or pick the lot.\n\n  \n    01\n    REDCap design, setup, and training\n    Databases built properly the first time, with a data dictionary a human can read.\n    Builds the hive.\n  \n  \n    02\n    Data management plans and data access\n    DMPs, Population Data BC requests, PIAs, and OCAP, sorted before the deadline rather than after it.\n    Prickly paperwork, handled.\n  \n  \n    03\n    Data analysis, cleaning, and quality checks in R or SAS\n    Reproducible code, tidy data, and checks that catch the odd 999 before a reviewer does.\n    Swims upstream through messy data.\n  \n  \n    04\n    Data visualisation, maps, dashboards, and scrollytelling\n    Figures for papers, maps for funders, and stories for everyone else.\n    Makes it look good.\n  \n  \n    05\n    Program monitoring and indicators\n    Indicator frameworks and reporting that survive contact with real data.\n    Drifts along, keeping count.\n  \n\nMore about each service\n\n\n\n  \n    Packages, from\n    Fixed prices, because grant budgets don't do surprises. Anything else is by quote, and odds and ends are $110 an hour.\n  \n  \n    DMP review or writefrom $750\n    Data access application supportfrom $1,000\n    REDCap project buildfrom $1,500\n    Single map or figure setfrom $900\n    Dashboardfrom $2,500\n  \n\n\n\nFree to stealWith credit, please. Templates, checklists, and wording blocks.\n\n  \n    Word + web · CC BY 4.0\n    DMP template for BC health research\n    A plain-language template with example wording.\n    Have a look\n  \n  \n    Word + web · CC BY 4.0\n    REDCap starter pack\n    Dictionary template, naming conventions, and a pre-launch testing checklist.\n    Have a look\n  \n  \n    Word + web · CC BY 4.0\n    Ethics application wording blocks\n    Generic text for storage, retention, de-identification, and linkage.\n    Have a look\n  \n\n\n\n\n  \n    Grant deadline looming?\n    Email or a video call. No phone calls, for everyone's sake. I usually reply within two working days.\n  \n  Get in touch"
-  },
-  {
-    "objectID": "services.html",
-    "href": "services.html",
-    "title": "What I do",
-    "section": "",
-    "text": "Services and prices\n\n\n\nFive services, from the first database field to the final map. Take one on its own, or several in a row. I work with researchers, health authorities, nonprofits, and community organisations.\n\n\n  REDCap\n  Data plans and access\n  Analysis\n  Visualisation\n  Indicators\n  How it works\n  Data and confidentiality\n  FAQ"
-  },
-  {
-    "objectID": "services.html#how-it-works",
-    "href": "services.html#how-it-works",
-    "title": "What I do",
-    "section": "How it works",
-    "text": "How it works\n\n\nEmail me or use the contact form. A few lines about your project is plenty.\nWe talk it through, by email or a short video call.\nYou get a written quote with a fixed price, what’s included, and a timeline.\nI do the work, with check-ins at the points we agree.\nYou get everything: files, code, and documentation, ready to use without me."
-  },
-  {
-    "objectID": "services.html#data-and-confidentiality",
-    "href": "services.html#data-and-confidentiality",
-    "title": "What I do",
-    "section": "Data and confidentiality",
-    "text": "Data and confidentiality\n\nI prefer to work inside your secure systems, so identifiable data never leaves them. Where that isn’t possible, I ask for the minimum data needed, sign a confidentiality agreement first, keep everything encrypted, and securely delete it at the end of the project. I follow BC privacy law and your ethics approval."
-  },
-  {
-    "objectID": "services.html#faq",
-    "href": "services.html#faq",
-    "title": "What I do",
-    "section": "FAQ",
-    "text": "FAQ\n\n\nWhat does “from” mean on the prices?\n\nIt’s the starting price for a typical, well-defined project. You’ll always get a fixed quote before any work starts, so there are no surprises.\n\n\n\nWhat currency are your prices in?\n\nAll prices are in Canadian dollars.\n\n\n\nWhat about small jobs?\n\nSmall jobs, quick fixes, and anything outside an agreed scope are $110 an hour, agreed in advance.\n\n\n\nDo you do phone calls?\n\nNo. Email or a video call works best, and gives us both a record of what we agreed.\n\n\n\nHow quickly do you reply?\n\nUsually within two working days.\n\n\n\nWho owns the work?\n\nYou do. Once the final invoice is paid, everything I make for your project is yours: files, code, reports, and the REDCap project. Your data is always yours. I keep the right to reuse my own general tools and templates, and I’ll only mention your project elsewhere with your permission.\n\n\n\nWhat about projects with First Nations data?\n\nI’ll raise OCAP and data governance early, and point you to the First Nations Information Governance Centre (FNIGC) and the communities involved as the authorities. I don’t speak for them."
-  },
-  {
-    "objectID": "resources.html",
-    "href": "resources.html",
-    "title": "Resources",
-    "section": "",
-    "text": "Free to steal, with credit\n\n\n\nTemplates, checklists, and wording blocks for research data work in BC. Free to use and adapt under a Creative Commons licence. New ones get added every so often."
-  },
-  {
-    "objectID": "resources.html#the-small-print",
-    "href": "resources.html#the-small-print",
-    "title": "Resources",
-    "section": "The small print",
-    "text": "The small print\n\nLicence. Everything here is shared under CC BY 4.0. Use it, adapt it, and share it, including for paid work, as long as you credit Source to Sea Data.\nA starting point, not advice. These templates aren’t legal, privacy, or ethics advice. Requirements vary between institutions and funders, and your ethics board and privacy office make the final call.\nOut of date? Rules change. If you spot something that’s moved on, please let me know."
-  },
-  {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact",
-    "section": "",
-    "text": "Placeholder: this page arrives in Step 10."
+    "objectID": "resources/ethics-wording.html#adapting-for-bc-ethics-boards",
+    "href": "resources/ethics-wording.html#adapting-for-bc-ethics-boards",
+    "title": "Ethics application wording blocks",
+    "section": "Adapting for BC ethics boards",
+    "text": "Adapting for BC ethics boards\n\nWhich board? University studies usually go to the university’s board. Health authority studies, or studies using health authority patients, data, or staff, usually also need the health authority’s approval.\nMulti-site studies in BC. Research Ethics BC supports a harmonized review process for studies involving more than one BC institution, so you may be able to submit one application rather than several. Check with your research ethics office early.\nPrivacy review. Health authorities and universities may need a privacy impact assessment or their own privacy review alongside ethics. Start both at the same time.\nConsistency. Your ethics application, consent form, data management plan, privacy impact assessment, and any data access request should all describe the data the same way. Reviewers do compare them.\n\n\nWording blocks by Source to Sea Data, shared under CC BY 4.0. Want help getting your ethics, data access, and privacy paperwork to line up? See data management plans and data access."
   },
   {
     "objectID": "resources/dmp-template.html",
@@ -186,14 +116,14 @@
     "href": "resources/dmp-template.html#privacy-ethics-and-security",
     "title": "Data management plan template for BC health research",
     "section": "4. Privacy, ethics, and security",
-    "text": "4. Privacy, ethics, and security\nWhat reviewers want to know: how you’ll protect participants’ privacy, and that you have the right approvals.\nThings to decide\n\nWhich ethics board will review the study, and whether a privacy impact assessment is needed\nWhich privacy law applies. In BC, public bodies such as health authorities and universities usually fall under the Freedom of Information and Protection of Privacy Act, and private organisations under the Personal Information Protection Act. Your privacy office can confirm which applies.\nHow you’ll separate identifiers from study data, and who holds the linking key\nWhether linked or administrative data must stay in a secure research environment\n\nExample wording\n\nThe study will be reviewed by [research ethics board] and a privacy impact assessment will be completed with [institution]’s privacy office before data collection begins. Direct identifiers will be stored in a separate, access-restricted REDCap instrument and replaced with study IDs in all analysis files. The linking key will be held by [role] only. Linked administrative data will be analysed only within [secure research environment] and will not be downloaded; only aggregate results that meet its disclosure rules will be released."
+    "text": "4. Privacy, ethics, and security\nWhat reviewers want to know: how you’ll protect participants’ privacy, and that you have the right approvals.\nThings to decide\n\nWhich ethics board will review the study, and whether a privacy impact assessment is needed\nWhich privacy law applies. In BC, public bodies such as health authorities and universities usually fall under the Freedom of Information and Protection of Privacy Act, and private organizations under the Personal Information Protection Act. Your privacy office can confirm which applies.\nHow you’ll separate identifiers from study data, and who holds the linking key\nWhether linked or administrative data must stay in a secure research environment\n\nExample wording\n\nThe study will be reviewed by [research ethics board] and a privacy impact assessment will be completed with [institution]’s privacy office before data collection begins. Direct identifiers will be stored in a separate, access-restricted REDCap instrument and replaced with study IDs in all analysis files. The linking key will be held by [role] only. Linked administrative data will be analyzed only within [secure research environment] and will not be downloaded; only aggregate results that meet its disclosure rules will be released."
   },
   {
     "objectID": "resources/dmp-template.html#indigenous-data",
     "href": "resources/dmp-template.html#indigenous-data",
     "title": "Data management plan template for BC health research",
     "section": "5. Indigenous data",
-    "text": "5. Indigenous data\nWhat reviewers want to know: whether the project involves data about First Nations, Métis, or Inuit people or communities, and how their rights over that data will be respected.\nThings to decide\n\nWhether the project involves Indigenous data at all, including through linked administrative data\nWho should be involved, and when, before the project starts\nWhether data governance or sharing agreements with communities or organisations are needed\n\nIndigenous communities and organisations are the authorities on their own data. The First Nations principles of OCAP® (ownership, control, access, and possession) are explained by the First Nations Information Governance Centre (FNIGC), and Métis and Inuit organisations have their own approaches. Raise this early: the Tri-Agency policy also requires DMPs for research by and with First Nations, Métis, and Inuit communities to be co-developed with them. Follow the guidance of the communities involved rather than any template, including this one.\nExample wording\n\nThe study will include data about First Nations, Métis, and Inuit participants through [source]. Before data collection, the team will engage with [organisations or communities] to agree how these data are governed, analysed, and reported, and will follow the principles they identify, including OCAP® where it applies. Any results specific to Indigenous participants will be shared with [organisations or communities] before publication."
+    "text": "5. Indigenous data\nWhat reviewers want to know: whether the project involves data about First Nations, Métis, or Inuit people or communities, and how their rights over that data will be respected.\nThings to decide\n\nWhether the project involves Indigenous data at all, including through linked administrative data\nWho should be involved, and when, before the project starts\nWhether data governance or sharing agreements with communities or organizations are needed\n\nIndigenous communities and organizations are the authorities on their own data. The First Nations principles of OCAP® (ownership, control, access, and possession) are explained by the First Nations Information Governance Centre (FNIGC), and Métis and Inuit organizations have their own approaches. Raise this early: the Tri-Agency policy also requires DMPs for research by and with First Nations, Métis, and Inuit communities to be co-developed with them. Follow the guidance of the communities involved rather than any template, including this one.\nExample wording\n\nThe study will include data about First Nations, Métis, and Inuit participants through [source]. Before data collection, the team will engage with [organizations or communities] to agree how these data are governed, analyzed, and reported, and will follow the principles they identify, including OCAP® where it applies. Any results specific to Indigenous participants will be shared with [organizations or communities] before publication."
   },
   {
     "objectID": "resources/dmp-template.html#sharing-retention-and-disposal",
@@ -215,5 +145,152 @@
     "title": "Data management plan template for BC health research",
     "section": "Checklist before you submit",
     "text": "Checklist before you submit\n\nEvery [square bracket] is filled in or deleted\nThe plan matches your ethics application and privacy impact assessment\nStorage locations, retention periods, and repositories are real and confirmed\nIndigenous data governance has been discussed with the right people, if it applies\nSomeone outside the project has read it and understood it\n\n\nTemplate by Source to Sea Data, shared under CC BY 4.0. Need this done for your project? The DMP review or write package starts at $750."
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Placeholder: this page arrives in Step 10."
+  },
+  {
+    "objectID": "resources.html",
+    "href": "resources.html",
+    "title": "Resources",
+    "section": "",
+    "text": "Free to steal, with credit\n\n\n\nTemplates, checklists, and wording blocks for research data work in BC. Free to use and adapt under a Creative Commons licence. New ones get added every so often."
+  },
+  {
+    "objectID": "resources.html#the-small-print",
+    "href": "resources.html#the-small-print",
+    "title": "Resources",
+    "section": "The small print",
+    "text": "The small print\n\nLicence. Everything here is shared under CC BY 4.0. Use it, adapt it, and share it, including for paid work, as long as you credit Source to Sea Data.\nA starting point, not advice. These templates aren’t legal, privacy, or ethics advice. Requirements vary between institutions and funders, and your ethics board and privacy office make the final call.\nOut of date? Rules change. If you spot something that’s moved on, please let me know."
+  },
+  {
+    "objectID": "services.html",
+    "href": "services.html",
+    "title": "What I do",
+    "section": "",
+    "text": "Services and prices\n\n\n\nFive services, from the first database field to the final map. Take one on its own, or several in a row. I work with researchers, health authorities, nonprofits, and community organizations.\n\n\n  REDCap\n  Data plans and access\n  Analysis\n  Visualization\n  Indicators\n  How it works\n  Data and confidentiality\n  FAQ"
+  },
+  {
+    "objectID": "services.html#how-it-works",
+    "href": "services.html#how-it-works",
+    "title": "What I do",
+    "section": "How it works",
+    "text": "How it works\n\n\nEmail me or use the contact form. A few lines about your project is plenty.\nWe talk it through, by email or a short video call.\nYou get a written quote with a fixed price, what’s included, and a timeline.\nI do the work, with check-ins at the points we agree.\nYou get everything: files, code, and documentation, ready to use without me."
+  },
+  {
+    "objectID": "services.html#data-and-confidentiality",
+    "href": "services.html#data-and-confidentiality",
+    "title": "What I do",
+    "section": "Data and confidentiality",
+    "text": "Data and confidentiality\n\nI prefer to work inside your secure systems, so identifiable data never leaves them. Where that isn’t possible, I ask for the minimum data needed, sign a confidentiality agreement first, keep everything encrypted, and securely delete it at the end of the project. I follow BC privacy law and your ethics approval."
+  },
+  {
+    "objectID": "services.html#faq",
+    "href": "services.html#faq",
+    "title": "What I do",
+    "section": "FAQ",
+    "text": "FAQ\n\n\nWhat does “from” mean on the prices?\n\nIt’s the starting price for a typical, well-defined project. You’ll always get a fixed quote before any work starts, so there are no surprises.\n\n\n\nWhat currency are your prices in?\n\nAll prices are in Canadian dollars.\n\n\n\nWhat about small jobs?\n\nSmall jobs, quick fixes, and anything outside an agreed scope are $110 an hour, agreed in advance.\n\n\n\nDo you do phone calls?\n\nNo. Email or a video call works best, and gives us both a record of what we agreed.\n\n\n\nHow quickly do you reply?\n\nUsually within two working days.\n\n\n\nWho owns the work?\n\nYou do. Once the final invoice is paid, everything I make for your project is yours: files, code, reports, and the REDCap project. Your data is always yours. I keep the right to reuse my own general tools and templates, and I’ll only mention your project elsewhere with your permission.\n\n\n\nWhat about projects with First Nations data?\n\nI’ll raise OCAP and data governance early, and point you to the First Nations Information Governance Centre (FNIGC) and the communities involved as the authorities. I don’t speak for them."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Research data, start to finish.",
+    "section": "",
+    "text": "Independent research data consultancy · BC\n\nResearch data, start to finish.\n\nFrom database design to the final map. REDCap builds, data plans, analysis in R and SAS, and maps people actually look at.\n\n\nTell me about your project See the work\n\n\n\n\n  \n    Flash sheet no. 2\n    Source → Sea\n  \n  \n    Fell\n    Dog rose\n    Thistle\n    Salmon\n    Jellyfish\n    Seal\n  \n  Walk-ins welcome. Data sets by appointment.\n\n\nREDCap Data plans Data access R and SAS Maps Dashboards Scrollytelling Indicators REDCap Data plans Data access R and SAS Maps Dashboards Scrollytelling Indicators\n\n\n  \n    The showpiece\n    More whales, or more watchers?\n    Whale sightings in the Salish Sea keep climbing. So does the number of people looking. A scrolling data story about telling the two apart, with sound.\n    Read the story\n  \n  \n\n\n\nWhat I doFive things, done properly. Pick one, or pick the lot.\n\n  \n    01\n    REDCap design, setup, and training\n    Databases built properly the first time, with a data dictionary a human can read.\n    Builds the hive.\n  \n  \n    02\n    Data management plans and data access\n    DMPs, Population Data BC requests, PIAs, and OCAP, sorted before the deadline rather than after it.\n    Prickly paperwork, handled.\n  \n  \n    03\n    Data analysis, cleaning, and quality checks in R or SAS\n    Reproducible code, tidy data, and checks that catch the odd 999 before a reviewer does.\n    Swims upstream through messy data.\n  \n  \n    04\n    Data visualization, maps, dashboards, and scrollytelling\n    Figures for papers, maps for funders, and stories for everyone else.\n    Makes it look good.\n  \n  \n    05\n    Program monitoring and indicators\n    Indicator frameworks and reporting that survive contact with real data.\n    Drifts along, keeping count.\n  \n\nMore about each service\n\n\n\n  \n    Packages, from\n    Fixed prices, because grant budgets don't do surprises. Anything else is by quote, and odds and ends are $110 an hour.\n  \n  \n    DMP review or writefrom $750\n    Data access application supportfrom $1,000\n    REDCap project buildfrom $1,500\n    Single map or figure setfrom $900\n    Dashboardfrom $2,500\n  \n\n\n\nFree to stealWith credit, please. Templates, checklists, and wording blocks.\n\n  \n    Word + web · CC BY 4.0\n    DMP template for BC health research\n    A plain-language template with example wording.\n    Have a look\n  \n  \n    Word + web · CC BY 4.0\n    REDCap starter pack\n    Dictionary template, naming conventions, and a pre-launch testing checklist.\n    Have a look\n  \n  \n    Word + web · CC BY 4.0\n    Ethics application wording blocks\n    Generic text for storage, retention, de-identification, and linkage.\n    Have a look\n  \n\n\n\n\n  \n    Grant deadline looming?\n    Email or a video call. No phone calls, for everyone's sake. I usually reply within two working days.\n  \n  Get in touch"
+  },
+  {
+    "objectID": "work.html",
+    "href": "work.html",
+    "title": "The work",
+    "section": "",
+    "text": "Selected projects\n\nThe work\n\nWork I’ve done for others stays confidential, so these are personal projects built on open or synthetic data. They show how I work before we start. Each one links to the full thing.\n\n\n\n\n\n  \n    The showpiece\n    More whales, or more watchers?\n    Whale sightings in the Salish Sea keep climbing, and so does the number of people looking. A scrolling data story, with sound, about telling the two apart.\n    OBIS sightings · R · D3 · Quarto\n    VisualizationMapsAnalysis\n    Read the story\n  \n  \n    Open data\n    BC Salmon Explorer\n    Decades of salmon spawner counts across BC, explored by conservation unit, with trend models and flags where the data are thin.\n    R · Shiny\n    DashboardsAnalysis\n    Open the app\n  \n  \n    Open data\n    BC lightstation sea temperatures\n    Decades of lightstation sea temperatures, run through automated quality checks, documented, and published as a citable dataset, mapping the 2014 to 2016 marine heatwave.\n    R · Quarto\n    Data managementQuality checks\n    See the project\n  \n  \n    Synthetic data\n    REDCap starter kit\n    Pulls records from REDCap, uses the project's own data dictionary to clean and label them, runs data quality checks, and renders a status report. Shown on a fictional pregnancy cohort.\n    REDCapR · R · Quarto\n    REDCapAnalysis\n    See the project\n  \n  \n    Open data\n    BC housing indicators\n    Tracks progress on housing for the 40 BC municipalities with provincial housing targets, in one scorecard with clear indicator definitions.\n    R · Quarto\n    IndicatorsDashboards\n    See the project\n  \n  \n    Open data\n    VCH climate equity profile\n    Social vulnerability and access to green space across Vancouver Coastal Health communities, mapped side by side.\n    R · Quarto · leaflet\n    MapsIndicators\n    See the project\n  \n  \n    Professional experience\n    Ten years in health research data\n    \n      Running a provincial perinatal registry's research data access\n      Building REDCap databases for multi-site studies\n      Setting up hospital infection surveillance\n    \n    The details stay confidential, but I'm happy to talk about how I'd approach yours.\n    How I work\n  \n\nThese projects aren't affiliated with or endorsed by the organizations whose data they use.\n\n\n\n  \n    Want something like this for your project?\n    Tell me what you're working on and I'll tell you what's possible.\n  \n  Get in touch"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "Hi, I’m Emma.",
+    "section": "",
+    "text": "About"
+  },
+  {
+    "objectID": "about.html#what-ive-done",
+    "href": "about.html#what-ive-done",
+    "title": "Hi, I’m Emma.",
+    "section": "What I’ve done",
+    "text": "What I’ve done\n\n  Ran research data access for a provincial perinatal registry, advising researchers, reviewing data access requests, and preparing data for studies.\n  Built REDCap databases, including a registry for a multi-site study, and trained a lot of people to use them.\n  Set up and ran hospital infection surveillance, from the tracking database to the indicators and reports.\n  Wrote privacy impact assessments and data management plans, and ran a registry's data access steering committee.\n  Started out in the UK, in clinical trials, research funding, and an infectious diseases biobank in London."
+  },
+  {
+    "objectID": "about.html#how-i-work",
+    "href": "about.html#how-i-work",
+    "title": "Hi, I’m Emma.",
+    "section": "How I work",
+    "text": "How I work\n\n\nPlain language. No jargon unless you want it, and everything explained.\nFixed quotes. You know the price before I start.\nEverything handed over. Files, code, and documentation, so you’re never stuck needing me.\nEmail or video. It keeps a record of what we agreed, and it suits how I work best."
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "Hi, I’m Emma.",
+    "section": "Education",
+    "text": "Education\n\nPhD candidate in Population and Public Health, University of British Columbia\nCertificate in Population Health Data Analysis, University of Victoria\nMSc in Mechanistic Biology (Distinction), University of Sheffield\nBSc (Honours) in Biomedical Sciences, University of Manchester"
+  },
+  {
+    "objectID": "about.html#why-source-to-sea",
+    "href": "about.html#why-source-to-sea",
+    "title": "Hi, I’m Emma.",
+    "section": "Why “source to sea”?",
+    "text": "Why “source to sea”?\n\n  →\n  →\n  →\n  →\n  \n\nSalmon make the whole journey, from the headwaters to the ocean and back. I like data the same way: from the first field in a database to the last map in a report. Most people only want help with one stretch of the river, and that’s fine too."
+  },
+  {
+    "objectID": "privacy.html",
+    "href": "privacy.html",
+    "title": "Privacy",
+    "section": "",
+    "text": "Placeholder: this page arrives in Step 11."
+  },
+  {
+    "objectID": "resources/redcap-starter-pack.html",
+    "href": "resources/redcap-starter-pack.html",
+    "title": "REDCap starter pack",
+    "section": "",
+    "text": "Download the Word version\n  Download the dictionary template (CSV)\n  All resources"
+  },
+  {
+    "objectID": "resources/redcap-starter-pack.html#how-to-use-this-pack",
+    "href": "resources/redcap-starter-pack.html#how-to-use-this-pack",
+    "title": "REDCap starter pack",
+    "section": "How to use this pack",
+    "text": "How to use this pack\nREDCap is brilliant when it’s built well and painful when it isn’t. Most of the pain comes from decisions made in the first week: variable names, coding, and what gets tested before real data goes in. This pack covers those decisions.\nIt has four parts:\n\nA data dictionary template you can download, edit in Excel, and upload to a new project\nNaming conventions that keep your data tidy for analysis\nA pre-launch testing checklist to run before you move to production\nEthics form wording for the REDCap section of your application"
+  },
+  {
+    "objectID": "resources/redcap-starter-pack.html#data-dictionary-template",
+    "href": "resources/redcap-starter-pack.html#data-dictionary-template",
+    "title": "REDCap starter pack",
+    "section": "1. Data dictionary template",
+    "text": "1. Data dictionary template\nThe data dictionary is a spreadsheet that describes every field in your project. You can build a whole project by uploading one, which is often faster and more consistent than clicking through the Online Designer.\nThe template is an example REDCap data dictionary in CSV format, with two short instruments (enrolment and baseline). It shows the patterns you’ll use most:\n\nA record ID as the first field, which REDCap requires\nDates with validation and a sensible minimum and maximum\nA yes/no field that controls branching logic\nIdentifiers flagged, so they can be removed on export\nNumbers with units in the variable name and limits that catch typos\nA multiple choice field with consistent codes\n\nTo use it\n\nDownload the CSV and open it in Excel or another spreadsheet program.\nReplace the example rows with your own fields, keeping the column headers exactly as they are.\nSave as CSV UTF-8 so accents and special characters survive, and check Excel hasn’t turned codes into dates or dropped leading zeros. Then upload it in your project under Designer, then Data Dictionary.\nFix anything REDCap flags, and check the result in the Online Designer.\n\nColumns you’ll use most\n\n\n\n\n\n\n\nColumn\nWhat goes in it\n\n\n\n\nVariable / Field Name\nThe variable name (see the naming conventions below)\n\n\nForm Name\nThe instrument the field belongs to, in lower case\n\n\nField Type\ntext, notes, radio, dropdown, checkbox, yesno, calc, and so on\n\n\nField Label\nThe question as people will see it\n\n\nChoices, Calculations, OR Slider Labels\nFor choice fields, each code and label, with choices separated by a vertical bar (see the template)\n\n\nText Validation Type\ndate_ymd, integer, number, email, and so on\n\n\nText Validation Min and Max\nLimits that catch impossible values\n\n\nIdentifier?\ny for anything that could identify a person\n\n\nBranching Logic\nWhen to show the field, like [consent_yn] = '1'\n\n\nRequired Field?\ny if it must be answered\n\n\nField Annotation\nNotes for the team, and action tags like @TODAY"
+  },
+  {
+    "objectID": "resources/redcap-starter-pack.html#naming-conventions",
+    "href": "resources/redcap-starter-pack.html#naming-conventions",
+    "title": "REDCap starter pack",
+    "section": "2. Naming conventions",
+    "text": "2. Naming conventions\nGood names make analysis faster and mistakes rarer. Pick a convention before you build, write it down, and stick to it.\nVariables\n\nLower case letters, numbers, and underscores only, starting with a letter: bl_wt_kg, not Weight (kg)\nShort but readable. Under 26 characters is a good rule, so names survive export to SAS, Stata, SPSS, and R\nA prefix for each instrument or time point: bl_ for baseline, fu1_ for the first follow-up\nKeep checkbox names extra short: REDCap adds ___1, ___2, and so on to each option when you export\nUnits in the name where they matter: _kg, _cm, _yrs\nDates end in _date, and yes/no questions end in _yn\nThe same question gets the same name stem at every time point: bl_smoke, fu1_smoke\n\nCodes\n\nYes is always 1 and no is always 0\nThe same answer gets the same code across every question\nMissing values are handled consistently. Many REDCap installations offer missing data codes in the project settings, which is better than typing 999 into a number field\n\nInstruments, events, and groups\n\nInstrument names are short, lower case, and describe the content: baseline, delivery, followup_6m\nEvent names say when: baseline, month_6, month_12\nREDCap adds the arm to unique event names (baseline_arm_1), so use those in logic and code\nData access group names match how your sites refer to themselves\n\nExported files\n\nInclude the project, the content, and the date: cohortstudy_baseline_2026-03-01.csv\nNever overwrite an export. Keep the raw export and clean a copy"
+  },
+  {
+    "objectID": "resources/redcap-starter-pack.html#pre-launch-testing-checklist",
+    "href": "resources/redcap-starter-pack.html#pre-launch-testing-checklist",
+    "title": "REDCap starter pack",
+    "section": "3. Pre-launch testing checklist",
+    "text": "3. Pre-launch testing checklist\nRun this in development mode, before any real data goes in. Changes are much easier before you move to production.\nBuild\n\nEvery field has a clear label, and the right field type and validation\nEvery choice list uses consistent codes, and the codes match your analysis plan\nIdentifiers are flagged with y\nCalculated fields give the right answer for a few worked examples\nRequired fields are genuinely required, and nothing else is\n\nLogic\n\nEvery branching logic rule shows and hides the right fields\nSkip patterns work for every route through each instrument\nValidation limits accept real values and reject impossible ones\n\nTest records\n\nAt least three test records entered, by different people if possible, following different routes through the instruments\nOne deliberately messy record with edge cases: the youngest and oldest allowed ages, missing answers, and the longest text\nFor longitudinal projects, test records taken through every event\n\nSurveys and alerts\n\nSurvey links, invitations, reminders, and completion messages tested by email\nAlerts and notifications fire when they should, and go to the right people\n\nUsers and exports\n\nUser roles give each person only the access they need\nData access groups separate sites correctly\nA test export opens cleanly in your analysis software, with the labels and codes you expect\nA de-identified export removes everything flagged as an identifier\n\nBefore you move to production\n\nTest records deleted, or clearly marked\nThe data dictionary saved and versioned as your build record\nThe team trained, with a short guide on data entry rules\nA plan for changes after launch: who requests them, who approves them, and who checks them in draft mode before they’re submitted for approval"
+  },
+  {
+    "objectID": "resources/redcap-starter-pack.html#ethics-form-wording",
+    "href": "resources/redcap-starter-pack.html#ethics-form-wording",
+    "title": "REDCap starter pack",
+    "section": "4. Ethics form wording",
+    "text": "4. Ethics form wording\nMost ethics applications ask how and where electronic data will be collected and stored. This generic wording is a starting point. Confirm every detail with your REDCap administrator and privacy office, and delete anything that doesn’t apply.\n\nStudy data will be collected and managed using REDCap (Research Electronic Data Capture), a secure, web-based application for building and managing online surveys and databases. REDCap is hosted by [institution] on servers located in Canada, and is maintained by [institution’s IT or research computing service].\nAccess to the study’s REDCap project is restricted to named members of the research team, using individual institutional accounts. Each person’s access is limited to the data and functions they need for their role, and access is removed when they leave the study. REDCap records an audit trail of all data entry, changes, and exports.\nDirect identifiers will be stored in a separate instrument with restricted access, and will be flagged as identifiers so they can be removed from exported data. Data exported for analysis will be de-identified and stored on [secure location]. Data will be retained for [number] years after [event], as required by [policy], and then securely destroyed.\n\n\nStarter pack by Source to Sea Data, shared under CC BY 4.0. REDCap is developed by Vanderbilt University; this pack isn’t affiliated with or endorsed by REDCap or Vanderbilt. Need a project built properly? The REDCap project build package starts at $1,500."
   }
 ]

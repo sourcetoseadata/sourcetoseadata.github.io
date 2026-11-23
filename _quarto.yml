@@ -11,6 +11,7 @@ project:
     - privacy.qmd
     - resources/dmp-template.qmd
     - resources/redcap-starter-pack.qmd
+    - resources/ethics-wording.qmd
   resources:
     - .nojekyll
     - resources/redcap-dictionary-template.csv

@@ -27,11 +27,12 @@ Templates, checklists, and wording blocks for research data work in BC. Free to 
     <span>A data dictionary template, naming conventions, a pre-launch testing checklist, and ethics form wording.</span>
     <span style="font-weight:800;text-decoration:underline">Have a look</span>
   </a>
-  <div class="s2s-card s2s-res s2s-soon">
-    <span class="s2s-label">Coming soon</span>
+  <a class="s2s-card s2s-res ink-pink" href="resources/ethics-wording.qmd">
+    <span class="s2s-label">Word + web · CC BY 4.0</span>
     <strong style="font-size:1.35rem;line-height:1.2">Ethics application wording blocks</strong>
-    <span>Generic text for storage, retention, de-identification, and linkage.</span>
-  </div>
+    <span>Generic wording for data storage, access, de-identification, linkage, retention, and sharing.</span>
+    <span style="font-weight:800;text-decoration:underline">Have a look</span>
+  </a>
 </div>
 ```
 :::

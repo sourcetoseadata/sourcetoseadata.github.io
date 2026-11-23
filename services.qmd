@@ -8,7 +8,7 @@ pagetitle: "Services | Source to Sea Data"
 # What I do
 
 ::: {.lede}
-Five services, from the first database field to the final map. Take one on its own, or several in a row. I work with researchers, health authorities, nonprofits, and community organisations.
+Five services, from the first database field to the final map. Take one on its own, or several in a row. I work with researchers, health authorities, nonprofits, and community organizations.
 :::
 
 ```{=html}
@@ -16,7 +16,7 @@ Five services, from the first database field to the final map. Take one on its o
   <a href="#redcap"><img src="assets/motifs/bumblebee.svg" alt="">REDCap</a>
   <a href="#data-plans"><img src="assets/motifs/thistle.svg" alt="">Data plans and access</a>
   <a href="#analysis"><img src="assets/motifs/salmon.svg" alt="">Analysis</a>
-  <a href="#visualisation"><img src="assets/motifs/dog-rose.svg" alt="">Visualisation</a>
+  <a href="#visualization"><img src="assets/motifs/dog-rose.svg" alt="">Visualization</a>
   <a href="#indicators"><img src="assets/motifs/jellyfish.svg" alt="">Indicators</a>
   <a href="#how-it-works">How it works</a>
   <a href="#data">Data and confidentiality</a>
@@ -36,7 +36,7 @@ Five services, from the first database field to the final map. Take one on its o
 ::: {.s2s-split}
 
 ::: {}
-REDCap is brilliant when it's built well and painful when it isn't. I've set up a lot of REDCap projects, and I build them so your data comes out clean, labelled, and ready to analyse.
+REDCap is brilliant when it's built well and painful when it isn't. I've set up a lot of REDCap projects, and I build them so your data comes out clean, labelled, and ready to analyze.
 
 **What's included**
 
@@ -159,12 +159,12 @@ Every dataset is different, so analysis is quoted as a fixed price once I've see
 
 ::::
 
-<!-- ========================= 04 Visualisation ========================= -->
+<!-- ========================= 04 Visualization ========================= -->
 
-:::: {#visualisation .s2s-svc-block .column-page}
+:::: {#visualization .s2s-svc-block .column-page}
 
 ```{=html}
-<div class="s2s-svc-head"><span class="s2s-num">04</span><img src="assets/motifs/dog-rose.svg" alt=""><h2>Data visualisation, maps, dashboards, and scrollytelling</h2></div>
+<div class="s2s-svc-head"><span class="s2s-num">04</span><img src="assets/motifs/dog-rose.svg" alt=""><h2>Data visualization, maps, dashboards, and scrollytelling</h2></div>
 ```
 
 ::: {.s2s-split}
@@ -232,7 +232,7 @@ Knowing whether a program is doing what it says on the tin. I help you choose in
 - Regular reporting, automated where it makes sense
 - Data systems to collect what you need, and nothing you don't
 
-**Good for:** health programs, community organisations, and funders asking for numbers.
+**Good for:** health programs, community organizations, and funders asking for numbers.
 :::
 
 ::: {.s2s-card .ink-tomato .s2s-pkg}

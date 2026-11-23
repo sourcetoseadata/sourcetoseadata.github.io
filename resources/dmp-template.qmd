@@ -92,13 +92,13 @@ The example study throughout is fictional: a three-year cohort study of [topic] 
 **Things to decide**
 
 - Which ethics board will review the study, and whether a privacy impact assessment is needed
-- Which privacy law applies. In BC, public bodies such as health authorities and universities usually fall under the *Freedom of Information and Protection of Privacy Act*, and private organisations under the *Personal Information Protection Act*. Your privacy office can confirm which applies.
+- Which privacy law applies. In BC, public bodies such as health authorities and universities usually fall under the *Freedom of Information and Protection of Privacy Act*, and private organizations under the *Personal Information Protection Act*. Your privacy office can confirm which applies.
 - How you'll separate identifiers from study data, and who holds the linking key
 - Whether linked or administrative data must stay in a secure research environment
 
 **Example wording**
 
-> The study will be reviewed by [research ethics board] and a privacy impact assessment will be completed with [institution]'s privacy office before data collection begins. Direct identifiers will be stored in a separate, access-restricted REDCap instrument and replaced with study IDs in all analysis files. The linking key will be held by [role] only. Linked administrative data will be analysed only within [secure research environment] and will not be downloaded; only aggregate results that meet its disclosure rules will be released.
+> The study will be reviewed by [research ethics board] and a privacy impact assessment will be completed with [institution]'s privacy office before data collection begins. Direct identifiers will be stored in a separate, access-restricted REDCap instrument and replaced with study IDs in all analysis files. The linking key will be held by [role] only. Linked administrative data will be analyzed only within [secure research environment] and will not be downloaded; only aggregate results that meet its disclosure rules will be released.
 
 ## 5. Indigenous data
 
@@ -108,13 +108,13 @@ The example study throughout is fictional: a three-year cohort study of [topic] 
 
 - Whether the project involves Indigenous data at all, including through linked administrative data
 - Who should be involved, and when, before the project starts
-- Whether data governance or sharing agreements with communities or organisations are needed
+- Whether data governance or sharing agreements with communities or organizations are needed
 
-Indigenous communities and organisations are the authorities on their own data. The First Nations principles of OCAP® (ownership, control, access, and possession) are explained by the First Nations Information Governance Centre (FNIGC), and Métis and Inuit organisations have their own approaches. Raise this early: the Tri-Agency policy also requires DMPs for research by and with First Nations, Métis, and Inuit communities to be co-developed with them. Follow the guidance of the communities involved rather than any template, including this one.
+Indigenous communities and organizations are the authorities on their own data. The First Nations principles of OCAP® (ownership, control, access, and possession) are explained by the First Nations Information Governance Centre (FNIGC), and Métis and Inuit organizations have their own approaches. Raise this early: the Tri-Agency policy also requires DMPs for research by and with First Nations, Métis, and Inuit communities to be co-developed with them. Follow the guidance of the communities involved rather than any template, including this one.
 
 **Example wording**
 
-> The study will include data about First Nations, Métis, and Inuit participants through [source]. Before data collection, the team will engage with [organisations or communities] to agree how these data are governed, analysed, and reported, and will follow the principles they identify, including OCAP® where it applies. Any results specific to Indigenous participants will be shared with [organisations or communities] before publication.
+> The study will include data about First Nations, Métis, and Inuit participants through [source]. Before data collection, the team will engage with [organizations or communities] to agree how these data are governed, analyzed, and reported, and will follow the principles they identify, including OCAP® where it applies. Any results specific to Indigenous participants will be shared with [organizations or communities] before publication.
 
 ## 6. Sharing, retention, and disposal
 

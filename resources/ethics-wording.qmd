@@ -1,0 +1,147 @@
+---
+title: "Ethics application wording blocks"
+subtitle: "Generic wording for data storage, access, de-identification, linkage, retention, and sharing"
+author: "Emma Branch, Source to Sea Data"
+date: 2026-11-23
+date-format: "D MMMM YYYY"
+format:
+  html:
+    toc: true
+    toc-title: "Sections"
+    toc-location: right
+    body-classes: s2s-doc
+  docx:
+    toc: false
+format-links: false
+license: "CC BY"
+---
+
+```{=html}
+<div class="s2s-dl">
+  <a class="s2s-btn sun" href="ethics-wording.docx">Download the Word version</a>
+  <a class="s2s-btn" href="../resources.qmd">All resources</a>
+</div>
+```
+
+::: {.s2s-note}
+**Before you start.** These blocks are a starting point, not legal, privacy, or ethics advice. Every ethics board has its own forms and expectations, and your privacy office and data stewards may have their own requirements. Change every detail to match your study, and delete anything that doesn't apply. Shared under CC BY 4.0: use and adapt freely, with credit to Source to Sea Data.
+:::
+
+## How to use these blocks
+
+Ethics applications ask the same data questions again and again: where will the data live, who can see it, how will you protect identities, how long will you keep it, and what happens at the end. These blocks give you plain, specific wording for each, so you can spend your time on the parts of the application that are actually about your study.
+
+Each block has:
+
+- **When to use it**
+- **Example wording**, with [square brackets] where your details go
+- **Adapt it:** what to check and change
+
+Ethics boards notice wording that's been copied without being adapted. Treat these as a first draft, make sure every sentence is true for your study, and keep the wording consistent with your data management plan and any privacy impact assessment.
+
+## 1. Data storage and security
+
+**When to use it:** any study that collects or receives electronic data.
+
+> All study data will be stored on [secure location, for example the institution's secure research servers], which are located in Canada, access controlled, and backed up [frequency] by [IT service]. Data will not be stored on personal computers, personal cloud accounts, or removable media. Any device used to access study data will be encrypted and protected by a password. Paper records, if any, will be kept in a locked cabinet in a locked office at [location] and scanned into the secure location where possible.
+
+**Adapt it**
+
+- Name the actual system, and confirm with your IT service that it's approved for this kind of data
+- If you use REDCap, see the wording in the [[REDCap starter pack](redcap-starter-pack.qmd)]{.content-visible when-format="html"}[REDCap starter pack]{.content-visible unless-format="html"} instead
+- If there's no paper, delete the last sentence
+- If any data or tools are hosted outside Canada, check your institution's rules first. BC public bodies have specific requirements for this
+
+## 2. Access and confidentiality
+
+**When to use it:** every study. Ethics boards want to know exactly who will see identifiable data.
+
+> Access to study data will be limited to authorized members of the research team who need it for their role, using individual accounts. Only [role or roles] will have access to identifiable information. All team members will complete [TCPS 2 CORE or equivalent training] and sign a confidentiality agreement before accessing study data. Access will be reviewed [frequency] and removed when a team member leaves the study.
+
+**Adapt it**
+
+- List roles rather than names, so the wording stays true when people change
+- Check which training your board expects. Many ask for the TCPS 2 tutorial
+- Students and external collaborators may need extra agreements. Check with your research office
+
+## 3. De-identification and identifiers
+
+**When to use it:** any study that collects names, contact details, health numbers, or other identifiers, even briefly.
+
+> Each participant will be assigned a study ID. Direct identifiers (such as name, contact details, and [other identifiers]) will be stored separately from study data, in [location], and linked to study IDs through a key held only by [role]. Analysis files will contain study IDs only. Dates of birth will be converted to age, and full postal codes will be reduced to [the first three characters] before analysis. Results will be reported in aggregate only, and small numbers will be suppressed where they could identify a person.
+
+**Adapt it**
+
+- List every identifier you'll collect, and why you need each one. Boards often ask you to drop the ones you don't need
+- Check your board's or data steward's small cell rules before promising a specific suppression threshold
+- If you'll never collect identifiers, say so plainly instead
+
+## 4. Data linkage and secondary use
+
+**When to use it:** studies that link your data to other sources, such as administrative health data, registries, or another study's data.
+
+> With participants' consent, study data will be linked to [data source, for example provincial administrative health data] held by [data steward]. Linkage will be carried out by [the data steward or a trusted third party] using [identifiers], so the research team will not see identifiers from the linked data. Linked data will be accessed and analyzed only within [secure research environment, for example Population Data BC's Secure Research Environment] and will not be downloaded. Only aggregate results that meet the environment's disclosure rules will be released.
+
+**Adapt it**
+
+- Data linkage has its own section in the national research ethics policy, TCPS 2 (2022), so check what your board expects
+- If you're linking without consent, explain why consent isn't practical and how privacy is protected. This needs much more detail than the block above
+- Data access requests often run in parallel with ethics review. Make sure both describe the linkage the same way
+
+## 5. Data transfer
+
+**When to use it:** any time data moves between people, sites, or organizations.
+
+> Data will only be transferred using [approved secure method, for example the institution's secure file transfer service]. Identifiable data will never be sent by email. Files will be encrypted before transfer where the method does not encrypt them already. Transfers between sites will be covered by a data sharing agreement.
+
+**Adapt it**
+
+- Name the specific approved method. "Secure transfer" on its own invites questions
+- Check whether a data sharing agreement is needed, and who signs it
+
+## 6. Retention and destruction
+
+**When to use it:** every study.
+
+> Study data will be retained for [number] years after [the end of the study or the last publication], in accordance with [institution or funder policy]. After this period, electronic data will be securely deleted using [method], and paper records will be shredded confidentially. Destruction will be recorded by [role].
+
+**Adapt it**
+
+- Retention periods vary by institution, funder, and study type. Check yours rather than guessing
+- If de-identified data will be kept longer, or deposited in a repository, say so here and in your consent form
+
+## 7. Future use and sharing
+
+**When to use it:** studies that might share data with other researchers or use it for future, unspecified research.
+
+> De-identified data may be shared with other qualified researchers for future research, subject to [approval process, for example ethics approval and a data sharing agreement]. No information that could identify a participant will be shared. Participants will be told about possible future use in the consent form, and can choose whether to allow it.
+
+**Adapt it**
+
+- TCPS 2 sets out how broad consent for future, unspecified research should work, and the 2022 edition expanded that guidance. Check how your board applies it
+- Make sure the consent form says the same thing, in plain language
+- If data won't be shared, say that instead
+- If agreeing to future use is a condition of taking part, say so clearly instead
+
+## 8. Indigenous data
+
+**When to use it:** studies involving data about First Nations, Métis, or Inuit people or communities.
+
+There's no generic block for this, on purpose. Wording about Indigenous data should be developed with the communities and organizations involved, not taken from a template. Your application should describe how they were involved in planning, how data will be governed, and what agreements are in place. Chapter 9 of TCPS 2 covers research involving First Nations, Inuit, and Métis peoples, and the First Nations principles of OCAP® are explained by the First Nations Information Governance Centre.
+
+## Adapting for BC ethics boards
+
+- **Which board?** University studies usually go to the university's board. Health authority studies, or studies using health authority patients, data, or staff, usually also need the health authority's approval.
+- **Multi-site studies in BC.** Research Ethics BC supports a harmonized review process for studies involving more than one BC institution, so you may be able to submit one application rather than several. Check with your research ethics office early.
+- **Privacy review.** Health authorities and universities may need a privacy impact assessment or their own privacy review alongside ethics. Start both at the same time.
+- **Consistency.** Your ethics application, consent form, data management plan, privacy impact assessment, and any data access request should all describe the data the same way. Reviewers do compare them.
+
+---
+
+::: {.content-visible when-format="html"}
+*Wording blocks by Source to Sea Data, shared under CC BY 4.0. Want help getting your ethics, data access, and privacy paperwork to line up? See [data management plans and data access](../services.qmd#data-plans).*
+:::
+
+::: {.content-visible unless-format="html"}
+*Wording blocks by Source to Sea Data, shared under CC BY 4.0.*
+:::

@@ -46,11 +46,11 @@ Both come from Google Fonts.
 
 Fell, dog rose, thistle, bumblebee, salmon, wave, jellyfish, coral, seal, and sparkle. Bold flash outlines, flat inks, and dotwork shading, drawn from Emma's tattoos. The dog rose is the logo mark.
 
-Service icons: REDCap = bumblebee, data plans and access = thistle, analysis = salmon, visualisation = dog rose, indicators = jellyfish.
+Service icons: REDCap = bumblebee, data plans and access = thistle, analysis = salmon, visualization = dog rose, indicators = jellyfish.
 
 ## Voice
 
-- British spelling (colour, programme, organisation, visualisation).
+- Canadian spelling: colour, centre, and licence, but organization, analyze, program, and visualization.
 - Plain, slightly dry, friendly. One joke per section at most, usually in the small print.
 - No em dashes. Oxford commas.
 - Only claim real experience: no line management, production ML, or outbreak investigation; Python is basic.
