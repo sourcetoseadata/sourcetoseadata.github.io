@@ -82,7 +82,7 @@ The paperwork that decides whether a project gets funded, approved, and given it
 
 - Writing or reviewing data management plans for funders
 - Preparing data access requests, including Population Data BC applications
-- Getting ready for privacy impact assessments
+- Drafting privacy impact assessments, or getting yours ready for your privacy office
 - Raising OCAP and data governance early when a project involves First Nations data, and pointing you to the right authorities
 - Practical data management: file structures, naming, documentation, and data dictionaries
 

@@ -216,3 +216,17 @@ body.s2s-no-title #title-block-header { display: none; }
 
 /* Page intros run the full width of the content */
 .s2s-page-head .lede { max-width: none; }
+
+/* ---------- About page ---------- */
+.s2s-about { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 3rem; align-items: start; }
+@media (min-width: 992px) { .s2s-about { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); } }
+.s2s-photo { position: relative; border: var(--s2s-line); box-shadow: var(--s2s-shadow-lg); background: #ffffff; padding: 0.75rem; transform: rotate(-1.5deg); }
+.s2s-photo img { display: block; width: 100%; height: auto; border: var(--s2s-line); }
+.s2s-photo .s2s-sticker { position: absolute; bottom: -1rem; right: -0.75rem; transform: rotate(4deg); }
+.s2s-about-text p { font-size: 1.15rem; line-height: 1.6; }
+.s2s-facts { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.9rem; }
+.s2s-facts li { display: flex; gap: 0.9rem; align-items: flex-start; }
+.s2s-facts img { width: 44px; height: 44px; flex: none; }
+.s2s-journey { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; margin: 1rem 0; }
+.s2s-journey img { width: 56px; height: 56px; }
+.s2s-journey .arrow { font-family: "Space Mono", monospace; font-weight: 700; }

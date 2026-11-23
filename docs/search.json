@@ -9,9 +9,37 @@
   {
     "objectID": "about.html",
     "href": "about.html",
-    "title": "About",
+    "title": "Hi, I’m Emma.",
     "section": "",
-    "text": "Placeholder: this page arrives in Step 8."
+    "text": "About"
+  },
+  {
+    "objectID": "about.html#what-ive-done",
+    "href": "about.html#what-ive-done",
+    "title": "Hi, I’m Emma.",
+    "section": "What I’ve done",
+    "text": "What I’ve done\n\n  Ran research data access for a provincial perinatal registry, advising researchers, reviewing data access requests, and preparing data for studies.\n  Built REDCap databases, including a registry for a multi-site study, and trained a lot of people to use them.\n  Set up and ran hospital infection surveillance, from the tracking database to the indicators and reports.\n  Wrote privacy impact assessments and data management plans, and ran a registry's data access steering committee.\n  Started out in the UK, in clinical trials, research funding, and an infectious diseases biobank in London."
+  },
+  {
+    "objectID": "about.html#how-i-work",
+    "href": "about.html#how-i-work",
+    "title": "Hi, I’m Emma.",
+    "section": "How I work",
+    "text": "How I work\n\n\nPlain language. No jargon unless you want it, and everything explained.\nFixed quotes. You know the price before I start.\nEverything handed over. Files, code, and documentation, so you’re never stuck needing me.\nEmail or video. It keeps a record of what we agreed, and it suits how I work best."
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "Hi, I’m Emma.",
+    "section": "Education",
+    "text": "Education\n\nPhD candidate in Population and Public Health, University of British Columbia\nCertificate in Population Health Data Analysis, University of Victoria\nMSc in Mechanistic Biology (Distinction), University of Sheffield\nBSc (Honours) in Biomedical Sciences, University of Manchester"
+  },
+  {
+    "objectID": "about.html#why-source-to-sea",
+    "href": "about.html#why-source-to-sea",
+    "title": "Hi, I’m Emma.",
+    "section": "Why “source to sea”?",
+    "text": "Why “source to sea”?\n\n  →\n  →\n  →\n  →\n  \n\nSalmon make the whole journey, from the headwaters to the ocean and back. I like data the same way: from the first field in a database to the last map in a report. Most people only want help with one stretch of the river, and that’s fine too."
   },
   {
     "objectID": "work.html",

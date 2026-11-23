@@ -1,7 +1,93 @@
 ---
-title: "About"
+pagetitle: "About | Source to Sea Data"
 ---
 
-::: {.s2s-todo}
-Placeholder: this page arrives in Step 8.
+::: {.s2s-page-head .column-page}
+[About]{.s2s-sticker}
+
+# Hi, I'm Emma.
+:::
+
+::: {.column-page}
+```{=html}
+<div class="s2s-about">
+  <div class="s2s-photo">
+    <img src="assets/img/emma.jpg" alt="Emma Branch smiling outdoors, wearing a black and white floral shirt">
+    <span class="s2s-sticker">Emma Branch</span>
+  </div>
+  <div class="s2s-about-text">
+    <p class="lede" style="max-width:none">I'm an epidemiologist and research data specialist with about ten years in health research data. I run Source to Sea Data, a small independent consultancy based in Metro Vancouver, working across BC and beyond by email and video. Source to Sea Data is 2SLGBTQIA+ owned.</p>
+    <p>Most of my work has been the unglamorous part that makes research possible: building the database, getting the data access approved, cleaning what comes back, and turning it into something people can understand.</p>
+    <p>I'm originally from Cumbria, which explains the accent and my relaxed attitude to rain. When I'm not wrangling data, I'm usually out on my gravel bike.</p>
+  </div>
+</div>
+```
+:::
+
+::: {.s2s-svc-block .column-page}
+## What I've done
+
+```{=html}
+<ul class="s2s-facts">
+  <li><img src="assets/motifs/thistle.svg" alt=""><span><strong>Ran research data access for a provincial perinatal registry,</strong> advising researchers, reviewing data access requests, and preparing data for studies.</span></li>
+  <li><img src="assets/motifs/bumblebee.svg" alt=""><span><strong>Built REDCap databases,</strong> including a registry for a multi-site study, and trained a lot of people to use them.</span></li>
+  <li><img src="assets/motifs/jellyfish.svg" alt=""><span><strong>Set up and ran hospital infection surveillance,</strong> from the tracking database to the indicators and reports.</span></li>
+  <li><img src="assets/motifs/dog-rose.svg" alt=""><span><strong>Wrote privacy impact assessments and data management plans,</strong> and ran a registry's data access steering committee.</span></li>
+  <li><img src="assets/motifs/fell.svg" alt=""><span><strong>Started out in the UK,</strong> in clinical trials, research funding, and an infectious diseases biobank in London.</span></li>
+</ul>
+```
+:::
+
+::: {.s2s-svc-block .column-page}
+## How I work
+
+::: {.s2s-steps}
+1. **Plain language.** No jargon unless you want it, and everything explained.
+2. **Fixed quotes.** You know the price before I start.
+3. **Everything handed over.** Files, code, and documentation, so you're never stuck needing me.
+4. **Email or video.** It keeps a record of what we agreed, and it suits how I work best.
+:::
+:::
+
+::: {.s2s-svc-block .column-page}
+## Education
+
+- PhD candidate in Population and Public Health, University of British Columbia
+- Certificate in Population Health Data Analysis, University of Victoria
+- MSc in Mechanistic Biology (Distinction), University of Sheffield
+- BSc (Honours) in Biomedical Sciences, University of Manchester
+:::
+
+::: {.s2s-svc-block .column-page}
+## Why "source to sea"?
+
+```{=html}
+<div class="s2s-journey" aria-hidden="true">
+  <img src="assets/motifs/fell.svg" alt=""><span class="arrow">→</span>
+  <img src="assets/motifs/dog-rose.svg" alt=""><span class="arrow">→</span>
+  <img src="assets/motifs/salmon.svg" alt=""><span class="arrow">→</span>
+  <img src="assets/motifs/wave.svg" alt=""><span class="arrow">→</span>
+  <img src="assets/motifs/jellyfish.svg" alt="">
+</div>
+```
+
+Salmon make the whole journey, from the headwaters to the ocean and back. I like data the same way: from the first field in a database to the last map in a report. Most people only want help with one stretch of the river, and that's fine too.
+:::
+
+::: {.column-page}
+```{=html}
+<p class="mono" style="font-size:0.9rem;margin:3rem 0 0">Source to Sea Data operates on the traditional, ancestral, and unceded territory of the kʷikʷəƛ̓əm (Kwikwetlem First Nation).</p>
+```
+:::
+
+::: {.column-page}
+```{=html}
+<div class="s2s-card big ink-tomato stipple s2s-cta" style="margin-top:4rem">
+  <div style="max-width:640px">
+    <h2>Got a project in mind?</h2>
+    <p style="font-size:1.2rem;line-height:1.5;margin:0">Tell me a bit about it and I'll tell you how I can help.</p>
+  </div>
+  <a class="s2s-btn sun" href="contact.qmd">Get in touch</a>
+</div>
+```
 :::
