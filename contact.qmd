@@ -1,7 +1,92 @@
 ---
-title: "Contact"
+pagetitle: "Contact | Source to Sea Data"
 ---
 
-::: {.s2s-todo}
-Placeholder: this page arrives in Step 10.
+::: {.s2s-page-head .column-page}
+[Get in touch]{.s2s-sticker}
+
+# Tell me about your project
+
+::: {.lede}
+A few lines is plenty. I'll reply by email, usually within two working days. If it's helpful, we can then set up a short video call.
+:::
+:::
+
+::: {.column-page}
+```{=html}
+<div class="s2s-contact">
+  <form class="s2s-form" id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+    <div class="s2s-field">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" autocomplete="name" required>
+    </div>
+    <div class="s2s-field">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" autocomplete="email" required>
+    </div>
+    <div class="s2s-field">
+      <label for="organization">Organization <span style="font-weight:400">(optional)</span></label>
+      <input type="text" id="organization" name="organization" autocomplete="organization">
+    </div>
+    <fieldset>
+      <legend>What do you need help with? <span style="font-weight:400">(tick any)</span></legend>
+          <div class="s2s-check"><input type="checkbox" id="svc-redcap" name="service_redcap" value="Yes"><label for="svc-redcap">REDCap design, setup, and training</label></div>
+          <div class="s2s-check"><input type="checkbox" id="svc-data_plans" name="service_data_plans" value="Yes"><label for="svc-data_plans">Data management plans and data access</label></div>
+          <div class="s2s-check"><input type="checkbox" id="svc-analysis" name="service_analysis" value="Yes"><label for="svc-analysis">Data analysis, cleaning, and quality checks in R or SAS</label></div>
+          <div class="s2s-check"><input type="checkbox" id="svc-visualization" name="service_visualization" value="Yes"><label for="svc-visualization">Data visualization, maps, dashboards, and scrollytelling</label></div>
+          <div class="s2s-check"><input type="checkbox" id="svc-indicators" name="service_indicators" value="Yes"><label for="svc-indicators">Program monitoring and indicators</label></div>
+          <div class="s2s-check"><input type="checkbox" id="svc-not_sure" name="service_not_sure" value="Yes"><label for="svc-not_sure">Not sure yet</label></div>
+    </fieldset>
+    <p class="s2s-warn" id="data-warning">Please don't include identifiable or confidential data in this form. A general description is plenty for now.</p>
+    <div class="s2s-field">
+      <label for="message">Tell me about your project</label>
+      <p class="hint" id="message-hint">What's the project, what data are you working with, and where are you stuck?</p>
+      <textarea id="message" name="message" aria-describedby="message-hint data-warning" required></textarea>
+    </div>
+    <div class="s2s-field">
+      <label for="timeline">Rough timeline or deadline <span style="font-weight:400">(optional)</span></label>
+      <input type="text" id="timeline" name="timeline" placeholder="For example, before our ethics deadline in March">
+    </div>
+    <input type="text" name="_gotcha" class="s2s-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button type="submit" class="s2s-btn tomato">Send</button>
+    <p class="s2s-small">I'll only use your details to reply to your enquiry. See the <a href="privacy.html">privacy page</a>.</p>
+    <div id="form-status" role="status" aria-live="polite"></div>
+  </form>
+
+  <div class="s2s-card big" style="background-color:#FFF1C2">
+    <span class="s2s-sticker">What happens next</span>
+    <ol style="margin:1.2rem 0 0;padding-left:1.2rem;font-size:1.05rem;line-height:1.6">
+      <li style="margin-bottom:0.6rem">I read your message and reply by email, usually within two working days.</li>
+      <li style="margin-bottom:0.6rem">If it helps, we have a short video call to talk it through.</li>
+      <li>You get a written quote with a fixed price, what's included, and a timeline.</li>
+    </ol>
+    <p style="margin:1.2rem 0 0;font-size:1.05rem">No phone calls, and no obligation.</p>
+  </div>
+</div>
+
+<script>
+  /* Send the form without leaving the page, and show a message here. */
+  (function () {
+    var form = document.getElementById("contact-form");
+    var status = document.getElementById("form-status");
+    if (!form) return;
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      status.className = ""; status.textContent = "Sending...";
+      fetch(form.action, { method: "POST", body: new FormData(form), headers: { "Accept": "application/json" } })
+        .then(function (r) {
+          if (r.ok) {
+            form.reset();
+            status.className = "s2s-status ok";
+            status.textContent = "Thanks, your message is on its way. I'll reply by email, usually within two working days.";
+          } else { throw new Error(); }
+        })
+        .catch(function () {
+          status.className = "s2s-status err";
+          status.textContent = "Sorry, that didn't send. Please try again in a minute.";
+        });
+    });
+  })();
+</script>
+```
 :::
