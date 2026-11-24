@@ -289,7 +289,7 @@ p code, li code, td code { color: $s2s-ink; background: #ffffff; border: 1px sol
 
 /* Prices: the price tag never drops below its label */
 .s2s-prices .row-item > span:first-child { flex: 1 1 auto; min-width: 0; }
-.s2s-price { flex: none; white-space: nowrap; }
+.s2s-price { flex: none; white-space: nowrap; color: $s2s-ink; }
 
 /* Flash sheet tile labels: centred, always on one line */
 .s2s-tile .s2s-label { text-align: center; white-space: nowrap; }
