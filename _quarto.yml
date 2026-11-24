@@ -14,11 +14,12 @@ project:
     - resources/ethics-wording.qmd
   resources:
     - .nojekyll
+    - assets/apple-touch-icon.png
     - resources/redcap-dictionary-template.csv
 
 website:
   title: "Source to Sea Data"
-  favicon: assets/motifs/dog-rose.svg
+  favicon: assets/favicon.png
   search: false
   navbar:
     logo: assets/motifs/dog-rose.svg
@@ -43,5 +44,8 @@ format:
   html:
     theme: [brand, styles/s2s.scss]
     toc: false
-    lang: en-GB
-    link-external-newwindow: false
+    lang: en-CA
+    link-external-newwindow: true
+    anchor-sections: false
+    include-in-header:
+      text: '<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">'

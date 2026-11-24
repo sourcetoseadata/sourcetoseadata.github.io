@@ -58,7 +58,7 @@ Service icons: REDCap = bumblebee, data plans and access = thistle, analysis = s
 
 ## Accessibility and ADHD-friendly rules
 
-- One clear next step per section. Nothing opens in a new tab unless it is a download.
+- One clear next step per section. Pages on this site open in the same tab; links to other sites (portfolio projects, external references) open in a new tab.
 - Short sections, easy to scan, obvious navigation.
 - No autoplay and no moving bands. Anyone with reduced motion turned on gets no motion at all.
 - Text contrast 4.5:1 or better; focus outlines are visible (cobalt, 3px).

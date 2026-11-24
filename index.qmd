@@ -19,7 +19,7 @@ From database design to the final map. REDCap builds, data plans, analysis in R 
 :::
 
 ```{=html}
-<div class="s2s-flash stipple">
+<div class="s2s-flash">
   <p style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin:0 0 1rem">
     <strong style="font-size:1.4rem">Flash sheet no. 2</strong>
     <span class="s2s-label">Source → Sea</span>
