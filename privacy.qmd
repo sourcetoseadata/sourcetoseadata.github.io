@@ -1,7 +1,77 @@
 ---
-title: "Privacy"
+pagetitle: "Privacy | Source to Sea Data"
 ---
 
-::: {.s2s-todo}
-Placeholder: this page arrives in Step 11.
+::: {.s2s-page-head .column-page}
+[The small print]{.s2s-sticker}
+
+# Privacy
+
+::: {.lede}
+The short version: I collect very little, I use it only to reply to you and do the work you ask for, and I don't sell or share it for marketing. The longer version is below.
+:::
+:::
+
+::: {.s2s-svc-block .column-page}
+## Who I am
+
+Source to Sea Data is a small consultancy run by Emma Branch in British Columbia. I'm responsible for the personal information collected through this website, and I handle it in line with BC's *Personal Information Protection Act* (PIPA). If you have a question about privacy, [get in touch](contact.qmd) and it comes straight to me.
+:::
+
+::: {.s2s-svc-block .column-page}
+## What I collect
+
+**When you use the contact form or email me:** your name, email address, organization (if you give it), the services you tick, and whatever you write in your message.
+
+**When you simply visit the site:** nothing, on my side. This site has no analytics, no tracking, no advertising, and no cookies of its own. The companies that run the services the site relies on may collect some technical information, such as your IP address. See "Services this site uses" below.
+
+Please don't send identifiable or confidential research data through the contact form or by email. A general description is plenty until we've agreed how to handle it.
+:::
+
+::: {.s2s-svc-block .column-page}
+## How I use it
+
+- To reply to your enquiry and talk about your project
+- To prepare a quote, and, if you go ahead, to do the work and invoice for it
+- To keep a record of what we agreed
+
+I don't add you to a mailing list, sell your information, or share it with anyone for marketing.
+:::
+
+::: {.s2s-svc-block .column-page}
+## Services this site uses
+
+These services handle some information on my behalf. Some of them store it outside Canada, including in the United States, where it may be subject to the laws of that country.
+
+- **Formspree** receives contact form messages and forwards them to me by email. It stores them on servers in the United States.
+- **Google (Gmail)** is where those messages, and any emails you send me, arrive.
+- **GitHub Pages** hosts this website. GitHub may log visitors' IP addresses to keep the site and service secure.
+
+Each of these has its own privacy policy.
+:::
+
+::: {.s2s-svc-block .column-page}
+## How long I keep it
+
+If an enquiry doesn't turn into a project, I delete it within two years. If it does, I keep project correspondence and records for as long as I need them for the work, for tax, and for legal reasons, and then delete them.
+
+Data you share with me for a project is handled differently, under our agreement and any data sharing or confidentiality agreements. See [Data and confidentiality](services.qmd#data).
+:::
+
+::: {.s2s-svc-block .column-page}
+## Your rights
+
+Under PIPA, you can ask to see the personal information I hold about you, and ask me to correct it. You can also ask me to delete it, and I will unless I need to keep it, for example for tax records. I'll respond within 30 business days.
+
+You can withdraw your consent to me using your information at any time, unless I need it to finish work we've agreed or to meet a legal obligation.
+
+If you're unhappy with how I've handled your information, please tell me first and I'll try to put it right. If that doesn't resolve it, you can contact the [Office of the Information and Privacy Commissioner for British Columbia](https://www.oipc.bc.ca/).
+:::
+
+::: {.s2s-svc-block .column-page}
+## Changes
+
+If this policy changes, I'll update this page and the date below.
+
+*Last updated: 23 November 2026.*
 :::

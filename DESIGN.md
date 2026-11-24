@@ -31,7 +31,7 @@ Every pairing used passes WCAG AA (4.5:1 or better). Never put white text on tom
 - **Bricolage Grotesque** (400, 700, 800): everything. Headings are 800 with tight letter spacing.
 - **Space Mono** (400, 700): labels, stickers, prices, and small dry captions.
 
-Both come from Google Fonts.
+Both are served from this site (assets/fonts, SIL Open Font Licence), not from Google Fonts, so visitors make no requests to Google.
 
 ## Building blocks (classes in styles/s2s.scss)
 
