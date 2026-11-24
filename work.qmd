@@ -63,7 +63,7 @@ Work I've done for others stays confidential, so these are personal projects bui
     <div class="s2s-tags" aria-label="Related services"><a href="services.qmd#visualization">Maps</a><a href="services.qmd#indicators">Indicators</a></div>
     <a class="s2s-btn sun" href="https://emmabranch.github.io/vch-climate-equity-profile/">See the project</a>
   </div>
-  <div class="s2s-card big s2s-proj s2s-exp stipple">
+  <div class="s2s-card big s2s-proj s2s-exp">
     <div class="s2s-proj-top"><span class="s2s-sticker">Professional experience</span><span class="s2s-icon"><img src="assets/motifs/sparkle.svg" alt=""></span></div>
     <h2 class="s2s-proj-title">Ten years in health research data</h2>
     <ul>

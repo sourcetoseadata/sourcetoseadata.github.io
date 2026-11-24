@@ -14,7 +14,7 @@ From database design to the final map. REDCap builds, data plans, analysis in R 
 :::
 
 ::: {.s2s-btn-row}
-[Tell me about your project](contact.qmd){.s2s-btn .tomato} [See the work](work.qmd){.s2s-btn}
+[Tell me about your project](contact.qmd){.s2s-btn .tomato} [See the work](work.qmd){.s2s-btn .lilac}
 :::
 :::
 
@@ -117,19 +117,19 @@ From database design to the final map. REDCap builds, data plans, analysis in R 
 ```{=html}
 <div class="s2s-section-head"><h2>Free to steal</h2><p>With credit, please. Templates, checklists, and wording blocks.</p></div>
 <div class="s2s-grid">
-  <a class="s2s-card s2s-res" href="resources/dmp-template.qmd">
+  <a class="s2s-card s2s-res ink-lilac" href="resources/dmp-template.qmd">
     <span class="s2s-label">Word + web · CC BY 4.0</span>
     <strong style="font-size:1.35rem;line-height:1.2">DMP template for BC health research</strong>
     <span>A plain-language template with example wording.</span>
     <span style="font-weight:800;text-decoration:underline">Have a look</span>
   </a>
-  <a class="s2s-card s2s-res" href="resources/redcap-starter-pack.qmd">
+  <a class="s2s-card s2s-res ink-lilac" href="resources/redcap-starter-pack.qmd">
     <span class="s2s-label">Word + web · CC BY 4.0</span>
     <strong style="font-size:1.35rem;line-height:1.2">REDCap starter pack</strong>
     <span>Dictionary template, naming conventions, and a pre-launch testing checklist.</span>
     <span style="font-weight:800;text-decoration:underline">Have a look</span>
   </a>
-  <a class="s2s-card s2s-res" href="resources/ethics-wording.qmd">
+  <a class="s2s-card s2s-res ink-lilac" href="resources/ethics-wording.qmd">
     <span class="s2s-label">Word + web · CC BY 4.0</span>
     <strong style="font-size:1.35rem;line-height:1.2">Ethics application wording blocks</strong>
     <span>Generic text for storage, retention, de-identification, and linkage.</span>

@@ -20,6 +20,7 @@ Source to sea. Emma's arms are floral (the source) and her legs are underwater (
 | Sunflower | #FFD23F | Stickers, price tags, buttons | Ink (13.1:1) |
 | Kelp | #00B386 | Fell, labels | Ink (7.0:1) |
 | Hot pink | #FF6FB0 | Dog rose, jellyfish, active nav | Ink (7.3:1) |
+| Lilac | #B9A4FF | Summary and note boxes, step numbers, the About photo sticker | Ink (8.8:1) |
 | Seal grey | #8A8F98 | Seal only | Ink (5.8:1) |
 | Muted | #5A544A | Small print on paper | On paper 6.5:1 |
 

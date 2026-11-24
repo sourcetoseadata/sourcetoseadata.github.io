@@ -16,6 +16,7 @@ $s2s-sun: #FFD23F;
 $s2s-kelp: #00B386;
 $s2s-pink: #FF6FB0;
 $s2s-muted: #5A544A;
+$s2s-lilac: #B9A4FF;
 
 $border-radius: 0;
 $border-radius-sm: 0;
@@ -70,6 +71,7 @@ a:focus-visible, button:focus-visible, .btn:focus-visible {
 .s2s-btn.sun { background: $s2s-sun; }
 .s2s-btn.kelp { background: $s2s-kelp; }
 .s2s-btn.pink { background: $s2s-pink; }
+.s2s-btn.lilac { background: $s2s-lilac; }
 .s2s-btn-row, .s2s-btn-row > p { display: flex; flex-wrap: wrap; gap: 1.1rem; }
 .s2s-btn-row { margin: 1.5rem 0; }
 .s2s-btn-row > p { margin: 0; }
@@ -83,6 +85,7 @@ a:focus-visible, button:focus-visible, .btn:focus-visible {
 .ink-sun { background: $s2s-sun; color: $s2s-ink; }
 .ink-kelp { background: $s2s-kelp; color: $s2s-ink; }
 .ink-pink { background: $s2s-pink; color: $s2s-ink; }
+.ink-lilac { background: $s2s-lilac; color: $s2s-ink; }
 .ink-black { background: $s2s-ink; color: $s2s-paper; }
 .s2s-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 1.5rem; }
 
@@ -189,7 +192,7 @@ body.s2s-no-title #title-block-header { display: none; }
 .s2s-pkg .s2s-price { display: inline-block; }
 .s2s-steps ol { counter-reset: step; list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); gap: 1.1rem; }
 .s2s-steps ol li { counter-increment: step; border: var(--s2s-line); background: #ffffff; padding: 1.1rem; box-shadow: var(--s2s-shadow); }
-.s2s-steps ol li::before { content: "0" counter(step); display: table; font-family: "Space Mono", monospace; font-weight: 700; background: $s2s-sun; border: var(--s2s-line); padding: 0 0.4rem; margin-bottom: 0.6rem; }
+.s2s-steps ol li::before { content: "0" counter(step); display: table; font-family: "Space Mono", monospace; font-weight: 700; background: $s2s-lilac; border: var(--s2s-line); padding: 0 0.4rem; margin-bottom: 0.6rem; }
 .s2s-faq details { border: var(--s2s-line); background: #ffffff; padding: 0.9rem 1.1rem; margin-bottom: 0.9rem; }
 .s2s-faq summary { font-weight: 800; font-size: 1.15rem; cursor: pointer; color: $s2s-ink; }
 .s2s-faq details[open] summary { margin-bottom: 0.5rem; }
@@ -208,7 +211,7 @@ body.s2s-no-title #title-block-header { display: none; }
 .s2s-proj.featured { grid-column: 1 / -1; }
 
 /* Experience summary card on the Work page: a soft tint, no button */
-.s2s-exp { background-color: #FFF1C2; }
+.s2s-exp { background-color: $s2s-lilac; }
 .s2s-exp ul { margin: 0; padding-left: 1.2rem; }
 .s2s-exp li { margin-bottom: 0.3rem; }
 .s2s-exp-link { margin-top: auto; font-weight: 800; color: $s2s-ink; text-decoration: underline; text-decoration-thickness: 3px; text-decoration-color: #{$s2s-pink}; }
@@ -222,7 +225,7 @@ body.s2s-no-title #title-block-header { display: none; }
 @media (min-width: 992px) { .s2s-about { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); } }
 .s2s-photo { position: relative; border: var(--s2s-line); box-shadow: var(--s2s-shadow-lg); background: #ffffff; padding: 0.75rem; transform: rotate(-1.5deg); }
 .s2s-photo img { display: block; width: 100%; height: auto; border: var(--s2s-line); }
-.s2s-photo .s2s-sticker { position: absolute; bottom: -1rem; right: -0.75rem; transform: rotate(4deg); }
+.s2s-photo .s2s-sticker { background: $s2s-lilac; position: absolute; bottom: -1rem; right: -0.75rem; transform: rotate(4deg); }
 .s2s-about-text p { font-size: 1.15rem; line-height: 1.6; }
 .s2s-facts { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.9rem; }
 .s2s-facts li { display: flex; gap: 0.9rem; align-items: flex-start; }
@@ -232,7 +235,7 @@ body.s2s-no-title #title-block-header { display: none; }
 .s2s-journey .arrow { font-family: "Space Mono", monospace; font-weight: 700; }
 
 /* ---------- Resources ---------- */
-.s2s-note { border: var(--s2s-line); background: #FFF1C2; padding: 1rem 1.25rem; margin: 1.5rem 0; }
+.s2s-note { border: var(--s2s-line); background: $s2s-lilac; padding: 1rem 1.25rem; margin: 1.5rem 0; }
 .s2s-note p { margin: 0; }
 .s2s-soon { opacity: 0.85; }
 .s2s-doc h2 { font-size: clamp(1.8rem, 3.4vw, 2.8rem); margin-top: 3.5rem; padding-top: 2rem; border-top: var(--s2s-line); }
