@@ -61,6 +61,7 @@ A few lines is plenty. I'll reply by email, usually within two working days. If 
       <li>You get a written quote with a fixed price, what's included, and a timeline.</li>
     </ol>
     <p style="margin:1.2rem 0 0;font-size:1.05rem">No phone calls, and no obligation.</p>
+    <p style="margin:1.2rem 0 0;font-size:1.05rem"><strong>Prefer email?</strong> <a href="mailto:hello@sourcetoseadata.ca" style="color:#111111">hello@sourcetoseadata.ca</a></p>
   </div>
 </div>
 
