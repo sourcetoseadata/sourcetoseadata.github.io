@@ -19,21 +19,129 @@ From database design to the final map. REDCap builds, data plans, analysis in R 
 :::
 
 ```{=html}
-<div class="s2s-flash">
-  <p style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin:0 0 1rem">
-    <strong style="font-size:1.4rem">Flash sheet no. 2</strong>
-    <span class="s2s-label">Source → Sea</span>
-  </p>
-  <div class="s2s-flash-grid">
-    <div class="s2s-tile"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></div>
-    <div class="s2s-tile"><img src="assets/motifs/dog-rose.svg" alt=""><span class="s2s-label">Dog rose</span></div>
-    <div class="s2s-tile"><img src="assets/motifs/thistle.svg" alt=""><span class="s2s-label">Thistle</span></div>
-    <div class="s2s-tile"><img src="assets/motifs/salmon.svg" alt=""><span class="s2s-label">Salmon</span></div>
-    <div class="s2s-tile"><img src="assets/motifs/jellyfish.svg" alt=""><span class="s2s-label">Jellyfish</span></div>
-    <div class="s2s-tile"><img src="assets/motifs/seal.svg" alt=""><span class="s2s-label">Seal</span></div>
+<div class="s2s-flash-stack" role="region" aria-label="Flash sheets from source to sea: each tattoo links to a project">
+  <div class="s2s-flash s2s-page is-top" style="background:#00B386;--next:#FF6FB0">
+    <p style="margin:0 0 .6rem"><strong style="font-size:1.4rem">Flash sheet no. 1</strong></p>
+    <p class="s2s-flip-row" style="margin:0 0 1rem">
+      <button type="button" class="s2s-flip" data-dir="-1" aria-label="Previous flash sheet">‹</button>
+      <button type="button" class="s2s-flip s2s-pause" aria-label="Pause flicking through the flash sheets"><svg class="i-pause" viewBox="0 0 12 12" aria-hidden="true"><rect x="2" y="1.5" width="3" height="9"/><rect x="7" y="1.5" width="3" height="9"/></svg><svg class="i-play" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5 L10.5 6 L3 10.5 Z"/></svg></button>
+      <button type="button" class="s2s-flip" data-dir="1" aria-label="Next flash sheet">›</button>
+      <span class="s2s-label s2s-sheet-name">Source</span>
+    </p>
+    <div class="s2s-flash-grid">
+      <a class="s2s-tile" href="https://emmabranch.github.io/ontario-claims-caribou/" aria-label="Fell: mining claims and caribou in Ontario"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label"><span class="m">Fell</span><span class="p">Caribou</span></span></a>
+      <a class="s2s-tile" href="https://emmabranch.github.io/bc-wildfire-bigquery/" aria-label="Sparkle: BC wildfire history in BigQuery"><img src="assets/motifs/sparkle.svg" alt=""><span class="s2s-label"><span class="m">Sparkle</span><span class="p">Wildfire</span></span></a>
+      <a class="s2s-tile" href="https://emmabranch.github.io/vch-climate-equity-profile/" aria-label="Thistle: climate resilience and equity in VCH communities"><img src="assets/motifs/thistle.svg" alt=""><span class="s2s-label"><span class="m">Thistle</span><span class="p">Equity</span></span></a>
+      <a class="s2s-tile" href="about.html" aria-label="Dog rose: about me"><img src="assets/motifs/dog-rose.svg" alt=""><span class="s2s-label"><span class="m">Dog rose</span><span class="p">About</span></span></a>
+      <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
+      <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
+    </div>
+    <p class="mono" style="font-size:0.85rem;margin:1rem 0 0">Walk-ins welcome. Data sets by appointment.</p>
+    <button type="button" class="s2s-curl" data-dir="1" aria-label="Turn to the next flash sheet"></button>
   </div>
-  <p class="mono" style="font-size:0.85rem;margin:1rem 0 0">Walk-ins welcome. Data sets by appointment.</p>
+  <div class="s2s-flash s2s-page" style="background:#FF6FB0;--next:#FF5A36" inert>
+    <p style="margin:0 0 .6rem"><strong style="font-size:1.4rem">Flash sheet no. 2</strong></p>
+    <p class="s2s-flip-row" style="margin:0 0 1rem">
+      <button type="button" class="s2s-flip" data-dir="-1" aria-label="Previous flash sheet">‹</button>
+      <button type="button" class="s2s-flip s2s-pause" aria-label="Pause flicking through the flash sheets"><svg class="i-pause" viewBox="0 0 12 12" aria-hidden="true"><rect x="2" y="1.5" width="3" height="9"/><rect x="7" y="1.5" width="3" height="9"/></svg><svg class="i-play" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5 L10.5 6 L3 10.5 Z"/></svg></button>
+      <button type="button" class="s2s-flip" data-dir="1" aria-label="Next flash sheet">›</button>
+      <span class="s2s-label s2s-sheet-name">People</span>
+    </p>
+    <div class="s2s-flash-grid">
+      <a class="s2s-tile" href="https://emmabranch.github.io/redcap-starter-kit/" aria-label="Bumblebee: REDCap starter kit"><img src="assets/motifs/bumblebee.svg" alt=""><span class="s2s-label"><span class="m">Bumblebee</span><span class="p">REDCap</span></span></a>
+      <a class="s2s-tile" href="https://emmabranch.github.io/bc-housing-indicators/" aria-label="House: BC municipal housing indicators"><img src="assets/motifs/house.svg" alt=""><span class="s2s-label"><span class="m">House</span><span class="p">Housing</span></span></a>
+      <a class="s2s-tile" href="https://emmabranch.github.io/vch-climate-equity-profile/" aria-label="Thistle: climate resilience and equity in VCH communities"><img src="assets/motifs/thistle.svg" alt=""><span class="s2s-label"><span class="m">Thistle</span><span class="p">Equity</span></span></a>
+      <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
+      <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
+      <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
+    </div>
+    <p class="mono" style="font-size:0.85rem;margin:1rem 0 0">Walk-ins welcome. Data sets by appointment.</p>
+    <button type="button" class="s2s-curl" data-dir="1" aria-label="Turn to the next flash sheet"></button>
+  </div>
+  <div class="s2s-flash s2s-page" style="background:#FF5A36;--next:#B9A4FF" inert>
+    <p style="margin:0 0 .6rem"><strong style="font-size:1.4rem">Flash sheet no. 3</strong></p>
+    <p class="s2s-flip-row" style="margin:0 0 1rem">
+      <button type="button" class="s2s-flip" data-dir="-1" aria-label="Previous flash sheet">‹</button>
+      <button type="button" class="s2s-flip s2s-pause" aria-label="Pause flicking through the flash sheets"><svg class="i-pause" viewBox="0 0 12 12" aria-hidden="true"><rect x="2" y="1.5" width="3" height="9"/><rect x="7" y="1.5" width="3" height="9"/></svg><svg class="i-play" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5 L10.5 6 L3 10.5 Z"/></svg></button>
+      <button type="button" class="s2s-flip" data-dir="1" aria-label="Next flash sheet">›</button>
+      <span class="s2s-label s2s-sheet-name">Roads</span>
+    </p>
+    <div class="s2s-flash-grid">
+      <a class="s2s-tile" href="https://emmabranch.github.io/bike-recall-surveillance/" aria-label="Coral: bike recall surveillance"><img src="assets/motifs/coral.svg" alt=""><span class="s2s-label"><span class="m">Coral</span><span class="p">Recalls</span></span></a>
+      <a class="s2s-tile" href="https://emmabranch.github.io/gravel-geometry/" aria-label="Wave: gravel bike geometry explorer"><img src="assets/motifs/wave.svg" alt=""><span class="s2s-label"><span class="m">Wave</span><span class="p">Gravel</span></span></a>
+      <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
+      <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
+      <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
+      <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
+    </div>
+    <p class="mono" style="font-size:0.85rem;margin:1rem 0 0">Walk-ins welcome. Data sets by appointment.</p>
+    <button type="button" class="s2s-curl" data-dir="1" aria-label="Turn to the next flash sheet"></button>
+  </div>
+  <div class="s2s-flash s2s-page" style="background:#B9A4FF;--next:#2340FF" inert>
+    <p style="margin:0 0 .6rem"><strong style="font-size:1.4rem">Flash sheet no. 4</strong></p>
+    <p class="s2s-flip-row" style="margin:0 0 1rem">
+      <button type="button" class="s2s-flip" data-dir="-1" aria-label="Previous flash sheet">‹</button>
+      <button type="button" class="s2s-flip s2s-pause" aria-label="Pause flicking through the flash sheets"><svg class="i-pause" viewBox="0 0 12 12" aria-hidden="true"><rect x="2" y="1.5" width="3" height="9"/><rect x="7" y="1.5" width="3" height="9"/></svg><svg class="i-play" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5 L10.5 6 L3 10.5 Z"/></svg></button>
+      <button type="button" class="s2s-flip" data-dir="1" aria-label="Next flash sheet">›</button>
+      <span class="s2s-label s2s-sheet-name">River</span>
+    </p>
+    <div class="s2s-flash-grid">
+      <a class="s2s-tile" href="https://emmabranch.shinyapps.io/bc-salmon-explorer/" aria-label="Salmon: BC Salmon Explorer"><img src="assets/motifs/salmon.svg" alt=""><span class="s2s-label"><span class="m">Salmon</span><span class="p">Salmon</span></span></a>
+      <a class="s2s-tile" href="https://emmabranch.github.io/bc-lightstation-qc/" aria-label="Lighthouse: BC lightstation sea temperatures and the marine heatwave"><img src="assets/motifs/lighthouse.svg" alt=""><span class="s2s-label"><span class="m">Lighthouse</span><span class="p">Heatwave</span></span></a>
+      <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
+      <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
+      <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
+      <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
+    </div>
+    <p class="mono" style="font-size:0.85rem;margin:1rem 0 0">Walk-ins welcome. Data sets by appointment.</p>
+    <button type="button" class="s2s-curl" data-dir="1" aria-label="Turn to the next flash sheet"></button>
+  </div>
+  <div class="s2s-flash s2s-page s2s-page-dark" style="background:#2340FF;--next:#00B386" inert>
+    <p style="margin:0 0 .6rem"><strong style="font-size:1.4rem">Flash sheet no. 5</strong></p>
+    <p class="s2s-flip-row" style="margin:0 0 1rem">
+      <button type="button" class="s2s-flip" data-dir="-1" aria-label="Previous flash sheet">‹</button>
+      <button type="button" class="s2s-flip s2s-pause" aria-label="Pause flicking through the flash sheets"><svg class="i-pause" viewBox="0 0 12 12" aria-hidden="true"><rect x="2" y="1.5" width="3" height="9"/><rect x="7" y="1.5" width="3" height="9"/></svg><svg class="i-play" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5 L10.5 6 L3 10.5 Z"/></svg></button>
+      <button type="button" class="s2s-flip" data-dir="1" aria-label="Next flash sheet">›</button>
+      <span class="s2s-label s2s-sheet-name">Sea</span>
+    </p>
+    <div class="s2s-flash-grid">
+      <a class="s2s-tile" href="https://emmabranch.github.io/salish-sea-whales/" aria-label="Seal: whales of the Salish Sea"><img src="assets/motifs/seal.svg" alt=""><span class="s2s-label"><span class="m">Seal</span><span class="p">Whales</span></span></a>
+      <a class="s2s-tile" href="https://emmabranch.github.io/bc-fish-stock-status/" aria-label="Jellyfish: BC fish stock status"><img src="assets/motifs/jellyfish.svg" alt=""><span class="s2s-label"><span class="m">Jellyfish</span><span class="p">Fisheries</span></span></a>
+      <a class="s2s-tile" href="https://emmabranch.github.io/scotland-seas-indicators/" aria-label="Puffin: State of Scotland's Seas"><img src="assets/motifs/puffin.svg" alt=""><span class="s2s-label"><span class="m">Puffin</span><span class="p">Scotland</span></span></a>
+      <a class="s2s-tile" href="https://emmabranch.github.io/bc-lightstation-qc/" aria-label="Lighthouse: BC lightstation sea temperatures and the marine heatwave"><img src="assets/motifs/lighthouse.svg" alt=""><span class="s2s-label"><span class="m">Lighthouse</span><span class="p">Heatwave</span></span></a>
+      <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
+      <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
+    </div>
+    <p class="mono" style="font-size:0.85rem;margin:1rem 0 0">Walk-ins welcome. Data sets by appointment.</p>
+    <button type="button" class="s2s-curl" data-dir="1" aria-label="Turn to the next flash sheet"></button>
+  </div>
 </div>
+<script>
+(() => {
+  const stack = document.querySelector('.s2s-flash-stack');
+  if (!stack) return;
+  const pages = [...stack.querySelectorAll('.s2s-page')];
+  const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const EVERY = 6000;
+  let i = 0, paused = still, hover = false, timer = null;
+  const go = dir => {
+    i = (i + dir + pages.length) % pages.length;
+    pages.forEach((p, j) => { p.classList.toggle('is-top', j === i); p.inert = j !== i; });
+  };
+  const restart = () => { clearInterval(timer); if (!paused) timer = setInterval(() => { if (!hover) go(1); }, EVERY); };
+  const showPaused = () => stack.querySelectorAll('.s2s-pause').forEach(b => {
+    b.classList.toggle('is-paused', paused);
+    b.setAttribute('aria-label', paused ? 'Start flicking through the flash sheets' : 'Pause flicking through the flash sheets');
+  });
+  stack.querySelectorAll('[data-dir]').forEach(b => b.addEventListener('click', () => { go(Number(b.dataset.dir)); restart(); }));
+  stack.querySelectorAll('.s2s-pause').forEach(b => b.addEventListener('click', () => { paused = !paused; showPaused(); restart(); }));
+  stack.addEventListener('mouseenter', () => { hover = true; });
+  stack.addEventListener('mouseleave', () => { hover = false; });
+  stack.addEventListener('focusin', () => { hover = true; });
+  stack.addEventListener('focusout', () => { hover = false; });
+  showPaused(); restart();
+})();
+</script>
 ```
 
 ::::

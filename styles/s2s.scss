@@ -309,3 +309,49 @@ p code, li code, td code { color: $s2s-ink; background: #ffffff; border: 1px sol
 .s2s-check label { cursor: pointer; }
 
 /* Lilac resource cards */
+
+/* Flash sheet: tattoos link to projects, two sheets to flick between */
+a.s2s-tile { color: $s2s-ink; text-decoration: none; transition: transform .12s ease, background .12s ease; }
+a.s2s-tile:hover, a.s2s-tile:focus-visible { background: $s2s-sun; transform: translate(-2px, -2px); box-shadow: 4px 4px 0 #{$s2s-ink}; color: $s2s-ink; }
+a.s2s-tile:focus-visible { outline: 3px solid #{$s2s-cobalt}; outline-offset: 2px; }
+.s2s-tile .s2s-label .p { display: none; }
+a.s2s-tile:hover .s2s-label .m, a.s2s-tile:focus-visible .s2s-label .m { display: none; }
+a.s2s-tile:hover .s2s-label .p, a.s2s-tile:focus-visible .s2s-label .p { display: inline; }
+.s2s-flip-row { display: inline-flex; align-items: center; gap: .45rem; }
+.s2s-sheet-name { margin-left: .35rem; }
+.s2s-flip {
+  width: 2rem; height: 2rem; display: inline-grid; place-items: center; padding: 0; cursor: pointer;
+  background: $s2s-white; color: $s2s-ink; border: 2px solid #{$s2s-ink}; border-radius: 0;
+  box-shadow: 3px 3px 0 #{$s2s-ink}; font: 700 1.2rem/1 "Space Mono", monospace;
+}
+.s2s-flip:hover { transform: translate(2px, 2px); box-shadow: 1px 1px 0 #{$s2s-ink}; }
+.s2s-flip:focus-visible { outline: 3px solid #{$s2s-cobalt}; outline-offset: 2px; }
+.s2s-sheet[hidden] { display: none !important; }
+
+/* Flash sheets: a stack of sheets, one on top; a curled corner turns to the next */
+.s2s-flash-stack { display: grid; }
+.s2s-flash-stack > .s2s-page { grid-area: 1 / 1; position: relative; visibility: hidden; opacity: 0; transition: opacity .25s ease, visibility 0s linear .25s; }
+.s2s-flash-stack > .s2s-page.is-top { visibility: visible; opacity: 1; transition: opacity .25s ease; z-index: 2; }
+.s2s-tile-empty { visibility: hidden; }   /* keeps every sheet the same shape */
+.s2s-pause svg { width: .8rem; height: .8rem; fill: currentColor; }
+.s2s-pause .i-play { display: none; }
+.s2s-pause.is-paused .i-play { display: block; }
+.s2s-pause.is-paused .i-pause { display: none; }
+p.s2s-flip-row { display: flex; }
+
+/* Curled corner: the folded-over flap (paper back) and, beyond the fold, the next sheet showing through */
+.s2s-curl {
+  position: absolute; right: -3px; bottom: -3px; width: 46px; height: 46px; padding: 0; cursor: pointer;
+  border: 3px solid #{$s2s-ink}; border-radius: 0;
+  background: linear-gradient(to top left, var(--next) 0 calc(50% - 2px), #{$s2s-ink} calc(50% - 2px) calc(50% + 1px), #{$s2s-paper} calc(50% + 1px) 100%);
+  box-shadow: -3px -3px 0 rgba(17, 17, 17, .18);
+  transition: width .18s ease, height .18s ease;
+}
+.s2s-curl:hover, .s2s-curl:focus-visible { width: 62px; height: 62px; }
+.s2s-curl:focus-visible { outline: 3px solid #{$s2s-cobalt}; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  .s2s-flash-stack > .s2s-page, .s2s-curl { transition: none; }
+}
+
+/* Cobalt sheet: paper-coloured writing so it stays readable */
+.s2s-page-dark, .s2s-page-dark .mono, .s2s-page-dark .s2s-sheet-name, .s2s-page-dark strong { color: $s2s-paper; }
