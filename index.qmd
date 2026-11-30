@@ -29,9 +29,9 @@ From database design to the final map. REDCap builds, data plans, analysis in R 
       <span class="s2s-label s2s-sheet-name">Source</span>
     </p>
     <div class="s2s-flash-grid">
-      <a class="s2s-tile" href="https://emmabranch.github.io/ontario-claims-caribou/" aria-label="Fell (Caribou): mining claims and caribou in Ontario"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label"><span class="m">Fell</span><span class="p">Caribou</span></span></a>
-      <a class="s2s-tile" href="https://emmabranch.github.io/bc-wildfire-bigquery/" aria-label="Sparkle (Wildfire): BC wildfire history in BigQuery"><img src="assets/motifs/sparkle.svg" alt=""><span class="s2s-label"><span class="m">Sparkle</span><span class="p">Wildfire</span></span></a>
-      <a class="s2s-tile" href="https://emmabranch.github.io/vch-climate-equity-profile/" aria-label="Thistle (Equity): climate resilience and equity in VCH communities"><img src="assets/motifs/thistle.svg" alt=""><span class="s2s-label"><span class="m">Thistle</span><span class="p">Equity</span></span></a>
+      <a class="s2s-tile" href="https://emmabranch.github.io/ontario-claims-caribou/" aria-label="Caribou head (Caribou): mining claims and caribou in Ontario"><img src="assets/motifs/caribou.svg" alt=""><span class="s2s-label"><span class="m">Caribou</span><span class="p">Caribou</span></span></a>
+      <a class="s2s-tile" href="https://emmabranch.github.io/bc-wildfire-bigquery/" aria-label="Flame (Wildfire): BC wildfire history in BigQuery"><img src="assets/motifs/flame.svg" alt=""><span class="s2s-label"><span class="m">Flame</span><span class="p">Wildfire</span></span></a>
+      <a class="s2s-tile" href="https://emmabranch.github.io/vch-climate-equity-profile/" aria-label="Tree (Equity): climate resilience and equity in VCH communities"><img src="assets/motifs/tree.svg" alt=""><span class="s2s-label"><span class="m">Tree</span><span class="p">Equity</span></span></a>
       <a class="s2s-tile" href="about.html" aria-label="Dog rose (About): about me"><img src="assets/motifs/dog-rose.svg" alt=""><span class="s2s-label"><span class="m">Dog rose</span><span class="p">About</span></span></a>
       <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
       <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
@@ -48,9 +48,9 @@ From database design to the final map. REDCap builds, data plans, analysis in R 
       <span class="s2s-label s2s-sheet-name">People</span>
     </p>
     <div class="s2s-flash-grid">
-      <a class="s2s-tile" href="https://emmabranch.github.io/redcap-starter-kit/" aria-label="Bumblebee (REDCap): REDCap starter kit"><img src="assets/motifs/bumblebee.svg" alt=""><span class="s2s-label"><span class="m">Bumblebee</span><span class="p">REDCap</span></span></a>
+      <a class="s2s-tile" href="https://emmabranch.github.io/redcap-starter-kit/" aria-label="Swallow (REDCap): REDCap starter kit"><img src="assets/motifs/swallow.svg" alt=""><span class="s2s-label"><span class="m">Swallow</span><span class="p">REDCap</span></span></a>
       <a class="s2s-tile" href="https://emmabranch.github.io/bc-housing-indicators/" aria-label="House (Housing): BC municipal housing indicators"><img src="assets/motifs/house.svg" alt=""><span class="s2s-label"><span class="m">House</span><span class="p">Housing</span></span></a>
-      <a class="s2s-tile" href="https://emmabranch.github.io/vch-climate-equity-profile/" aria-label="Thistle (Equity): climate resilience and equity in VCH communities"><img src="assets/motifs/thistle.svg" alt=""><span class="s2s-label"><span class="m">Thistle</span><span class="p">Equity</span></span></a>
+      <a class="s2s-tile" href="https://emmabranch.github.io/vch-climate-equity-profile/" aria-label="Tree (Equity): climate resilience and equity in VCH communities"><img src="assets/motifs/tree.svg" alt=""><span class="s2s-label"><span class="m">Tree</span><span class="p">Equity</span></span></a>
       <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
       <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
       <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
@@ -67,8 +67,8 @@ From database design to the final map. REDCap builds, data plans, analysis in R 
       <span class="s2s-label s2s-sheet-name">Roads</span>
     </p>
     <div class="s2s-flash-grid">
-      <a class="s2s-tile" href="https://emmabranch.github.io/bike-recall-surveillance/" aria-label="Coral (Recalls): bike recall surveillance"><img src="assets/motifs/coral.svg" alt=""><span class="s2s-label"><span class="m">Coral</span><span class="p">Recalls</span></span></a>
-      <a class="s2s-tile" href="https://emmabranch.github.io/gravel-geometry/" aria-label="Wave (Gravel): gravel bike geometry explorer"><img src="assets/motifs/wave.svg" alt=""><span class="s2s-label"><span class="m">Wave</span><span class="p">Gravel</span></span></a>
+      <a class="s2s-tile" href="https://emmabranch.github.io/bike-recall-surveillance/" aria-label="Lightning wheel (Recalls): bike recall surveillance"><img src="assets/motifs/lightning-wheel.svg" alt=""><span class="s2s-label"><span class="m">Wheel</span><span class="p">Recalls</span></span></a>
+      <a class="s2s-tile" href="https://emmabranch.github.io/gravel-geometry/" aria-label="Compass (Gravel): gravel bike geometry explorer"><img src="assets/motifs/compass.svg" alt=""><span class="s2s-label"><span class="m">Compass</span><span class="p">Gravel</span></span></a>
       <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
       <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
       <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
@@ -86,7 +86,7 @@ From database design to the final map. REDCap builds, data plans, analysis in R 
       <span class="s2s-label s2s-sheet-name">River</span>
     </p>
     <div class="s2s-flash-grid">
-      <a class="s2s-tile" href="https://emmabranch.shinyapps.io/bc-salmon-explorer/" aria-label="Salmon: BC Salmon Explorer"><img src="assets/motifs/salmon.svg" alt=""><span class="s2s-label"><span class="m">Salmon</span><span class="p">Salmon</span></span></a>
+      <a class="s2s-tile" href="https://emmabranch.shinyapps.io/bc-salmon-explorer/" aria-label="Sockeye (Salmon): BC Salmon Explorer"><img src="assets/motifs/salmon.svg" alt=""><span class="s2s-label"><span class="m">Sockeye</span><span class="p">Salmon</span></span></a>
       <a class="s2s-tile" href="https://emmabranch.github.io/bc-lightstation-qc/" aria-label="Lighthouse (Heatwave): BC lightstation sea temperatures and the marine heatwave"><img src="assets/motifs/lighthouse.svg" alt=""><span class="s2s-label"><span class="m">Lighthouse</span><span class="p">Heatwave</span></span></a>
       <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
       <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
@@ -105,8 +105,8 @@ From database design to the final map. REDCap builds, data plans, analysis in R 
       <span class="s2s-label s2s-sheet-name">Sea</span>
     </p>
     <div class="s2s-flash-grid">
-      <a class="s2s-tile" href="https://emmabranch.github.io/salish-sea-whales/" aria-label="Seal (Whales): whales of the Salish Sea"><img src="assets/motifs/seal.svg" alt=""><span class="s2s-label"><span class="m">Seal</span><span class="p">Whales</span></span></a>
-      <a class="s2s-tile" href="https://emmabranch.github.io/bc-fish-stock-status/" aria-label="Jellyfish (Fisheries): BC fish stock status"><img src="assets/motifs/jellyfish.svg" alt=""><span class="s2s-label"><span class="m">Jellyfish</span><span class="p">Fisheries</span></span></a>
+      <a class="s2s-tile" href="https://emmabranch.github.io/salish-sea-whales/" aria-label="Whale tail (Whales): whales of the Salish Sea"><img src="assets/motifs/whale.svg" alt=""><span class="s2s-label"><span class="m">Whale</span><span class="p">Whales</span></span></a>
+      <a class="s2s-tile" href="https://emmabranch.github.io/bc-fish-stock-status/" aria-label="Crab (Fisheries): BC fish stock status"><img src="assets/motifs/crab.svg" alt=""><span class="s2s-label"><span class="m">Crab</span><span class="p">Fisheries</span></span></a>
       <a class="s2s-tile" href="https://emmabranch.github.io/scotland-seas-indicators/" aria-label="Puffin (Scotland): State of Scotland's Seas"><img src="assets/motifs/puffin.svg" alt=""><span class="s2s-label"><span class="m">Puffin</span><span class="p">Scotland</span></span></a>
       <a class="s2s-tile" href="https://emmabranch.github.io/bc-lightstation-qc/" aria-label="Lighthouse (Heatwave): BC lightstation sea temperatures and the marine heatwave"><img src="assets/motifs/lighthouse.svg" alt=""><span class="s2s-label"><span class="m">Lighthouse</span><span class="p">Heatwave</span></span></a>
       <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>

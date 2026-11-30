@@ -16,7 +16,7 @@ Work I've done for others stays confidential, so these are personal projects bui
 ```{=html}
 <div class="s2s-work">
   <div class="s2s-card big s2s-proj featured ink-cobalt">
-    <div class="s2s-proj-top"><span class="s2s-sticker">The showpiece</span><span class="s2s-icon"><img src="assets/motifs/seal.svg" alt=""></span></div>
+    <div class="s2s-proj-top"><span class="s2s-sticker">The showpiece</span><span class="s2s-icon"><img src="assets/motifs/whale.svg" alt=""></span></div>
     <h2 class="s2s-proj-title">More whales, or more watchers?</h2>
     <p>Whale sightings in the Salish Sea keep climbing, and so does the number of people looking. A scrolling data story, with sound, about telling the two apart.</p>
     <p class="s2s-tools">OBIS sightings · R · D3 · Quarto</p>
@@ -40,7 +40,7 @@ Work I've done for others stays confidential, so these are personal projects bui
     <a class="s2s-btn sun" href="https://emmabranch.github.io/bc-lightstation-qc/">See the project</a>
   </div>
   <div class="s2s-card big s2s-proj ink-sun">
-    <div class="s2s-proj-top"><span class="s2s-sticker">Synthetic data</span><span class="s2s-icon"><img src="assets/motifs/bumblebee.svg" alt=""></span></div>
+    <div class="s2s-proj-top"><span class="s2s-sticker">Synthetic data</span><span class="s2s-icon"><img src="assets/motifs/swallow.svg" alt=""></span></div>
     <h2 class="s2s-proj-title">REDCap starter kit</h2>
     <p>Pulls records from REDCap, uses the project's own data dictionary to clean and label them, runs data quality checks, and renders a status report. Shown on a fictional pregnancy cohort.</p>
     <p class="s2s-tools">REDCapR · R · Quarto</p>
@@ -56,7 +56,7 @@ Work I've done for others stays confidential, so these are personal projects bui
     <a class="s2s-btn sun" href="https://emmabranch.github.io/bc-housing-indicators/">See the project</a>
   </div>
   <div class="s2s-card big s2s-proj ink-kelp">
-    <div class="s2s-proj-top"><span class="s2s-sticker">Open data</span><span class="s2s-icon"><img src="assets/motifs/dog-rose.svg" alt=""></span></div>
+    <div class="s2s-proj-top"><span class="s2s-sticker">Open data</span><span class="s2s-icon"><img src="assets/motifs/tree.svg" alt=""></span></div>
     <h2 class="s2s-proj-title">VCH climate equity profile</h2>
     <p>Social vulnerability and access to green space across Vancouver Coastal Health communities, mapped side by side.</p>
     <p class="s2s-tools">R · Quarto · leaflet</p>
