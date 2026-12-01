@@ -1,5 +1,5 @@
 ---
-pagetitle: "Privacy | Source to Sea Data"
+pagetitle: "Privacy"
 ---
 
 ::: {.s2s-page-head .column-page}

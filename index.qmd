@@ -1,5 +1,5 @@
 ---
-pagetitle: "Source to Sea Data | Research data, start to finish"
+pagetitle: "Research data, start to finish"
 ---
 
 :::: {.s2s-hero .column-page}

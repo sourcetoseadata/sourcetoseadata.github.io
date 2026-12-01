@@ -1,5 +1,5 @@
 ---
-pagetitle: "Contact | Source to Sea Data"
+pagetitle: "Contact"
 ---
 
 ::: {.s2s-page-head .column-page}
