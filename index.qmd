@@ -129,17 +129,20 @@ From database design to the final map. REDCap builds, data plans, analysis in R 
     i = (i + dir + pages.length) % pages.length;
     pages.forEach((p, j) => { p.classList.toggle('is-top', j === i); p.inert = j !== i; });
   };
-  const restart = () => { clearInterval(timer); if (!paused) timer = setInterval(() => { if (!hover) go(1); }, EVERY); };
+  const restart = () => { clearInterval(timer); if (!paused && !hover) timer = setInterval(() => go(1), EVERY); };
   const showPaused = () => stack.querySelectorAll('.s2s-pause').forEach(b => {
     b.classList.toggle('is-paused', paused);
     b.setAttribute('aria-label', paused ? 'Start flicking through the flash sheets' : 'Pause flicking through the flash sheets');
   });
   stack.querySelectorAll('[data-dir]').forEach(b => b.addEventListener('click', () => { go(Number(b.dataset.dir)); restart(); }));
   stack.querySelectorAll('.s2s-pause').forEach(b => b.addEventListener('click', () => { paused = !paused; showPaused(); restart(); }));
-  stack.addEventListener('mouseenter', () => { hover = true; });
-  stack.addEventListener('mouseleave', () => { hover = false; });
-  stack.addEventListener('focusin', () => { hover = true; });
-  stack.addEventListener('focusout', () => { hover = false; });
+  /* Hovering over (or tabbing into) the sheets pauses them; the full
+     6 seconds start again once the pointer or focus leaves */
+  const hold = on => { hover = on; restart(); };
+  stack.addEventListener('mouseenter', () => hold(true));
+  stack.addEventListener('mouseleave', () => hold(false));
+  stack.addEventListener('focusin', () => hold(true));
+  stack.addEventListener('focusout', e => { if (!stack.contains(e.relatedTarget)) hold(false); });
   showPaused(); restart();
 })();
 </script>
