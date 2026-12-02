@@ -47,6 +47,8 @@ REDCap is brilliant when it's built well and painful when it isn't. I've set up 
 - A short training session for your team, by video
 
 **Good for:** research teams starting a new study, or rescuing one that's already a bit of a tangle.
+
+**See an example:** [REDCap starter kit](https://emmabranch.github.io/redcap-starter-kit/), a national health survey rebuilt as a REDCap project, from data dictionary to report and map.
 :::
 
 ::: {.s2s-card .ink-sun .s2s-pkg}
@@ -137,10 +139,13 @@ Most of the work in any analysis is the bit before the analysis. I clean and che
 - Cleaning, recoding, and linking data, with every step written down
 - Data quality checks: missing values, impossible values, duplicates, and the odd 999
 - Descriptive and epidemiological analysis in R or SAS
+- Survey analysis with sampling and bootstrap weights, such as the Canadian Community Health Survey
 - Tables and figures ready for a report or paper
 - Code and documentation handed over at the end
 
 **Good for:** health and population research, program data, and anyone with a spreadsheet they've stopped trusting.
+
+**See an example:** [REDCap starter kit](https://emmabranch.github.io/redcap-starter-kit/), a national health survey rebuilt as a REDCap project, from data dictionary to report and map.
 :::
 
 ::: {.s2s-card .ink-kelp .s2s-pkg}
