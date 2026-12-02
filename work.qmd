@@ -8,7 +8,7 @@ pagetitle: "Work"
 # The work
 
 ::: {.lede}
-Work I've done for others stays confidential, so these are personal projects built on open or synthetic data. They show how I work before we start. Each one links to the full thing.
+Work I've done for others stays confidential, so these are personal projects built on open data. They show how I work before we start. Each one links to the full thing.
 :::
 :::
 
@@ -48,11 +48,11 @@ Work I've done for others stays confidential, so these are personal projects bui
     <a class="s2s-btn sun" href="https://emmabranch.github.io/bc-lightstation-qc/">See the project</a>
   </div>
   <div class="s2s-card big s2s-proj ink-sun">
-    <div class="s2s-proj-top"><span class="s2s-sticker">Synthetic data</span><span class="s2s-icon"><img src="assets/motifs/swallow.svg" alt=""></span></div>
+    <div class="s2s-proj-top"><span class="s2s-sticker">Open data</span><span class="s2s-icon"><img src="assets/motifs/swallow.svg" alt=""></span></div>
     <h2 class="s2s-proj-title">REDCap starter kit</h2>
-    <p>Pulls records from REDCap, uses the project's own data dictionary to clean and label them, runs data quality checks, and renders a status report. Shown on a fictional pregnancy cohort.</p>
-    <p class="s2s-tools">REDCapR · R · Quarto</p>
-    <div class="s2s-tags" aria-label="Related services"><a href="services.qmd#redcap">REDCap</a><a href="services.qmd#analysis">Analysis</a></div>
+    <p>The Canadian Community Health Survey 2022 rebuilt as a REDCap project, then pulled, cleaned, quality-checked, and analyzed with survey weights. Shows where in BC, and for whom, having no regular health care provider is more common.</p>
+    <p class="s2s-tools">StatCan CCHS · REDCapR · R · Quarto · Leaflet</p>
+    <div class="s2s-tags" aria-label="Related services"><a href="services.qmd#redcap">REDCap</a><a href="services.qmd#analysis">Analysis</a><a href="services.qmd#visualization">Maps</a></div>
     <a class="s2s-btn sun" href="https://emmabranch.github.io/redcap-starter-kit/">See the project</a>
   </div>
   <div class="s2s-card big s2s-proj ink-pink">
