@@ -16,6 +16,7 @@ project:
     - .nojekyll
     - CNAME
     - assets/apple-touch-icon.png
+    - assets/email/dog-rose-sig.png   # email signature logo, loaded from the live site
     - resources/redcap-dictionary-template.csv
 
 website:
