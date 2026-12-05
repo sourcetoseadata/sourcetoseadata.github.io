@@ -41,6 +41,7 @@ Both are served from this site (assets/fonts, SIL Open Font Licence), not from G
 - `.s2s-flash`, `.s2s-flash-grid`, `.s2s-tile`: the flash sheet.
 - `.stipple`: light dotwork texture. Use on one or two blocks per page at most.
 - `.s2s-band`: black band listing services (static, no scrolling).
+- `.s2s-masthead`, `.s2s-wordmark`, `.s2s-motif-row`: homepage shop sign with the business name and one motif per live project (added 5 December 2026, option B on the "Source to Sea Data: homepage options" canvas). New projects go in the motif row and on a flash sheet.
 - `.s2s-prices`, `.s2s-price`: package list with sunflower price tags.
 
 ## Motifs (assets/motifs/)

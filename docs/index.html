@@ -32,6 +32,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
 <script src="site_libs/quarto-nav/headroom.min.js"></script>
 <link href="./assets/favicon.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/clipboard/clipboard.min.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -44,9 +46,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-06df27c8158acedd5d263560cd4ba62e.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-d5818e1bfe689a0d5fb457bf4ecb159e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-30254b6e5b6e1105bfa5e5d3962097fe.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-d5818e1bfe689a0d5fb457bf4ecb159e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-8ab59e3e30ce7d53559b77b3b99804db.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-ed5ff80070ff5207cfd8c14980d87847.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-8ab59e3e30ce7d53559b77b3b99804db.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -62,8 +64,60 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-fresh-ink .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-date','listing-description','listing-path','listing-motif','listing-ink','listing-project','listing-website','listing-format','listing-engines','listing-language','listing-pagetitle','listing-outputHref','listing-author','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      
+      searchColumns: ["listing-title","listing-date","listing-description","listing-path","listing-motif","listing-ink","listing-project","listing-website","listing-format","listing-engines","listing-language","listing-pagetitle","listing-outputHref","listing-author","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-fresh-ink'] = new List('listing-fresh-ink', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  </script>
 <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -125,6 +179,38 @@ ul.task-list li input[type="checkbox"] {
 
 
 
+<!-- First screen: masthead, hero, and services band together fill the
+     window on a computer, with the band sitting at the bottom. -->
+<div class="s2s-first-screen column-screen page-columns page-full">
+<!-- Masthead: the business name as a shop sign. One motif per live
+     portfolio project, in landscape order from source to sea. When a new
+     project goes live, add its motif here and to the flash sheets below. -->
+<header class="s2s-masthead column-screen">
+  <div class="s2s-masthead-inner">
+    <span class="s2s-sticker">Est. 2026</span>
+    <div class="s2s-wordmark-row">
+      <img class="s2s-wordmark-spark" src="assets/motifs/sparkle.svg" alt="">
+      <p class="s2s-wordmark">Source to Sea&nbsp;Data</p>
+      <img class="s2s-wordmark-spark" src="assets/motifs/sparkle.svg" alt="">
+    </div>
+    <nav class="s2s-motif-row" aria-label="Portfolio projects">
+    <a href="https://emmabranch.github.io/ontario-claims-caribou/" aria-label="Caribou: mining claims and caribou in Ontario" title="Caribou"><img src="assets/motifs/caribou.svg" alt=""></a>
+    <a href="https://emmabranch.github.io/bc-sasquatch/" aria-label="Sasquatch: where would Sasquatch live?" title="Sasquatch"><img src="assets/motifs/bear-head.svg" alt=""></a>
+    <a href="https://emmabranch.github.io/bc-wildfire-bigquery/" aria-label="Wildfire: BC wildfire history in BigQuery" title="Wildfire"><img src="assets/motifs/flame.svg" alt=""></a>
+    <a href="https://emmabranch.github.io/vch-climate-equity-profile/" aria-label="Equity: climate resilience and equity in VCH communities" title="Equity"><img src="assets/motifs/tree.svg" alt=""></a>
+    <a href="https://emmabranch.github.io/gravel-geometry/" aria-label="Gravel: gravel bike geometry explorer" title="Gravel"><img src="assets/motifs/compass.svg" alt=""></a>
+    <a href="https://emmabranch.github.io/bike-recall-surveillance/" aria-label="Recalls: bike recall surveillance" title="Recalls"><img src="assets/motifs/lightning-wheel.svg" alt=""></a>
+    <a href="https://emmabranch.github.io/bc-housing-indicators/" aria-label="Housing: BC municipal housing indicators" title="Housing"><img src="assets/motifs/house.svg" alt=""></a>
+    <a href="https://emmabranch.github.io/redcap-starter-kit/" aria-label="REDCap: REDCap starter kit" title="REDCap"><img src="assets/motifs/swallow.svg" alt=""></a>
+    <a href="https://emmabranch.github.io/chronic-disease-sex-gaps/" aria-label="Sex gaps: Tipping the Scales, sex differences in recorded chronic disease" title="Sex gaps"><img src="assets/motifs/scales.svg" alt=""></a>
+    <a href="https://emmabranch.shinyapps.io/bc-salmon-explorer/" aria-label="Salmon: BC Salmon Explorer" title="Salmon"><img src="assets/motifs/salmon.svg" alt=""></a>
+    <a href="https://emmabranch.github.io/bc-lightstation-qc/" aria-label="Heatwave: BC lightstation sea temperatures and the marine heatwave" title="Heatwave"><img src="assets/motifs/lighthouse.svg" alt=""></a>
+    <a href="https://emmabranch.github.io/bc-fish-stock-status/" aria-label="Fisheries: BC fish stock status" title="Fisheries"><img src="assets/motifs/crab.svg" alt=""></a>
+    <a href="https://emmabranch.github.io/salish-sea-whales/" aria-label="Whales: whales of the Salish Sea" title="Whales"><img src="assets/motifs/whale.svg" alt=""></a>
+    <a href="https://emmabranch.github.io/scotland-seas-indicators/" aria-label="Scotland: State of Scotland's Seas" title="Scotland"><img src="assets/motifs/puffin.svg" alt=""></a>
+    </nav>
+  </div>
+</header>
 <div class="s2s-hero column-page">
 <div>
 <p><span class="s2s-sticker">Independent research data consultancy · BC</span></p>
@@ -152,7 +238,7 @@ ul.task-list li input[type="checkbox"] {
       <a class="s2s-tile" href="https://emmabranch.github.io/bc-wildfire-bigquery/" aria-label="Flame (Wildfire): BC wildfire history in BigQuery"><img src="assets/motifs/flame.svg" alt=""><span class="s2s-label"><span class="m">Flame</span><span class="p">Wildfire</span></span></a>
       <a class="s2s-tile" href="https://emmabranch.github.io/vch-climate-equity-profile/" aria-label="Tree (Equity): climate resilience and equity in VCH communities"><img src="assets/motifs/tree.svg" alt=""><span class="s2s-label"><span class="m">Tree</span><span class="p">Equity</span></span></a>
       <a class="s2s-tile" href="about.html" aria-label="Dog rose (About): about me"><img src="assets/motifs/dog-rose.svg" alt=""><span class="s2s-label"><span class="m">Dog rose</span><span class="p">About</span></span></a>
-      <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
+      <a class="s2s-tile" href="https://emmabranch.github.io/bc-sasquatch/" aria-label="Bear head (Sasquatch): where would Sasquatch live?"><img src="assets/motifs/bear-head.svg" alt=""><span class="s2s-label"><span class="m">Bear</span><span class="p">Sasquatch</span></span></a>
       <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
     </div>
     <p class="mono" style="font-size:0.85rem;margin:1rem 0 0">Walk-ins welcome. Data sets by appointment.</p>
@@ -171,7 +257,6 @@ ul.task-list li input[type="checkbox"] {
       <a class="s2s-tile" href="https://emmabranch.github.io/bc-housing-indicators/" aria-label="House (Housing): BC municipal housing indicators"><img src="assets/motifs/house.svg" alt=""><span class="s2s-label"><span class="m">House</span><span class="p">Housing</span></span></a>
       <a class="s2s-tile" href="https://emmabranch.github.io/vch-climate-equity-profile/" aria-label="Tree (Equity): climate resilience and equity in VCH communities"><img src="assets/motifs/tree.svg" alt=""><span class="s2s-label"><span class="m">Tree</span><span class="p">Equity</span></span></a>
       <a class="s2s-tile" href="https://emmabranch.github.io/chronic-disease-sex-gaps/" aria-label="Scales (Sex gaps): Tipping the Scales, sex differences in recorded chronic disease across Canada"><img src="assets/motifs/scales.svg" alt=""><span class="s2s-label"><span class="m">Scales</span><span class="p">Sex gaps</span></span></a>
-      <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
       <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
       <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
     </div>
@@ -267,6 +352,7 @@ ul.task-list li input[type="checkbox"] {
 </script>
 </div>
 <div class="s2s-band column-screen" aria-label="Services at a glance"><div class="s2s-band-inner"><span>REDCap</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Data plans</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Data access</span><img src="assets/motifs/sparkle.svg" alt=""> <span>R and SAS</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Maps</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Dashboards</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Scrollytelling</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Indicators</span><img src="assets/motifs/sparkle.svg" alt=""> <span>REDCap</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Data plans</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Data access</span><img src="assets/motifs/sparkle.svg" alt=""> <span>R and SAS</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Maps</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Dashboards</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Scrollytelling</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Indicators</span><img src="assets/motifs/sparkle.svg" alt=""></div></div>
+</div>
 <div class="s2s-section column-page">
 <div class="s2s-show ink-cobalt">
   <div class="s2s-show-text">
@@ -353,6 +439,58 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 <div class="s2s-section column-page">
+<div class="s2s-section-head"><h2>Fresh ink</h2><p>New projects and updates, newest first.</p></div>
+<div id="listing-fresh-ink" class="quarto-listing quarto-listing-container-custom">
+<!-- Fresh ink card template, used by the listings on index.qmd and news.qmd.
+     Each item comes from news.yml. -->
+<div class="s2s-grid s2s-news list">
+
+  <a class="s2s-card s2s-news-card" href="https://emmabranch.github.io/bc-sasquatch/" data-index="0" data-listing-date-sort="1796371200000">
+    <span class="s2s-news-top">
+      <span class="s2s-news-date ink-kelp">Dec 2026</span>
+      <img src="./assets/motifs/bear-head.svg" alt="">
+    </span>
+    <strong class="s2s-news-title">New project: where would Sasquatch live?</strong>
+    <span>A species distribution model for BC built on public sighting reports, with notes on observer bias.</span>
+    <span class="s2s-news-more">Read more</span>
+  </a>
+
+  <a class="s2s-card s2s-news-card" href="https://emmabranch.github.io/bike-recall-surveillance/ebikes.html" data-index="1" data-listing-date-sort="1796371200000">
+    <span class="s2s-news-top">
+      <span class="s2s-news-date ink-sun">Dec 2026</span>
+      <img src="./assets/motifs/lightning-wheel.svg" alt="">
+    </span>
+    <strong class="s2s-news-title">E-bike recalls get their own page</strong>
+    <span>Bike recall surveillance now tracks e-bike recalls separately, and which US notices list Canadian sales.</span>
+    <span class="s2s-news-more">Read more</span>
+  </a>
+
+  <a class="s2s-card s2s-news-card" href="https://emmabranch.github.io/bc-housing-indicators/" data-index="2" data-listing-date-sort="1796371200000">
+    <span class="s2s-news-top">
+      <span class="s2s-news-date ink-pink">Dec 2026</span>
+      <img src="./assets/motifs/house.svg" alt="">
+    </span>
+    <strong class="s2s-news-title">Housing scorecard: Year 3 results added</strong>
+    <span>Each municipality now shows its latest reported year, with a flag where a newer report was due.</span>
+    <span class="s2s-news-more">Read more</span>
+  </a>
+
+  <a class="s2s-card s2s-news-card" href="./services.html" data-index="3" data-listing-date-sort="1796112000000" data-listing-file-modified-sort="1796190424221" data-listing-reading-time-sort="6" data-listing-word-count-sort="1197">
+    <span class="s2s-news-top">
+      <span class="s2s-news-date ink-lilac">Dec 2026</span>
+      <img src="./assets/motifs/dog-rose.svg" alt="">
+    </span>
+    <strong class="s2s-news-title">Source to Sea Data is open</strong>
+    <span>Taking on REDCap builds, data plans, analysis, and maps.</span>
+    <span class="s2s-news-more">Read more</span>
+  </a>
+
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+<p><a href="./news.html" style="font-weight:800">All news</a></p>
+</div>
+<div class="s2s-section column-page">
 <div class="s2s-card big ink-tomato stipple s2s-cta">
   <div style="max-width:640px">
     <h2>Grant deadline looming?</h2>
@@ -361,6 +499,7 @@ ul.task-list li input[type="checkbox"] {
   <a class="s2s-btn sun" href="./contact.html">Get in touch</a>
 </div>
 </div>
+
 
 
 

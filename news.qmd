@@ -1,0 +1,22 @@
+---
+pagetitle: "News"
+listing:
+  id: all-news
+  contents: news.yml
+  template: fresh-ink.ejs
+  sort: "date desc"
+  date-format: "MMM YYYY"
+---
+
+::: {.s2s-section .column-page}
+[Fresh ink]{.s2s-sticker}
+
+# News
+
+::: {.lede}
+New projects and updates, newest first.
+:::
+
+::: {#all-news}
+:::
+:::

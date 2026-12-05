@@ -1,0 +1,17 @@
+```{=html}
+<!-- Fresh ink card template, used by the listings on index.qmd and news.qmd.
+     Each item comes from news.yml. -->
+<div class="s2s-grid s2s-news list">
+<% for (const item of items) { %>
+  <a class="s2s-card s2s-news-card" href="<%- item.path %>" <%= metadataAttrs(item) %>>
+    <span class="s2s-news-top">
+      <span class="s2s-news-date ink-<%- item.ink %>"><%= item.date %></span>
+      <img src="/assets/motifs/<%- item.motif %>.svg" alt="">
+    </span>
+    <strong class="s2s-news-title"><%= item.title %></strong>
+    <span><%= item.description %></span>
+    <span class="s2s-news-more">Read more</span>
+  </a>
+<% } %>
+</div>
+```

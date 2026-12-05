@@ -147,67 +147,11 @@
     "text": "Checklist before you submit\n\nEvery [square bracket] is filled in or deleted\nThe plan matches your ethics application and privacy impact assessment\nStorage locations, retention periods, and repositories are real and confirmed\nIndigenous data governance has been discussed with the right people, if it applies\nSomeone outside the project has read it and understood it\n\n\nTemplate by Source to Sea Data, shared under CC BY 4.0. Need this done for your project? The DMP review or write package starts at $750."
   },
   {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Tell me about your project",
+    "objectID": "news.html",
+    "href": "news.html",
+    "title": "News",
     "section": "",
-    "text": "Get in touch\n\nTell me about your project\n\nA few lines is plenty. I’ll reply by email, usually within two working days. If it’s helpful, we can then set up a short video call.\n\n\n\n\n\n  \n    \n      Name\n      \n    \n    \n      Email\n      \n    \n    \n      Organization (optional)\n      \n    \n    \n      What do you need help with? (tick any)\n          REDCap design, setup, and training\n          Data management plans and data access\n          Data analysis, cleaning, and quality checks in R or SAS\n          Data visualization, maps, dashboards, and scrollytelling\n          Program monitoring and indicators\n          Not sure yet\n    \n    Please don't include identifiable or confidential data in this form. A general description is plenty for now.\n    \n      Tell me about your project\n      What's the project, what data are you working with, and where are you stuck?\n      \n    \n    \n      Rough timeline or deadline (optional)\n      \n    \n    \n    Send\n    I'll only use your details to reply to your enquiry. See the privacy page.\n    \n  \n\n  \n    What happens next\n    \n      I read your message and reply by email, usually within two working days.\n      If it helps, we have a short video call to talk it through.\n      You get a written quote with a fixed price, what's included, and a timeline.\n    \n    No phone calls, and no obligation.\n    Prefer email? hello@sourcetoseadata.ca"
-  },
-  {
-    "objectID": "resources.html",
-    "href": "resources.html",
-    "title": "Resources",
-    "section": "",
-    "text": "Free to steal, with credit\n\n\n\nTemplates, checklists, and wording blocks for research data work in BC. Free to use and adapt under a Creative Commons licence. New ones get added every so often."
-  },
-  {
-    "objectID": "resources.html#the-small-print",
-    "href": "resources.html#the-small-print",
-    "title": "Resources",
-    "section": "The small print",
-    "text": "The small print\n\nLicence. Everything here is shared under CC BY 4.0. Use it, adapt it, and share it, including for paid work, as long as you credit Source to Sea Data.\nA starting point, not advice. These templates aren’t legal, privacy, or ethics advice. Requirements vary between institutions and funders, and your ethics board and privacy office make the final call.\nOut of date? Rules change. If you spot something that’s moved on, please let me know."
-  },
-  {
-    "objectID": "services.html",
-    "href": "services.html",
-    "title": "What I do",
-    "section": "",
-    "text": "Services and prices\n\n\n\nFive services, from the first database field to the final map. Take one on its own, or several in a row. I work with researchers, health authorities, nonprofits, and community organizations.\n\n\n  REDCap\n  Data plans and access\n  Analysis\n  Visualization\n  Indicators\n  How it works\n  Data and confidentiality\n  FAQ"
-  },
-  {
-    "objectID": "services.html#how-it-works",
-    "href": "services.html#how-it-works",
-    "title": "What I do",
-    "section": "How it works",
-    "text": "How it works\n\n\nEmail me or use the contact form. A few lines about your project is plenty.\nWe talk it through, by email or a short video call.\nYou get a written quote with a fixed price, what’s included, and a timeline.\nI do the work, with check-ins at the points we agree.\nYou get everything: files, code, and documentation, ready to use without me."
-  },
-  {
-    "objectID": "services.html#data-and-confidentiality",
-    "href": "services.html#data-and-confidentiality",
-    "title": "What I do",
-    "section": "Data and confidentiality",
-    "text": "Data and confidentiality\n\nI prefer to work inside your secure systems, so identifiable data never leaves them. Where that isn’t possible, I ask for the minimum data needed, sign a confidentiality agreement first, keep everything encrypted, and securely delete it at the end of the project. I follow BC privacy law and your ethics approval."
-  },
-  {
-    "objectID": "services.html#faq",
-    "href": "services.html#faq",
-    "title": "What I do",
-    "section": "FAQ",
-    "text": "FAQ\n\n\nWhat does “from” mean on the prices?\n\nIt’s the starting price for a typical, well-defined project. You’ll always get a fixed quote before any work starts, so there are no surprises.\n\n\n\nWhat currency are your prices in?\n\nAll prices are in Canadian dollars.\n\n\n\nWhat about small jobs?\n\nSmall jobs, quick fixes, and anything outside an agreed scope are $110 an hour, agreed in advance.\n\n\n\nDo you do phone calls?\n\nNo. Email or a video call works best, and gives us both a record of what we agreed.\n\n\n\nHow quickly do you reply?\n\nUsually within two working days.\n\n\n\nWho owns the work?\n\nYou do. Once the final invoice is paid, everything I make for your project is yours: files, code, reports, and the REDCap project. Your data is always yours. I keep the right to reuse my own general tools and templates, and I’ll only mention your project elsewhere with your permission.\n\n\n\nWhat about projects with First Nations data?\n\nI’ll raise OCAP and data governance early, and point you to the First Nations Information Governance Centre (FNIGC) and the communities involved as the authorities. I don’t speak for them."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Research data, start to finish.",
-    "section": "",
-    "text": "Independent research data consultancy · BC\n\nResearch data, start to finish.\n\nFrom database design to the final map. REDCap builds, data plans, analysis in R and SAS, and maps people actually look at.\n\n\nTell me about your project See the work\n\n\n\n\n  \n    Flash sheet no. 1\n    \n      ‹\n      \n      ›\n      Source\n    \n    \n      CaribouCaribou\n      FlameWildfire\n      TreeEquity\n      Dog roseAbout\n      Fell\n      Fell\n    \n    Walk-ins welcome. Data sets by appointment.\n    \n  \n  \n    Flash sheet no. 2\n    \n      ‹\n      \n      ›\n      People\n    \n    \n      SwallowREDCap\n      HouseHousing\n      TreeEquity\n      ScalesSex gaps\n      Fell\n      Fell\n      Fell\n    \n    Walk-ins welcome. Data sets by appointment.\n    \n  \n  \n    Flash sheet no. 3\n    \n      ‹\n      \n      ›\n      Roads\n    \n    \n      WheelRecalls\n      CompassGravel\n      Fell\n      Fell\n      Fell\n      Fell\n    \n    Walk-ins welcome. Data sets by appointment.\n    \n  \n  \n    Flash sheet no. 4\n    \n      ‹\n      \n      ›\n      River\n    \n    \n      SockeyeSalmon\n      LighthouseHeatwave\n      Fell\n      Fell\n      Fell\n      Fell\n    \n    Walk-ins welcome. Data sets by appointment.\n    \n  \n  \n    Flash sheet no. 5\n    \n      ‹\n      \n      ›\n      Sea\n    \n    \n      WhaleWhales\n      CrabFisheries\n      PuffinScotland\n      LighthouseHeatwave\n      Fell\n      Fell\n    \n    Walk-ins welcome. Data sets by appointment.\n    \n  \n\n\n\nREDCap Data plans Data access R and SAS Maps Dashboards Scrollytelling Indicators REDCap Data plans Data access R and SAS Maps Dashboards Scrollytelling Indicators\n\n\n  \n    The showpiece\n    More whales, or more watchers?\n    Whale sightings in the Salish Sea keep climbing. So does the number of people looking. A scrolling data story about telling the two apart, with sound.\n    Read the story\n  \n  \n\n\n\nWhat I doFive things, done properly. Pick one, or pick the lot.\n\n  \n    01\n    REDCap design, setup, and training\n    Databases built properly the first time, with a data dictionary a human can read.\n    Builds the hive.\n  \n  \n    02\n    Data management plans and data access\n    DMPs, Population Data BC requests, PIAs, and OCAP, sorted before the deadline rather than after it.\n    Prickly paperwork, handled.\n  \n  \n    03\n    Data analysis, cleaning, and quality checks in R or SAS\n    Reproducible code, tidy data, and checks that catch the odd 999 before a reviewer does.\n    Swims upstream through messy data.\n  \n  \n    04\n    Data visualization, maps, dashboards, and scrollytelling\n    Figures for papers, maps for funders, and stories for everyone else.\n    Makes it look good.\n  \n  \n    05\n    Program monitoring and indicators\n    Indicator frameworks and reporting that survive contact with real data.\n    Drifts along, keeping count.\n  \n\nMore about each service\n\n\n\n  \n    Packages, from\n    Fixed prices, because grant budgets don't do surprises. Anything else is by quote, and odds and ends are $110 an hour.\n  \n  \n    DMP review or writefrom $750\n    Data access application supportfrom $1,000\n    REDCap project buildfrom $1,500\n    Single map or figure setfrom $900\n    Dashboardfrom $2,500\n  \n\n\n\nFree to stealWith credit, please. Templates, checklists, and wording blocks.\n\n  \n    Word + web · CC BY 4.0\n    DMP template for BC health research\n    A plain-language template with example wording.\n    Have a look\n  \n  \n    Word + web · CC BY 4.0\n    REDCap starter pack\n    Dictionary template, naming conventions, and a pre-launch testing checklist.\n    Have a look\n  \n  \n    Word + web · CC BY 4.0\n    Ethics application wording blocks\n    Generic text for storage, retention, de-identification, and linkage.\n    Have a look\n  \n\n\n\n\n  \n    Grant deadline looming?\n    Email or a video call. No phone calls, for everyone's sake. I usually reply within two working days.\n  \n  Get in touch"
-  },
-  {
-    "objectID": "work.html",
-    "href": "work.html",
-    "title": "The work",
-    "section": "",
-    "text": "Selected projects\n\nThe work\n\nWork I’ve done for others stays confidential, so these are personal projects built on open data. They show how I work before we start. Each one links to the full thing.\n\n\n\n\n\n  \n    The showpiece\n    More whales, or more watchers?\n    Whale sightings in the Salish Sea keep climbing, and so does the number of people looking. A scrolling data story, with sound, about telling the two apart.\n    OBIS sightings · R · D3 · Quarto\n    VisualizationMapsAnalysis\n    Read the story\n  \n  \n    Open data\n    Tipping the Scales\n    Sex differences in recorded rates of 21 chronic conditions, for every province and territory, 2000 to 2024, with the main findings checked and sourced.\n    PHAC CCDSS data · Python · Quarto\n    AnalysisIndicatorsVisualization\n    See the project\n  \n  \n    Open data\n    BC Salmon Explorer\n    Decades of salmon spawner counts across BC, explored by conservation unit, with trend models and flags where the data are thin.\n    R · Shiny\n    DashboardsAnalysis\n    Open the app\n  \n  \n    Open data\n    BC lightstation sea temperatures\n    Decades of lightstation sea temperatures, run through automated quality checks, documented, and published as a citable dataset, mapping the 2014 to 2016 marine heatwave.\n    R · Quarto\n    Data managementQuality checks\n    See the project\n  \n  \n    Open data\n    REDCap starter kit\n    The Canadian Community Health Survey 2022 rebuilt as a REDCap project, then pulled, cleaned, quality-checked, and analyzed with survey weights. Shows where in BC, and for whom, having no regular health care provider is more common.\n    StatCan CCHS · REDCapR · R · Quarto · Leaflet\n    REDCapAnalysisMaps\n    See the project\n  \n  \n    Open data\n    BC housing indicators\n    Tracks progress on housing for the 40 BC municipalities with provincial housing targets, in one scorecard with clear indicator definitions.\n    R · Quarto\n    IndicatorsDashboards\n    See the project\n  \n  \n    Open data\n    VCH climate equity profile\n    Social vulnerability and access to green space across Vancouver Coastal Health communities, mapped side by side.\n    R · Quarto · leaflet\n    MapsIndicators\n    See the project\n  \n  \n    Professional experience\n    Ten years in health research data\n    \n      Running a provincial perinatal registry's research data access\n      Building REDCap databases for multi-site studies\n      Setting up hospital infection surveillance\n    \n    The details stay confidential, but I'm happy to talk about how I'd approach yours.\n    How I work\n  \n\nThese projects aren't affiliated with or endorsed by the organizations whose data they use.\n\n\n\n  \n    Want something like this for your project?\n    Tell me what you're working on and I'll tell you what's possible.\n  \n  Get in touch"
+    "text": "Fresh ink\n\nNews\n\nNew projects and updates, newest first.\n\n\n\n\n\n  \n    \n      Dec 2026\n      \n    \n    New project: where would Sasquatch live?\n    A species distribution model for BC built on public sighting reports, with notes on observer bias.\n    Read more\n  \n\n  \n    \n      Dec 2026\n      \n    \n    E-bike recalls get their own page\n    Bike recall surveillance now tracks e-bike recalls separately, and which US notices list Canadian sales.\n    Read more\n  \n\n  \n    \n      Dec 2026\n      \n    \n    Housing scorecard: Year 3 results added\n    Each municipality now shows its latest reported year, with a flag where a newer report was due.\n    Read more\n  \n\n  \n    \n      Dec 2026\n      \n    \n    Source to Sea Data is open\n    Taking on REDCap builds, data plans, analysis, and maps.\n    Read more\n  \n\n\nNo matching items"
   },
   {
     "objectID": "about.html",
@@ -243,6 +187,69 @@
     "title": "Hi, I’m Emma.",
     "section": "Why “source to sea”?",
     "text": "Why “source to sea”?\n\n  →\n  →\n  →\n  →\n  \n\nSalmon make the whole journey, from the headwaters to the ocean and back. I like data the same way: from the first field in a database to the last map in a report. Most people only want help with one stretch of the river, and that’s fine too."
+  },
+  {
+    "objectID": "work.html",
+    "href": "work.html",
+    "title": "The work",
+    "section": "",
+    "text": "Selected projects\n\nThe work\n\nWork I’ve done for others stays confidential, so these are personal projects built on open data. They show how I work before we start. Each one links to the full thing.\n\n\n\n\n\n  \n    The showpiece\n    More whales, or more watchers?\n    Whale sightings in the Salish Sea keep climbing, and so does the number of people looking. A scrolling data story, with sound, about telling the two apart.\n    OBIS sightings · R · D3 · Quarto\n    VisualizationMapsAnalysis\n    Read the story\n  \n  \n    Open data\n    Tipping the Scales\n    Sex differences in recorded rates of 21 chronic conditions, for every province and territory, 2000 to 2024, with the main findings checked and sourced.\n    PHAC CCDSS data · Python · Quarto\n    AnalysisIndicatorsVisualization\n    See the project\n  \n  \n    Open data\n    BC Salmon Explorer\n    Decades of salmon spawner counts across BC, explored by conservation unit, with trend models and flags where the data are thin.\n    R · Shiny\n    DashboardsAnalysis\n    Open the app\n  \n  \n    Open data\n    BC lightstation sea temperatures\n    Decades of lightstation sea temperatures, run through automated quality checks, documented, and published as a citable dataset, mapping the 2014 to 2016 marine heatwave.\n    R · Quarto\n    Data managementQuality checks\n    See the project\n  \n  \n    Open data\n    REDCap starter kit\n    The Canadian Community Health Survey 2022 rebuilt as a REDCap project, then pulled, cleaned, quality-checked, and analyzed with survey weights. Shows where in BC, and for whom, having no regular health care provider is more common.\n    StatCan CCHS · REDCapR · R · Quarto · Leaflet\n    REDCapAnalysisMaps\n    See the project\n  \n  \n    Open data\n    BC housing indicators\n    Tracks progress on housing for the 40 BC municipalities with provincial housing targets, in one scorecard with clear indicator definitions.\n    R · Quarto\n    IndicatorsDashboards\n    See the project\n  \n  \n    Open data\n    VCH climate equity profile\n    Social vulnerability and access to green space across Vancouver Coastal Health communities, mapped side by side.\n    R · Quarto · leaflet\n    MapsIndicators\n    See the project\n  \n  \n    Professional experience\n    Ten years in health research data\n    \n      Running a provincial perinatal registry's research data access\n      Building REDCap databases for multi-site studies\n      Setting up hospital infection surveillance\n    \n    The details stay confidential, but I'm happy to talk about how I'd approach yours.\n    How I work\n  \n\nThese projects aren't affiliated with or endorsed by the organizations whose data they use.\n\n\n\n  \n    Want something like this for your project?\n    Tell me what you're working on and I'll tell you what's possible.\n  \n  Get in touch"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Research data, start to finish.",
+    "section": "",
+    "text": "Est. 2026\n    \n      \n      Source to Sea Data\n      \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n  \n\n\n\nIndependent research data consultancy · BC\n\nResearch data, start to finish.\n\nFrom database design to the final map. REDCap builds, data plans, analysis in R and SAS, and maps people actually look at.\n\n\nTell me about your project See the work\n\n\n\n\n  \n    Flash sheet no. 1\n    \n      ‹\n      \n      ›\n      Source\n    \n    \n      CaribouCaribou\n      FlameWildfire\n      TreeEquity\n      Dog roseAbout\n      BearSasquatch\n      Fell\n    \n    Walk-ins welcome. Data sets by appointment.\n    \n  \n  \n    Flash sheet no. 2\n    \n      ‹\n      \n      ›\n      People\n    \n    \n      SwallowREDCap\n      HouseHousing\n      TreeEquity\n      ScalesSex gaps\n      Fell\n      Fell\n    \n    Walk-ins welcome. Data sets by appointment.\n    \n  \n  \n    Flash sheet no. 3\n    \n      ‹\n      \n      ›\n      Roads\n    \n    \n      WheelRecalls\n      CompassGravel\n      Fell\n      Fell\n      Fell\n      Fell\n    \n    Walk-ins welcome. Data sets by appointment.\n    \n  \n  \n    Flash sheet no. 4\n    \n      ‹\n      \n      ›\n      River\n    \n    \n      SockeyeSalmon\n      LighthouseHeatwave\n      Fell\n      Fell\n      Fell\n      Fell\n    \n    Walk-ins welcome. Data sets by appointment.\n    \n  \n  \n    Flash sheet no. 5\n    \n      ‹\n      \n      ›\n      Sea\n    \n    \n      WhaleWhales\n      CrabFisheries\n      PuffinScotland\n      LighthouseHeatwave\n      Fell\n      Fell\n    \n    Walk-ins welcome. Data sets by appointment.\n    \n  \n\n\n\nREDCap Data plans Data access R and SAS Maps Dashboards Scrollytelling Indicators REDCap Data plans Data access R and SAS Maps Dashboards Scrollytelling Indicators\n\n\n\n  \n    The showpiece\n    More whales, or more watchers?\n    Whale sightings in the Salish Sea keep climbing. So does the number of people looking. A scrolling data story about telling the two apart, with sound.\n    Read the story\n  \n  \n\n\n\nWhat I doFive things, done properly. Pick one, or pick the lot.\n\n  \n    01\n    REDCap design, setup, and training\n    Databases built properly the first time, with a data dictionary a human can read.\n    Builds the hive.\n  \n  \n    02\n    Data management plans and data access\n    DMPs, Population Data BC requests, PIAs, and OCAP, sorted before the deadline rather than after it.\n    Prickly paperwork, handled.\n  \n  \n    03\n    Data analysis, cleaning, and quality checks in R or SAS\n    Reproducible code, tidy data, and checks that catch the odd 999 before a reviewer does.\n    Swims upstream through messy data.\n  \n  \n    04\n    Data visualization, maps, dashboards, and scrollytelling\n    Figures for papers, maps for funders, and stories for everyone else.\n    Makes it look good.\n  \n  \n    05\n    Program monitoring and indicators\n    Indicator frameworks and reporting that survive contact with real data.\n    Drifts along, keeping count.\n  \n\nMore about each service\n\n\n\n  \n    Packages, from\n    Fixed prices, because grant budgets don't do surprises. Anything else is by quote, and odds and ends are $110 an hour.\n  \n  \n    DMP review or writefrom $750\n    Data access application supportfrom $1,000\n    REDCap project buildfrom $1,500\n    Single map or figure setfrom $900\n    Dashboardfrom $2,500\n  \n\n\n\nFree to stealWith credit, please. Templates, checklists, and wording blocks.\n\n  \n    Word + web · CC BY 4.0\n    DMP template for BC health research\n    A plain-language template with example wording.\n    Have a look\n  \n  \n    Word + web · CC BY 4.0\n    REDCap starter pack\n    Dictionary template, naming conventions, and a pre-launch testing checklist.\n    Have a look\n  \n  \n    Word + web · CC BY 4.0\n    Ethics application wording blocks\n    Generic text for storage, retention, de-identification, and linkage.\n    Have a look\n  \n\n\n\nFresh inkNew projects and updates, newest first.\n\n\n\n\n  \n    \n      Dec 2026\n      \n    \n    New project: where would Sasquatch live?\n    A species distribution model for BC built on public sighting reports, with notes on observer bias.\n    Read more\n  \n\n  \n    \n      Dec 2026\n      \n    \n    E-bike recalls get their own page\n    Bike recall surveillance now tracks e-bike recalls separately, and which US notices list Canadian sales.\n    Read more\n  \n\n  \n    \n      Dec 2026\n      \n    \n    Housing scorecard: Year 3 results added\n    Each municipality now shows its latest reported year, with a flag where a newer report was due.\n    Read more\n  \n\n  \n    \n      Dec 2026\n      \n    \n    Source to Sea Data is open\n    Taking on REDCap builds, data plans, analysis, and maps.\n    Read more\n  \n\n\nNo matching items\n\nAll news\n\n\n\n  \n    Grant deadline looming?\n    Email or a video call. No phone calls, for everyone's sake. I usually reply within two working days.\n  \n  Get in touch"
+  },
+  {
+    "objectID": "services.html",
+    "href": "services.html",
+    "title": "What I do",
+    "section": "",
+    "text": "Services and prices\n\n\n\nFive services, from the first database field to the final map. Take one on its own, or several in a row. I work with researchers, health authorities, nonprofits, and community organizations.\n\n\n  REDCap\n  Data plans and access\n  Analysis\n  Visualization\n  Indicators\n  How it works\n  Data and confidentiality\n  FAQ"
+  },
+  {
+    "objectID": "services.html#how-it-works",
+    "href": "services.html#how-it-works",
+    "title": "What I do",
+    "section": "How it works",
+    "text": "How it works\n\n\nEmail me or use the contact form. A few lines about your project is plenty.\nWe talk it through, by email or a short video call.\nYou get a written quote with a fixed price, what’s included, and a timeline.\nI do the work, with check-ins at the points we agree.\nYou get everything: files, code, and documentation, ready to use without me."
+  },
+  {
+    "objectID": "services.html#data-and-confidentiality",
+    "href": "services.html#data-and-confidentiality",
+    "title": "What I do",
+    "section": "Data and confidentiality",
+    "text": "Data and confidentiality\n\nI prefer to work inside your secure systems, so identifiable data never leaves them. Where that isn’t possible, I ask for the minimum data needed, sign a confidentiality agreement first, keep everything encrypted, and securely delete it at the end of the project. I follow BC privacy law and your ethics approval."
+  },
+  {
+    "objectID": "services.html#faq",
+    "href": "services.html#faq",
+    "title": "What I do",
+    "section": "FAQ",
+    "text": "FAQ\n\n\nWhat does “from” mean on the prices?\n\nIt’s the starting price for a typical, well-defined project. You’ll always get a fixed quote before any work starts, so there are no surprises.\n\n\n\nWhat currency are your prices in?\n\nAll prices are in Canadian dollars.\n\n\n\nWhat about small jobs?\n\nSmall jobs, quick fixes, and anything outside an agreed scope are $110 an hour, agreed in advance.\n\n\n\nDo you do phone calls?\n\nNo. Email or a video call works best, and gives us both a record of what we agreed.\n\n\n\nHow quickly do you reply?\n\nUsually within two working days.\n\n\n\nWho owns the work?\n\nYou do. Once the final invoice is paid, everything I make for your project is yours: files, code, reports, and the REDCap project. Your data is always yours. I keep the right to reuse my own general tools and templates, and I’ll only mention your project elsewhere with your permission.\n\n\n\nWhat about projects with First Nations data?\n\nI’ll raise OCAP and data governance early, and point you to the First Nations Information Governance Centre (FNIGC) and the communities involved as the authorities. I don’t speak for them."
+  },
+  {
+    "objectID": "resources.html",
+    "href": "resources.html",
+    "title": "Resources",
+    "section": "",
+    "text": "Free to steal, with credit\n\n\n\nTemplates, checklists, and wording blocks for research data work in BC. Free to use and adapt under a Creative Commons licence. New ones get added every so often."
+  },
+  {
+    "objectID": "resources.html#the-small-print",
+    "href": "resources.html#the-small-print",
+    "title": "Resources",
+    "section": "The small print",
+    "text": "The small print\n\nLicence. Everything here is shared under CC BY 4.0. Use it, adapt it, and share it, including for paid work, as long as you credit Source to Sea Data.\nA starting point, not advice. These templates aren’t legal, privacy, or ethics advice. Requirements vary between institutions and funders, and your ethics board and privacy office make the final call.\nOut of date? Rules change. If you spot something that’s moved on, please let me know."
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Tell me about your project",
+    "section": "",
+    "text": "Get in touch\n\nTell me about your project\n\nA few lines is plenty. I’ll reply by email, usually within two working days. If it’s helpful, we can then set up a short video call.\n\n\n\n\n\n  \n    \n      Name\n      \n    \n    \n      Email\n      \n    \n    \n      Organization (optional)\n      \n    \n    \n      What do you need help with? (tick any)\n          REDCap design, setup, and training\n          Data management plans and data access\n          Data analysis, cleaning, and quality checks in R or SAS\n          Data visualization, maps, dashboards, and scrollytelling\n          Program monitoring and indicators\n          Not sure yet\n    \n    Please don't include identifiable or confidential data in this form. A general description is plenty for now.\n    \n      Tell me about your project\n      What's the project, what data are you working with, and where are you stuck?\n      \n    \n    \n      Rough timeline or deadline (optional)\n      \n    \n    \n    Send\n    I'll only use your details to reply to your enquiry. See the privacy page.\n    \n  \n\n  \n    What happens next\n    \n      I read your message and reply by email, usually within two working days.\n      If it helps, we have a short video call to talk it through.\n      You get a written quote with a fixed price, what's included, and a timeline.\n    \n    No phone calls, and no obligation.\n    Prefer email? hello@sourcetoseadata.ca"
   },
   {
     "objectID": "privacy.html",

@@ -1,6 +1,49 @@
 ---
 pagetitle: "Research data, start to finish"
+listing:
+  id: fresh-ink
+  contents: news.yml
+  template: fresh-ink.ejs
+  sort: "date desc"
+  date-format: "MMM YYYY"
+  max-items: 4
 ---
+
+<!-- First screen: masthead, hero, and services band together fill the
+     window on a computer, with the band sitting at the bottom. -->
+::::: {.s2s-first-screen .column-screen .page-columns .page-full}
+
+<!-- Masthead: the business name as a shop sign. One motif per live
+     portfolio project, in landscape order from source to sea. When a new
+     project goes live, add its motif here and to the flash sheets below. -->
+```{=html}
+<header class="s2s-masthead column-screen">
+  <div class="s2s-masthead-inner">
+    <span class="s2s-sticker">Est. 2026</span>
+    <div class="s2s-wordmark-row">
+      <img class="s2s-wordmark-spark" src="assets/motifs/sparkle.svg" alt="">
+      <p class="s2s-wordmark">Source to Sea&nbsp;Data</p>
+      <img class="s2s-wordmark-spark" src="assets/motifs/sparkle.svg" alt="">
+    </div>
+    <nav class="s2s-motif-row" aria-label="Portfolio projects">
+    <a href="https://emmabranch.github.io/ontario-claims-caribou/" aria-label="Caribou: mining claims and caribou in Ontario" title="Caribou"><img src="assets/motifs/caribou.svg" alt=""></a>
+    <a href="https://emmabranch.github.io/bc-sasquatch/" aria-label="Sasquatch: where would Sasquatch live?" title="Sasquatch"><img src="assets/motifs/bear-head.svg" alt=""></a>
+    <a href="https://emmabranch.github.io/bc-wildfire-bigquery/" aria-label="Wildfire: BC wildfire history in BigQuery" title="Wildfire"><img src="assets/motifs/flame.svg" alt=""></a>
+    <a href="https://emmabranch.github.io/vch-climate-equity-profile/" aria-label="Equity: climate resilience and equity in VCH communities" title="Equity"><img src="assets/motifs/tree.svg" alt=""></a>
+    <a href="https://emmabranch.github.io/gravel-geometry/" aria-label="Gravel: gravel bike geometry explorer" title="Gravel"><img src="assets/motifs/compass.svg" alt=""></a>
+    <a href="https://emmabranch.github.io/bike-recall-surveillance/" aria-label="Recalls: bike recall surveillance" title="Recalls"><img src="assets/motifs/lightning-wheel.svg" alt=""></a>
+    <a href="https://emmabranch.github.io/bc-housing-indicators/" aria-label="Housing: BC municipal housing indicators" title="Housing"><img src="assets/motifs/house.svg" alt=""></a>
+    <a href="https://emmabranch.github.io/redcap-starter-kit/" aria-label="REDCap: REDCap starter kit" title="REDCap"><img src="assets/motifs/swallow.svg" alt=""></a>
+    <a href="https://emmabranch.github.io/chronic-disease-sex-gaps/" aria-label="Sex gaps: Tipping the Scales, sex differences in recorded chronic disease" title="Sex gaps"><img src="assets/motifs/scales.svg" alt=""></a>
+    <a href="https://emmabranch.shinyapps.io/bc-salmon-explorer/" aria-label="Salmon: BC Salmon Explorer" title="Salmon"><img src="assets/motifs/salmon.svg" alt=""></a>
+    <a href="https://emmabranch.github.io/bc-lightstation-qc/" aria-label="Heatwave: BC lightstation sea temperatures and the marine heatwave" title="Heatwave"><img src="assets/motifs/lighthouse.svg" alt=""></a>
+    <a href="https://emmabranch.github.io/bc-fish-stock-status/" aria-label="Fisheries: BC fish stock status" title="Fisheries"><img src="assets/motifs/crab.svg" alt=""></a>
+    <a href="https://emmabranch.github.io/salish-sea-whales/" aria-label="Whales: whales of the Salish Sea" title="Whales"><img src="assets/motifs/whale.svg" alt=""></a>
+    <a href="https://emmabranch.github.io/scotland-seas-indicators/" aria-label="Scotland: State of Scotland's Seas" title="Scotland"><img src="assets/motifs/puffin.svg" alt=""></a>
+    </nav>
+  </div>
+</header>
+```
 
 :::: {.s2s-hero .column-page}
 
@@ -33,7 +76,7 @@ From database design to the final map. REDCap builds, data plans, analysis in R 
       <a class="s2s-tile" href="https://emmabranch.github.io/bc-wildfire-bigquery/" aria-label="Flame (Wildfire): BC wildfire history in BigQuery"><img src="assets/motifs/flame.svg" alt=""><span class="s2s-label"><span class="m">Flame</span><span class="p">Wildfire</span></span></a>
       <a class="s2s-tile" href="https://emmabranch.github.io/vch-climate-equity-profile/" aria-label="Tree (Equity): climate resilience and equity in VCH communities"><img src="assets/motifs/tree.svg" alt=""><span class="s2s-label"><span class="m">Tree</span><span class="p">Equity</span></span></a>
       <a class="s2s-tile" href="about.html" aria-label="Dog rose (About): about me"><img src="assets/motifs/dog-rose.svg" alt=""><span class="s2s-label"><span class="m">Dog rose</span><span class="p">About</span></span></a>
-      <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
+      <a class="s2s-tile" href="https://emmabranch.github.io/bc-sasquatch/" aria-label="Bear head (Sasquatch): where would Sasquatch live?"><img src="assets/motifs/bear-head.svg" alt=""><span class="s2s-label"><span class="m">Bear</span><span class="p">Sasquatch</span></span></a>
       <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
     </div>
     <p class="mono" style="font-size:0.85rem;margin:1rem 0 0">Walk-ins welcome. Data sets by appointment.</p>
@@ -52,7 +95,6 @@ From database design to the final map. REDCap builds, data plans, analysis in R 
       <a class="s2s-tile" href="https://emmabranch.github.io/bc-housing-indicators/" aria-label="House (Housing): BC municipal housing indicators"><img src="assets/motifs/house.svg" alt=""><span class="s2s-label"><span class="m">House</span><span class="p">Housing</span></span></a>
       <a class="s2s-tile" href="https://emmabranch.github.io/vch-climate-equity-profile/" aria-label="Tree (Equity): climate resilience and equity in VCH communities"><img src="assets/motifs/tree.svg" alt=""><span class="s2s-label"><span class="m">Tree</span><span class="p">Equity</span></span></a>
       <a class="s2s-tile" href="https://emmabranch.github.io/chronic-disease-sex-gaps/" aria-label="Scales (Sex gaps): Tipping the Scales, sex differences in recorded chronic disease across Canada"><img src="assets/motifs/scales.svg" alt=""><span class="s2s-label"><span class="m">Scales</span><span class="p">Sex gaps</span></span></a>
-      <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
       <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
       <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
     </div>
@@ -154,6 +196,8 @@ From database design to the final map. REDCap builds, data plans, analysis in R 
 <div class="s2s-band column-screen" aria-label="Services at a glance"><div class="s2s-band-inner"><span>REDCap</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Data plans</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Data access</span><img src="assets/motifs/sparkle.svg" alt=""> <span>R and SAS</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Maps</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Dashboards</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Scrollytelling</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Indicators</span><img src="assets/motifs/sparkle.svg" alt=""> <span>REDCap</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Data plans</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Data access</span><img src="assets/motifs/sparkle.svg" alt=""> <span>R and SAS</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Maps</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Dashboards</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Scrollytelling</span><img src="assets/motifs/sparkle.svg" alt=""> <span>Indicators</span><img src="assets/motifs/sparkle.svg" alt=""></div></div>
 ```
 
+:::::
+
 ::: {.s2s-section .column-page}
 ```{=html}
 <div class="s2s-show ink-cobalt">
@@ -249,6 +293,17 @@ From database design to the final map. REDCap builds, data plans, analysis in R 
   </a>
 </div>
 ```
+:::
+
+::: {.s2s-section .column-page}
+```{=html}
+<div class="s2s-section-head"><h2>Fresh ink</h2><p>New projects and updates, newest first.</p></div>
+```
+
+::: {#fresh-ink}
+:::
+
+[All news](news.qmd){style="font-weight:800"}
 :::
 
 ::: {.s2s-section .column-page}

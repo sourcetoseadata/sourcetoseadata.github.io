@@ -1,0 +1,45 @@
+# Fresh ink: news items for the homepage (newest 4) and the News page (all).
+# To add news, copy one block to the top and edit it. Fields:
+#   title        short headline, sentence case
+#   date         YYYY-MM-DD (used for sorting; shown as month and year)
+#   description  one sentence, plain and factual
+#   path         where the card links (a project page or a page on this site)
+#   motif        file name in assets/motifs/, without .svg
+#   ink          date sticker colour: kelp, pink, sun, lilac, or tomato
+# Every card must link to something live.
+
+- title: "New project: where would Sasquatch live?"
+  date: 2026-12-04
+  description: "A species distribution model for BC built on public sighting reports, with notes on observer bias."
+  path: https://emmabranch.github.io/bc-sasquatch/
+  motif: bear-head
+  ink: kelp
+
+- title: "E-bike recalls get their own page"
+  date: 2026-12-04
+  description: "Bike recall surveillance now tracks e-bike recalls separately, and which US notices list Canadian sales."
+  path: https://emmabranch.github.io/bike-recall-surveillance/ebikes.html
+  motif: lightning-wheel
+  ink: sun
+
+- title: "Housing scorecard: Year 3 results added"
+  date: 2026-12-04
+  description: "Each municipality now shows its latest reported year, with a flag where a newer report was due."
+  path: https://emmabranch.github.io/bc-housing-indicators/
+  motif: house
+  ink: pink
+
+- title: "Source to Sea Data is open"
+  date: 2026-12-01
+  description: "Taking on REDCap builds, data plans, analysis, and maps."
+  path: services.qmd
+  motif: dog-rose
+  ink: lilac
+
+# Ready once the wildfire Resources page is pushed and live:
+# - title: "Wildfire history: new Resources page"
+#   date: 2026-12-0X
+#   description: "Key numbers, charts, and plain-language terms, free to reuse with credit."
+#   path: https://emmabranch.github.io/bc-wildfire-bigquery/resources.html
+#   motif: flame
+#   ink: tomato

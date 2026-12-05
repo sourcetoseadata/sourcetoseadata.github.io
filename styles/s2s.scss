@@ -361,3 +361,98 @@ p.s2s-flip-row { display: flex; }
 
 /* Cobalt sheet: paper-coloured writing so it stays readable */
 .s2s-page-dark, .s2s-page-dark .mono, .s2s-page-dark .s2s-sheet-name, .s2s-page-dark strong { color: $s2s-paper; }
+
+/* ---------- Masthead: the business name as a shop sign (homepage) ----------
+   Ink background with light dotwork, the name in sunflower, and a centred
+   row of project motifs. Motifs lift slightly on hover, except for anyone
+   with reduced motion turned on. */
+.s2s-masthead {
+  background-color: $s2s-ink;
+  background-image: radial-gradient(rgba(243, 238, 227, 0.12) 1.1px, transparent 1.4px);
+  background-size: 7px 7px;
+  color: $s2s-paper; border-bottom: var(--s2s-line);
+  text-align: center; padding: 2.75rem 1.5rem 2.5rem;
+}
+.s2s-masthead-inner { position: relative; max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 1.5rem; }
+.s2s-masthead .s2s-sticker { background: $s2s-pink; border-color: $s2s-paper; align-self: flex-start; }
+/* From tablet width up, the sticker sits in the top-left corner and the name stays on one line */
+@media (min-width: 768px) {
+  .s2s-masthead { padding-top: 3.25rem; }
+  .s2s-masthead .s2s-sticker { position: absolute; top: -1.75rem; left: -0.75rem; }
+  .s2s-wordmark { white-space: nowrap; }
+}
+.s2s-wordmark { margin: 0; font-size: clamp(3rem, 8vw, 7.25rem); line-height: 0.95; letter-spacing: -0.05em; font-weight: 800; color: $s2s-sun; }
+.s2s-motif-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.85rem; }
+.s2s-motif-row a { display: inline-flex; background: $s2s-white; border: 3px solid $s2s-paper; border-radius: 999px; padding: 4px; transition: transform 0.12s ease; }
+.s2s-motif-row a:hover { transform: translateY(-3px) rotate(-4deg); }
+.s2s-motif-row img { width: 52px; height: 52px; display: block; }
+/* Cobalt focus outlines vanish on ink, so use sunflower here */
+.s2s-masthead a:focus-visible { outline-color: $s2s-sun; }
+/* Masthead extras: painted-sign shadow on the name, sparkles either side,
+   and flash-sheet inks on the icon circles */
+.s2s-wordmark { text-shadow: 0.045em 0.045em 0 #{$s2s-tomato}; }
+.s2s-wordmark-row { display: flex; align-items: center; justify-content: center; gap: 1rem; }
+.s2s-wordmark-spark { width: 48px; height: 48px; flex: none; }
+.s2s-motif-row a:nth-of-type(5n+1) { background: $s2s-kelp; }
+.s2s-motif-row a:nth-of-type(5n+2) { background: $s2s-pink; }
+.s2s-motif-row a:nth-of-type(5n+3) { background: $s2s-sun; }
+.s2s-motif-row a:nth-of-type(5n+4) { background: $s2s-lilac; }
+.s2s-motif-row a:nth-of-type(5n+5) { background: $s2s-tomato; }
+/* Sparkles only on wide screens, so the name always fits on one line */
+@media (max-width: 991px) { .s2s-wordmark-spark { display: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .s2s-motif-row a { transition: none; }
+  .s2s-motif-row a:hover { transform: none; }
+}
+
+/* The homepage has no page title, so hide Quarto's empty title block and
+   remove the space Quarto adds above the page content, so the masthead
+   sits right under the menu bar */
+#title-block-header:empty { display: none; }
+#quarto-content > main:has(.s2s-masthead) { margin-top: 0; padding-top: 0; }
+
+/* First screen: masthead, hero, and services band fill the window on a
+   computer, with the band at the bottom. Sizes use the window height (vh)
+   so the spacing opens up on taller screens and tightens on shorter ones.
+   On a short laptop screen the band may sit just below the fold. */
+.s2s-first-screen { display: grid; grid-template-rows: auto 1fr auto; min-height: calc(100svh - 76px); }
+.s2s-first-screen > .s2s-masthead, .s2s-first-screen > .s2s-band { grid-column: screen-start / screen-end; }
+.s2s-first-screen > .s2s-hero {
+  grid-column: screen-start-inset / screen-end-inset; justify-self: center;
+  width: 100%; max-width: 1240px; padding: 0 1.5rem; box-sizing: border-box;
+}
+.s2s-masthead { padding: clamp(1.75rem, 4.25vh, 3.25rem) 1.5rem clamp(1.6rem, 3.75vh, 3rem); }
+.s2s-masthead-inner { gap: clamp(1rem, 2.6vh, 1.75rem); }
+.s2s-wordmark { font-size: clamp(3rem, min(7.4vw, 12vh), 8.5rem); }
+.s2s-wordmark-spark { width: clamp(36px, 5vh, 52px); height: clamp(36px, 5vh, 52px); }
+.s2s-motif-row { gap: clamp(0.7rem, 1.6vh, 1.1rem); }
+.s2s-motif-row img { width: clamp(40px, 5.6vh, 58px); height: clamp(40px, 5.6vh, 58px); }
+@media (min-width: 768px) { .s2s-masthead .s2s-sticker { top: clamp(-2.25rem, -2.5vh, -0.5rem); } }
+
+/* Hero: text block centred with even spacing; flash sheet stretches to the
+   height of the row, with its small print pinned to the bottom */
+.s2s-hero { margin: clamp(1.25rem, 3vh, 2.75rem) 0; gap: clamp(2rem, 4vw, 4rem); align-items: stretch; }
+@media (min-width: 992px) { .s2s-hero { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); } }
+.s2s-hero h1 { font-size: clamp(2.6rem, 4.3vw, 4.6rem); line-height: 1.08; }
+.s2s-hero > div:first-child { align-self: center; display: flex; flex-direction: column; align-items: flex-start; gap: clamp(1rem, 2.6vh, 1.75rem); }
+.s2s-hero > div:first-child > * { margin-top: 0; margin-bottom: 0; }
+.s2s-hero .s2s-btn-row { margin: clamp(0.25rem, 1vh, 0.75rem) 0 0; }
+.s2s-hero .s2s-flash-stack { height: 100%; }
+.s2s-hero .s2s-page { display: flex; flex-direction: column; }
+.s2s-hero .s2s-page > p.mono { margin-top: auto !important; padding-top: 1rem; }
+.s2s-hero .s2s-flash-grid { gap: clamp(0.7rem, 1.5vh, 1rem); }
+.s2s-hero .s2s-tile { padding: clamp(0.55rem, 1.4vh, 1rem) 0.4rem; }
+.s2s-hero .s2s-tile img { width: clamp(60px, 8vh, 96px); height: clamp(60px, 8vh, 96px); }
+.s2s-first-screen .s2s-band { margin: 0; }
+
+/* ---------- Fresh ink: news cards (homepage and News page) ---------- */
+.s2s-news-card { display: flex; flex-direction: column; gap: 0.75rem; color: $s2s-ink; text-decoration: none; }
+.s2s-news-card:hover { color: $s2s-ink; }
+.s2s-news-top { display: flex; justify-content: space-between; align-items: center; }
+.s2s-news-top img { width: 48px; height: 48px; }
+.s2s-news-date { font-family: "Space Mono", monospace; font-size: 0.85rem; font-weight: 700; border: var(--s2s-line); padding: 0.1rem 0.5rem; }
+.s2s-news-title { font-size: 1.3rem; line-height: 1.2; }
+.s2s-news-more { margin-top: auto; font-weight: 800; text-decoration: underline; }
+/* Four across on a computer, two on a tablet, one on a phone */
+@media (min-width: 576px) { .s2s-news { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 992px) { .s2s-news { grid-template-columns: repeat(4, minmax(0, 1fr)); } }

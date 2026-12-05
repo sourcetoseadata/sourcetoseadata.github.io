@@ -8,6 +8,7 @@ project:
     - resources.qmd
     - about.qmd
     - contact.qmd
+    - news.qmd
     - privacy.qmd
     - resources/dmp-template.qmd
     - resources/redcap-starter-pack.qmd
