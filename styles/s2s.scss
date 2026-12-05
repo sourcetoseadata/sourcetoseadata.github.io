@@ -456,3 +456,110 @@ p.s2s-flip-row { display: flex; }
 /* Four across on a computer, two on a tablet, one on a phone */
 @media (min-width: 576px) { .s2s-news { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 992px) { .s2s-news { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+/* ---------- Work page: showpiece, experience card, and all projects ---------- */
+/* Showpiece in the whales project's own colours: ocean blue and coral pink */
+.ink-whales { background: #0056D6; color: #F3EEE3; }
+.ink-whales h2, .ink-whales h3, .ink-whales a:not(.s2s-btn) { color: #F3EEE3; }
+.ink-whales .s2s-sticker, .ink-whales .s2s-btn { background: #FDA4A4; }
+/* Showpiece and experience side by side on a computer */
+@media (min-width: 992px) {
+  .s2s-work-top { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); }
+  .s2s-work-top .s2s-proj.featured { grid-column: auto; }
+}
+/* Compact heading and top cards, so both cards fit in the window when the
+   Work page opens on a computer (sizes follow the window height) */
+.s2s-work-head { margin: 0.75rem 0 1.25rem; }
+.s2s-work-head h1 { font-size: clamp(2.6rem, min(5vw, 8vh), 4.6rem); margin: 0.5rem 0; }
+.s2s-work-head .lede { font-size: clamp(1.05rem, 2.2vh, 1.2rem); max-width: none; }
+.s2s-work-top .s2s-card { padding: 1.25rem 1.4rem; }
+.s2s-work-top .s2s-proj { gap: 0.6rem; }
+.s2s-work-top .s2s-proj-title { font-size: 1.45rem; }
+.s2s-work-top .s2s-icon img { width: 40px; height: 40px; }
+.s2s-work-top p { font-size: 1rem; }
+.s2s-work-top .s2s-exp ul, .s2s-work-top .s2s-exp p { font-size: 0.95rem; }
+.s2s-work-top .s2s-exp li { margin-bottom: 0.1rem; }
+
+/* All projects: one group per flash sheet, cards in each project's two
+   main colours (set per card from projects.yml) */
+.s2s-proj-group { margin-top: 1.75rem; }
+.s2s-proj-group-h {
+  font-family: "Space Mono", monospace; font-size: 0.95rem; letter-spacing: 0.08em;
+  text-transform: uppercase; border-bottom: var(--s2s-line); padding-bottom: 0.4rem; margin: 0 0 1rem;
+}
+.s2s-pgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 1.25rem; }
+.s2s-pcard {
+  background: var(--pc-bg); color: var(--pc-tx); text-decoration: none;
+  border: var(--s2s-line); box-shadow: var(--s2s-shadow); padding: 1.1rem;
+  display: flex; flex-direction: column; gap: 0.6rem;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.s2s-pcard:hover { color: var(--pc-tx); transform: translate(3px, 3px); box-shadow: 3px 3px 0 #{$s2s-ink}; }
+/* Sticker and icon always keep a gap, so they never touch */
+.s2s-pcard-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 0.9rem; }
+.s2s-pcard-tag {
+  background: var(--pc-sb); color: var(--pc-st); border: var(--s2s-line); padding: 0.1rem 0.5rem; margin-top: 0.25rem;
+  font-family: "Space Mono", monospace; font-size: 0.75rem; font-weight: 700; min-width: 0;
+}
+.s2s-pcard-top img {
+  flex: none; width: 52px; height: 52px; box-sizing: border-box; padding: 4px;
+  background: $s2s-white; border: var(--s2s-line); border-radius: 999px;
+}
+.s2s-pcard-title { font-size: 1.25rem; line-height: 1.15; }
+.s2s-pcard-desc { font-size: 0.95rem; line-height: 1.45; }
+.s2s-pcard-tools { margin-top: auto; font-family: "Space Mono", monospace; font-size: 0.75rem; }
+@media (prefers-reduced-motion: reduce) { .s2s-pcard, .s2s-pcard:hover { transition: none; transform: none; } }
+
+/* Skill filter buttons on the Work page */
+.s2s-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 0.55rem; margin: 0.5rem 0 0.75rem; }
+.s2s-chips[hidden] { display: none; }
+.s2s-chip {
+  min-height: 44px; padding: 0 0.8rem; border: var(--s2s-line); background: $s2s-white; color: $s2s-ink;
+  font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; font-size: 0.92rem; cursor: pointer;
+}
+.s2s-chip:hover { background: $s2s-sun; }
+.s2s-chip[aria-pressed="true"] { background: $s2s-ink; color: $s2s-sun; }
+/* The count gets its own line, so the buttons stay on one row */
+.s2s-chip-count { flex-basis: 100%; font-size: 0.85rem; color: $s2s-muted; }
+.s2s-pcard[hidden], .s2s-proj-group[hidden] { display: none; }
+
+/* ---------- Field key on the Work page (kelp, so it differs from the lilac experience card) ---------- */
+.s2s-key {
+  background-color: $s2s-kelp; border: var(--s2s-line); box-shadow: var(--s2s-shadow-lg);
+  padding: 2rem; margin-top: 4rem; display: flex; flex-direction: column; gap: 1.25rem;
+}
+.s2s-key[hidden] { display: none; }
+.s2s-key-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; }
+.s2s-key-head h2 { margin: 0; }
+.s2s-key-note {
+  margin: -0.5rem -0.5rem 0 auto; max-width: 420px; background: $s2s-white; border: var(--s2s-line);
+  box-shadow: 4px 4px 0 #{$s2s-ink}; padding: 0.5rem 0.9rem; font-weight: 700; font-size: 1.1rem;
+}
+/* The path so far, drawn as a little flowchart */
+.s2s-key-trail { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; min-height: 44px; }
+.s2s-key-step { position: relative; border: var(--s2s-line); background: $s2s-white; padding: 0.35rem 0.65rem; font-weight: 700; }
+.s2s-key-step + .s2s-key-step { margin-left: 1.5rem; }
+.s2s-key-step + .s2s-key-step::before { content: "→"; position: absolute; left: -1.55rem; top: 50%; transform: translateY(-50%); font-weight: 800; }
+.s2s-key-startstep { font-family: "Space Mono", monospace; text-transform: uppercase; font-size: 0.85rem; }
+.s2s-key-done { background: $s2s-sun; font-family: "Space Mono", monospace; text-transform: uppercase; font-size: 0.85rem; }
+.s2s-key-body { display: flex; flex-direction: column; gap: 1rem; }
+.s2s-key-q {
+  align-self: flex-start; margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.75rem;
+  background: $s2s-white; border: var(--s2s-line); box-shadow: 4px 4px 0 #{$s2s-ink}; padding: 0.6rem 1.1rem; font-size: 1.2rem;
+}
+.s2s-key-q .mono { font-size: 0.9rem; font-weight: 700; text-transform: uppercase; }
+.s2s-key-q-text { font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; }
+.s2s-key-leads { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 1rem; }
+.s2s-key-lead {
+  display: flex; align-items: baseline; gap: 0.85rem; min-height: 76px; padding: 1rem 1.25rem; text-align: left;
+  border: var(--s2s-line); box-shadow: var(--s2s-shadow); color: $s2s-ink; cursor: pointer;
+  font-family: "Bricolage Grotesque", sans-serif; font-size: 1.25rem; font-weight: 700;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.s2s-key-lead:hover { transform: translate(3px, 3px); box-shadow: 3px 3px 0 #{$s2s-ink}; }
+.s2s-key-lead-text { flex: 1; }
+.s2s-key-restart {
+  align-self: flex-start; min-height: 44px; padding: 0 1rem; border: var(--s2s-line); box-shadow: 4px 4px 0 #{$s2s-ink};
+  background: $s2s-sun; color: $s2s-ink; font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; cursor: pointer;
+}
+@media (prefers-reduced-motion: reduce) { .s2s-key-lead, .s2s-key-lead:hover { transition: none; transform: none; } }

@@ -1,8 +1,13 @@
 ---
 pagetitle: "Work"
+listing:
+  id: all-projects
+  contents: projects.yml
+  template: projects.ejs
+  sort: false
 ---
 
-::: {.s2s-page-head .column-page}
+::: {.s2s-page-head .s2s-work-head .column-page}
 [Selected projects]{.s2s-sticker}
 
 # The work
@@ -14,62 +19,14 @@ Work I've done for others stays confidential, so these are personal projects bui
 
 ::: {.column-page}
 ```{=html}
-<div class="s2s-work">
-  <div class="s2s-card big s2s-proj featured ink-cobalt">
+<div class="s2s-work s2s-work-top">
+  <div class="s2s-card big s2s-proj featured ink-whales">
     <div class="s2s-proj-top"><span class="s2s-sticker">The showpiece</span><span class="s2s-icon"><img src="assets/motifs/whale.svg" alt=""></span></div>
     <h2 class="s2s-proj-title">More whales, or more watchers?</h2>
     <p>Whale sightings in the Salish Sea keep climbing, and so does the number of people looking. A scrolling data story, with sound, about telling the two apart.</p>
     <p class="s2s-tools">OBIS sightings · R · D3 · Quarto</p>
     <div class="s2s-tags" aria-label="Related services"><a href="services.qmd#visualization">Visualization</a><a href="services.qmd#visualization">Maps</a><a href="services.qmd#analysis">Analysis</a></div>
     <a class="s2s-btn sun" href="https://emmabranch.github.io/salish-sea-whales/">Read the story</a>
-  </div>
-  <div class="s2s-card big s2s-proj ink-cobalt">
-    <div class="s2s-proj-top"><span class="s2s-sticker">Open data</span><span class="s2s-icon"><img src="assets/motifs/scales.svg" alt=""></span></div>
-    <h2 class="s2s-proj-title">Tipping the Scales</h2>
-    <p>Sex differences in recorded rates of 21 chronic conditions, for every province and territory, 2000 to 2024, with the main findings checked and sourced.</p>
-    <p class="s2s-tools">PHAC CCDSS data · Python · Quarto</p>
-    <div class="s2s-tags" aria-label="Related services"><a href="services.qmd#analysis">Analysis</a><a href="services.qmd#indicators">Indicators</a><a href="services.qmd#visualization">Visualization</a></div>
-    <a class="s2s-btn sun" href="https://emmabranch.github.io/chronic-disease-sex-gaps/">See the project</a>
-  </div>
-  <div class="s2s-card big s2s-proj ink-tomato">
-    <div class="s2s-proj-top"><span class="s2s-sticker">Open data</span><span class="s2s-icon"><img src="assets/motifs/salmon.svg" alt=""></span></div>
-    <h2 class="s2s-proj-title">BC Salmon Explorer</h2>
-    <p>Decades of salmon spawner counts across BC, explored by conservation unit, with trend models and flags where the data are thin.</p>
-    <p class="s2s-tools">R · Shiny</p>
-    <div class="s2s-tags" aria-label="Related services"><a href="services.qmd#visualization">Dashboards</a><a href="services.qmd#analysis">Analysis</a></div>
-    <a class="s2s-btn sun" href="https://emmabranch.shinyapps.io/bc-salmon-explorer/">Open the app</a>
-  </div>
-  <div class="s2s-card big s2s-proj ">
-    <div class="s2s-proj-top"><span class="s2s-sticker">Open data</span><span class="s2s-icon"><img src="assets/motifs/lighthouse.svg" alt=""></span></div>
-    <h2 class="s2s-proj-title">BC lightstation sea temperatures</h2>
-    <p>Decades of lightstation sea temperatures, run through automated quality checks, documented, and published as a citable dataset, mapping the 2014 to 2016 marine heatwave.</p>
-    <p class="s2s-tools">R · Quarto</p>
-    <div class="s2s-tags" aria-label="Related services"><a href="services.qmd#data-plans">Data management</a><a href="services.qmd#analysis">Quality checks</a></div>
-    <a class="s2s-btn sun" href="https://emmabranch.github.io/bc-lightstation-qc/">See the project</a>
-  </div>
-  <div class="s2s-card big s2s-proj ink-sun">
-    <div class="s2s-proj-top"><span class="s2s-sticker">Open data</span><span class="s2s-icon"><img src="assets/motifs/swallow.svg" alt=""></span></div>
-    <h2 class="s2s-proj-title">REDCap starter kit</h2>
-    <p>The Canadian Community Health Survey 2022 rebuilt as a REDCap project, then pulled, cleaned, quality-checked, and analyzed with survey weights. Shows where in BC, and for whom, having no regular health care provider is more common.</p>
-    <p class="s2s-tools">StatCan CCHS · REDCapR · R · Quarto · Leaflet</p>
-    <div class="s2s-tags" aria-label="Related services"><a href="services.qmd#redcap">REDCap</a><a href="services.qmd#analysis">Analysis</a><a href="services.qmd#visualization">Maps</a></div>
-    <a class="s2s-btn sun" href="https://emmabranch.github.io/redcap-starter-kit/">See the project</a>
-  </div>
-  <div class="s2s-card big s2s-proj ink-pink">
-    <div class="s2s-proj-top"><span class="s2s-sticker">Open data</span><span class="s2s-icon"><img src="assets/motifs/house.svg" alt=""></span></div>
-    <h2 class="s2s-proj-title">BC housing indicators</h2>
-    <p>Tracks progress on housing for the 40 BC municipalities with provincial housing targets, in one scorecard with clear indicator definitions.</p>
-    <p class="s2s-tools">R · Quarto</p>
-    <div class="s2s-tags" aria-label="Related services"><a href="services.qmd#indicators">Indicators</a><a href="services.qmd#visualization">Dashboards</a></div>
-    <a class="s2s-btn sun" href="https://emmabranch.github.io/bc-housing-indicators/">See the project</a>
-  </div>
-  <div class="s2s-card big s2s-proj ink-kelp">
-    <div class="s2s-proj-top"><span class="s2s-sticker">Open data</span><span class="s2s-icon"><img src="assets/motifs/tree.svg" alt=""></span></div>
-    <h2 class="s2s-proj-title">VCH climate equity profile</h2>
-    <p>Social vulnerability and access to green space across Vancouver Coastal Health communities, mapped side by side.</p>
-    <p class="s2s-tools">R · Quarto · leaflet</p>
-    <div class="s2s-tags" aria-label="Related services"><a href="services.qmd#visualization">Maps</a><a href="services.qmd#indicators">Indicators</a></div>
-    <a class="s2s-btn sun" href="https://emmabranch.github.io/vch-climate-equity-profile/">See the project</a>
   </div>
   <div class="s2s-card big s2s-proj s2s-exp">
     <div class="s2s-proj-top"><span class="s2s-sticker">Professional experience</span><span class="s2s-icon"><img src="assets/motifs/sparkle.svg" alt=""></span></div>
@@ -83,6 +40,165 @@ Work I've done for others stays confidential, so these are personal projects bui
     <a class="s2s-exp-link" href="about.qmd">How I work</a>
   </div>
 </div>
+```
+:::
+
+::: {.column-page}
+```{=html}
+<!-- Field key: a dichotomous key, like in a field guide, to find projects by
+     interest. Each couplet has two leads; a lead goes to another couplet or
+     to a result. Results reuse the project cards from "All projects" below,
+     matched by link. To add a project, add it to projects.yml and to one
+     result here. Without JavaScript the key stays hidden. -->
+<section class="s2s-key stipple" aria-labelledby="key-h" hidden>
+  <div class="s2s-key-head">
+    <h2 id="key-h">Field key</h2>
+    <p class="s2s-key-note">Key to the projects, by what you're interested in. Three clicks, give or take.</p>
+  </div>
+  <ol class="s2s-key-trail" aria-label="Your path through the key"></ol>
+  <div class="s2s-key-body" aria-live="polite"></div>
+  <button type="button" class="s2s-key-restart">Start again</button>
+</section>
+<script>
+(() => {
+  const box = document.querySelector('.s2s-key');
+  if (!box) return;
+  box.hidden = false;
+  const KEY = {
+    1: [["People and health", "People", 2], ["Nature and the outdoors", "Nature", 5]],
+    2: [["Health and health care", "Health", 3], ["Homes, cities, and bikes", "Homes and bikes", 4]],
+    3: [["How health data is collected and checked", "Collecting data", "collect"], ["Who gets sick, and where", "Who and where", "who"]],
+    4: [["Housing and cities", "Housing", "housing"], ["Bikes and product safety", "Bikes", "bikes"]],
+    5: [["Land: forests, fire, and wildlife", "Land", 6], ["Water: rivers and the sea", "Water", 7]],
+    6: [["Wildfire", "Fire", "fire"], ["Wildlife and where it lives", "Wildlife", "wildlife"]],
+    7: [["Fish and fisheries", "Fish", "fish"], ["Whales, seabirds, and ocean conditions", "Ocean", "ocean"]]
+  };
+  // Each result: the related service and the project links (as in projects.yml)
+  const GH = "https://emmabranch.github.io/";
+  const RESULTS = {
+    collect:  ["REDCap design, setup, and training", [GH + "redcap-starter-kit/"]],
+    who:      ["Data analysis, plus maps", [GH + "chronic-disease-sex-gaps/", GH + "vch-climate-equity-profile/"]],
+    housing:  ["Program monitoring and indicators", [GH + "bc-housing-indicators/"]],
+    bikes:    ["Data analysis, cleaning, and quality checks", [GH + "bike-recall-surveillance/", GH + "gravel-geometry/"]],
+    fire:     ["Data analysis, plus maps", [GH + "bc-wildfire-bigquery/"]],
+    wildlife: ["Maps and spatial analysis", [GH + "ontario-claims-caribou/", GH + "bc-sasquatch/"]],
+    fish:     ["Program monitoring and indicators", ["https://emmabranch.shinyapps.io/bc-salmon-explorer/", GH + "bc-fish-stock-status/"]],
+    ocean:    ["Data cleaning and quality checks, plus scrollytelling", [GH + "salish-sea-whales/", GH + "bc-lightstation-qc/", GH + "scotland-seas-indicators/"]]
+  };
+  // Each couplet's two leads get their own pair of flash-sheet inks
+  // (no kelp, which is the panel colour)
+  const INKS = [["#FFD23F", "#FF6FB0"], ["#B9A4FF", "#FF5A36"], ["#FFD23F", "#FFFFFF"], ["#FF6FB0", "#FFFFFF"],
+                ["#FF5A36", "#FFD23F"], ["#B9A4FF", "#FF6FB0"], ["#FFFFFF", "#FFD23F"]];
+  const trail = box.querySelector('.s2s-key-trail');
+  const body = box.querySelector('.s2s-key-body');
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
+
+  const step = (code, label, ink) => {
+    const li = el('li', 's2s-key-step');
+    li.style.background = ink;
+    li.append(el('span', 'mono', code + ' '), label);
+    trail.append(li);
+  };
+  const ask = (n, focus = true) => {
+    body.replaceChildren();
+    const q = el('p', 's2s-key-q');
+    q.append(el('span', 'mono', 'Couplet ' + n), el('span', 's2s-key-q-text', "I'm interested in..."));
+    const leads = el('div', 's2s-key-leads');
+    KEY[n].forEach(([text, short, go], i) => {
+      const code = n + (i ? 'b' : 'a');
+      const b = el('button', 's2s-key-lead');
+      b.type = 'button';
+      b.style.background = INKS[(n - 1) % INKS.length][i];
+      b.append(el('span', 'mono', code + '.'), el('span', 's2s-key-lead-text', text),
+               el('span', 'mono', typeof go === 'number' ? '→ ' + go : '→ projects'));
+      b.addEventListener('click', () => {
+        step(code, short, b.style.background);
+        typeof go === 'number' ? ask(go) : result(go);
+      });
+      leads.append(b);
+    });
+    body.append(q, leads);
+    if (focus) leads.querySelector('button').focus({ preventScroll: true });
+  };
+  const result = id => {
+    const [service, links] = RESULTS[id];
+    const done = el('li', 's2s-key-step s2s-key-done', 'Identified');
+    trail.append(done);
+    body.replaceChildren();
+    const svc = el('p', 's2s-key-q');
+    svc.append(el('strong', null, 'Related service: '), service);
+    const grid = el('div', 's2s-pgrid');
+    links.forEach(href => {
+      const card = document.querySelector('.s2s-projects .s2s-pcard[href="' + href + '"]');
+      if (card) { const c = card.cloneNode(true); c.hidden = false; grid.append(c); }
+    });
+    body.append(svc, grid);
+  };
+  const restart = () => {
+    trail.replaceChildren(el('li', 's2s-key-step s2s-key-startstep', 'Start'));
+    ask(1);
+  };
+  box.querySelector('.s2s-key-restart').addEventListener('click', restart);
+  trail.replaceChildren(el('li', 's2s-key-step s2s-key-startstep', 'Start'));
+  ask(1, false);   // no focus jump when the page first loads
+})();
+</script>
+```
+:::
+
+::: {.column-page}
+```{=html}
+<div class="s2s-section-head" style="margin-top:4rem"><h2>All projects</h2><p>Grouped like the flash sheets, from source to sea.</p></div>
+```
+
+```{=html}
+<!-- Skill filters: buttons show only the projects tagged with that skill
+     (skills come from projects.yml). Without JavaScript, all projects show. -->
+<div class="s2s-chips" role="group" aria-label="Filter projects by skill" hidden>
+  <button type="button" class="s2s-chip" data-skill="All" aria-pressed="true">All</button>
+  <button type="button" class="s2s-chip" data-skill="Maps" aria-pressed="false">Maps</button>
+  <button type="button" class="s2s-chip" data-skill="Dashboards" aria-pressed="false">Dashboards</button>
+  <button type="button" class="s2s-chip" data-skill="Scrollytelling" aria-pressed="false">Scrollytelling</button>
+  <button type="button" class="s2s-chip" data-skill="Indicators" aria-pressed="false">Indicators</button>
+  <button type="button" class="s2s-chip" data-skill="REDCap" aria-pressed="false">REDCap</button>
+  <button type="button" class="s2s-chip" data-skill="Quality checks" aria-pressed="false">Quality checks</button>
+  <button type="button" class="s2s-chip" data-skill="Analysis" aria-pressed="false">Analysis</button>
+  <span class="s2s-chip-count mono" aria-live="polite"></span>
+</div>
+```
+
+::: {#all-projects}
+:::
+
+```{=html}
+<script>
+(() => {
+  const bar = document.querySelector('.s2s-chips');
+  if (!bar) return;
+  bar.hidden = false;                       // only show the filters when JavaScript runs
+  const chips = [...bar.querySelectorAll('.s2s-chip')];
+  const count = bar.querySelector('.s2s-chip-count');
+  const cards = [...document.querySelectorAll('.s2s-pcard')];
+  const show = skill => {
+    let n = 0;
+    cards.forEach(c => {
+      const on = skill === 'All' || (c.dataset.skills || '').split('|').includes(skill);
+      c.hidden = !on; if (on) n++;
+    });
+    // hide a whole group (Source, People, ...) when none of its cards match
+    document.querySelectorAll('.s2s-proj-group').forEach(g => {
+      g.hidden = !g.querySelector('.s2s-pcard:not([hidden])');
+    });
+    chips.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.skill === skill)));
+    count.textContent = skill === 'All' ? n + ' projects' : n + ' of ' + cards.length + ' projects';
+  };
+  chips.forEach(b => b.addEventListener('click', () => show(b.dataset.skill)));
+  show('All');
+})();
+</script>
+```
+
+```{=html}
 <p class="mono" style="font-size:0.85rem;color:#5A544A;margin:1.5rem 0 0">These projects aren't affiliated with or endorsed by the organizations whose data they use.</p>
 ```
 :::

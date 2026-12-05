@@ -1,0 +1,180 @@
+# All projects on the Work page, in source-to-sea order. To add a project,
+# copy a block and edit it. Fields:
+#   title        project name
+#   description  one line, plain and factual (matches the portfolio hub)
+#   path         link to the live project
+#   motif        file name in assets/motifs/, without .svg
+#   sheet        Source, People, Roads, River, or Sea (sets the group)
+#   skills       for the skill filters; the first one shows on the card
+#   tools        shown in small print at the bottom of the card
+#   bg, tx       card background and text: the project's main colour
+#   sb, st       sticker background and text: the project's second colour
+# Never use black (#111111) as a card background.
+
+- title: "Mining claims and caribou"
+  description: "Active mining claims cover about 50,900 km², or 10.6%, of Ontario's woodland caribou ranges."
+  path: https://emmabranch.github.io/ontario-claims-caribou/
+  motif: caribou
+  sheet: Source
+  skills: [Maps]
+  tools: "Python · R · QGIS"
+  bg: "#126F00"
+  tx: "#FFFFFF"
+  sb: "#D0ACFD"
+  st: "#111111"
+
+- title: "BC wildfire history in BigQuery"
+  description: "76 fire seasons analysed with SQL and BigQuery GIS: not more fires, but far more area burned."
+  path: https://emmabranch.github.io/bc-wildfire-bigquery/
+  motif: flame
+  sheet: Source
+  skills: [Maps, Analysis]
+  tools: "SQL · BigQuery GIS · R"
+  bg: "#BB1F00"
+  tx: "#F3EEE3"
+  sb: "#DABA06"
+  st: "#111111"
+
+- title: "Climate resilience and equity profile of VCH communities"
+  description: "Social vulnerability to heat and smoke, alongside green cover, with a briefing note."
+  path: https://emmabranch.github.io/vch-climate-equity-profile/
+  motif: tree
+  sheet: Source
+  skills: [Maps, Indicators]
+  tools: "R · leaflet · Quarto"
+  bg: "#004A63"
+  tx: "#F3EEE3"
+  sb: "#AEB7FD"
+  st: "#111111"
+
+- title: "Where would Sasquatch live?"
+  description: "A species distribution model for Sasquatch reports in BC, used to show what observer bias does to a habitat map."
+  path: https://emmabranch.github.io/bc-sasquatch/
+  motif: bear-head
+  sheet: Source
+  skills: [Maps, Analysis]
+  tools: "R · MaxEnt · Quarto · Leaflet"
+  bg: "#FF6A13"
+  tx: "#111111"
+  sb: "#2E6B00"
+  st: "#FFFFFF"
+
+- title: "REDCap starter kit"
+  description: "A national health survey rebuilt as a REDCap project, then cleaned, quality-checked, and analyzed with survey weights."
+  path: https://emmabranch.github.io/redcap-starter-kit/
+  motif: swallow
+  sheet: People
+  skills: [REDCap, Quality checks]
+  tools: "R · REDCap · Quarto · Leaflet"
+  bg: "#C8006F"
+  tx: "#FFFFFF"
+  sb: "#FFD23F"
+  st: "#111111"
+
+- title: "BC municipal housing indicators"
+  description: "A documented red, amber, and green scorecard for the 40 municipalities with housing targets."
+  path: https://emmabranch.github.io/bc-housing-indicators/
+  motif: house
+  sheet: People
+  skills: [Indicators, Dashboards]
+  tools: "R · Quarto dashboard"
+  bg: "#006C5F"
+  tx: "#F3EEE3"
+  sb: "#B8B4FD"
+  st: "#111111"
+
+- title: "Tipping the Scales"
+  description: "Sex differences in recorded rates of 21 chronic conditions, for every province and territory, 2000 to 2024."
+  path: https://emmabranch.github.io/chronic-disease-sex-gaps/
+  motif: scales
+  sheet: People
+  skills: [Indicators, Dashboards]
+  tools: "Python · Quarto · JavaScript"
+  bg: "#FFE135"
+  tx: "#111111"
+  sb: "#2340FF"
+  st: "#FFFFFF"
+
+- title: "Bike recall surveillance"
+  description: "508 bicycle, e-bike, and component recalls in the US and Canada, read like surveillance data."
+  path: https://emmabranch.github.io/bike-recall-surveillance/
+  motif: lightning-wheel
+  sheet: Roads
+  skills: [Quality checks, Dashboards]
+  tools: "R · Quarto · Observable JS"
+  bg: "#8800F0"
+  tx: "#F3EEE3"
+  sb: "#5FD505"
+  st: "#111111"
+
+- title: "Gravel geometry explorer"
+  description: "24 gravel bikes compared and drawn to scale, with a rider overlay, a geometry builder, and five epi studies."
+  path: https://emmabranch.github.io/gravel-geometry/
+  motif: compass
+  sheet: Roads
+  skills: [Dashboards]
+  tools: "R · Quarto · Observable JS"
+  bg: "#526340"
+  tx: "#F3EEE3"
+  sb: "#AEB7FD"
+  st: "#111111"
+
+- title: "BC Salmon Explorer"
+  description: "A Shiny app mapping 6,988 spawning streams, with Conservation Unit trends from mixed models."
+  path: https://emmabranch.shinyapps.io/bc-salmon-explorer/
+  motif: salmon
+  sheet: River
+  skills: [Dashboards, Maps, Analysis]
+  tools: "R · Shiny · leaflet"
+  bg: "#C1002D"
+  tx: "#FFFFFF"
+  sb: "#FDA4A4"
+  st: "#111111"
+
+- title: "BC lightstation sea temperatures"
+  description: "QARTOD quality control for about 140,000 daily ocean temperatures, published with a DOI."
+  path: https://emmabranch.github.io/bc-lightstation-qc/
+  motif: lighthouse
+  sheet: River
+  skills: [Quality checks]
+  tools: "R · ERDDAP · NetCDF"
+  bg: "#F9AD1E"
+  tx: "#111111"
+  sb: "#8A5300"
+  st: "#FFFFFF"
+
+- title: "Whales of the Salish Sea"
+  description: "More whales, or more watchers? An interactive story about 13,000 whale sightings."
+  path: https://emmabranch.github.io/salish-sea-whales/
+  motif: whale
+  sheet: Sea
+  skills: [Scrollytelling, Maps]
+  tools: "R · D3 · Quarto closeread"
+  bg: "#0056D6"
+  tx: "#F3EEE3"
+  sb: "#FDA4A4"
+  st: "#111111"
+
+- title: "BC fish stock status"
+  description: "An exploratory rapid assessment toolkit for ten BC fish and shellfish stocks."
+  path: https://emmabranch.github.io/bc-fish-stock-status/
+  motif: crab
+  sheet: Sea
+  skills: [Indicators, Scrollytelling]
+  tools: "R · Quarto · closeread"
+  bg: "#006F2E"
+  tx: "#F3EEE3"
+  sb: "#E3B706"
+  st: "#111111"
+
+- title: "State of Scotland's Seas"
+  description: "An independent indicator report card: seabirds after avian flu, seals, salmon, sea temperature, and protected areas."
+  path: https://emmabranch.github.io/scotland-seas-indicators/
+  motif: puffin
+  sheet: Sea
+  skills: [Indicators, Maps]
+  tools: "R · Quarto · leaflet · Observable JS"
+  bg: "#546700"
+  tx: "#F3EEE3"
+  sb: "#FF8A3D"
+  st: "#111111"

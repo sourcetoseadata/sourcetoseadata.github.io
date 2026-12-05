@@ -6,6 +6,10 @@
     ]
   },
   {
+    "listing": "/work.html",
+    "items": []
+  },
+  {
     "listing": "/index.html",
     "items": [
       "/services.html"
