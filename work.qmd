@@ -85,17 +85,22 @@ Work I've done for others stays confidential, so these are personal projects bui
     fish:     ["Program monitoring and indicators", ["https://emmabranch.shinyapps.io/bc-salmon-explorer/", GH + "bc-fish-stock-status/"]],
     ocean:    ["Data cleaning and quality checks, plus scrollytelling", [GH + "salish-sea-whales/", GH + "bc-lightstation-qc/", GH + "scotland-seas-indicators/"]]
   };
-  // Each couplet's two leads get their own pair of flash-sheet inks
-  // (no kelp, which is the panel colour)
-  const INKS = [["#FFD23F", "#FF6FB0"], ["#B9A4FF", "#FF5A36"], ["#FFD23F", "#FFFFFF"], ["#FF6FB0", "#FFFFFF"],
-                ["#FF5A36", "#FFD23F"], ["#B9A4FF", "#FF6FB0"], ["#FFFFFF", "#FFD23F"]];
+  // Box colours: every box along any path through the key is a different
+  // colour. First couplet: pink or tomato. Second (2 or 5): lilac or
+  // sunflower. Last (3, 4, 6, 7): cobalt or white. Start is paper and
+  // Identified is ink, so they never repeat a lead colour either.
+  const INKS = { 1: [["#FF6FB0", "#111111"], ["#FF5A36", "#111111"]],
+                 2: [["#B9A4FF", "#111111"], ["#FFD23F", "#111111"]],
+                 5: [["#B9A4FF", "#111111"], ["#FFD23F", "#111111"]] };
+  const LAST = [["#2340FF", "#FFFFFF"], ["#FFFFFF", "#111111"]];
+  const ink = (n, i) => (INKS[n] || LAST)[i];
   const trail = box.querySelector('.s2s-key-trail');
   const body = box.querySelector('.s2s-key-body');
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
 
-  const step = (code, label, ink) => {
+  const step = (code, label, colours) => {
     const li = el('li', 's2s-key-step');
-    li.style.background = ink;
+    li.style.background = colours[0]; li.style.color = colours[1];
     li.append(el('span', 'mono', code + ' '), label);
     trail.append(li);
   };
@@ -108,11 +113,12 @@ Work I've done for others stays confidential, so these are personal projects bui
       const code = n + (i ? 'b' : 'a');
       const b = el('button', 's2s-key-lead');
       b.type = 'button';
-      b.style.background = INKS[(n - 1) % INKS.length][i];
+      const colours = ink(n, i);
+      b.style.background = colours[0]; b.style.color = colours[1];
       b.append(el('span', 'mono', code + '.'), el('span', 's2s-key-lead-text', text),
                el('span', 'mono', typeof go === 'number' ? '→ ' + go : '→ projects'));
       b.addEventListener('click', () => {
-        step(code, short, b.style.background);
+        step(code, short, colours);
         typeof go === 'number' ? ask(go) : result(go);
       });
       leads.append(b);

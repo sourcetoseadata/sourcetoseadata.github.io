@@ -539,9 +539,9 @@ p.s2s-flip-row { display: flex; }
 .s2s-key-trail { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; min-height: 44px; }
 .s2s-key-step { position: relative; border: var(--s2s-line); background: $s2s-white; padding: 0.35rem 0.65rem; font-weight: 700; }
 .s2s-key-step + .s2s-key-step { margin-left: 1.5rem; }
-.s2s-key-step + .s2s-key-step::before { content: "→"; position: absolute; left: -1.55rem; top: 50%; transform: translateY(-50%); font-weight: 800; }
-.s2s-key-startstep { font-family: "Space Mono", monospace; text-transform: uppercase; font-size: 0.85rem; }
-.s2s-key-done { background: $s2s-sun; font-family: "Space Mono", monospace; text-transform: uppercase; font-size: 0.85rem; }
+.s2s-key-step + .s2s-key-step::before { content: "→"; position: absolute; left: -1.55rem; top: 50%; transform: translateY(-50%); font-weight: 800; color: $s2s-ink; }
+.s2s-key-startstep { background: $s2s-paper; font-family: "Space Mono", monospace; text-transform: uppercase; font-size: 0.85rem; }
+.s2s-key-done { background: $s2s-ink; color: $s2s-sun; font-family: "Space Mono", monospace; text-transform: uppercase; font-size: 0.85rem; }
 .s2s-key-body { display: flex; flex-direction: column; gap: 1rem; }
 .s2s-key-q {
   align-self: flex-start; margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.75rem;
