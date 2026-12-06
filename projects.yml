@@ -59,6 +59,18 @@
   sb: "#2E6B00"
   st: "#FFFFFF"
 
+- title: "Bears, berries, and bins"
+  description: "Black bear conflict calls and outcomes in BC since 2011, with count models testing salmon, weather, and wildfire."
+  path: https://emmabranch.github.io/bc-bear-conflict/
+  motif: black-bear
+  sheet: Source
+  skills: [Analysis, Maps]
+  tools: "R · Quarto · plotly · Leaflet"
+  bg: "#4A3399"
+  tx: "#FFFFFF"
+  sb: "#B9AEF5"
+  st: "#111111"
+
 - title: "REDCap starter kit"
   description: "A national health survey rebuilt as a REDCap project, then cleaned, quality-checked, and analyzed with survey weights."
   path: https://emmabranch.github.io/redcap-starter-kit/

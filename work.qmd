@@ -81,7 +81,7 @@ Work I've done for others stays confidential, so these are personal projects bui
     housing:  ["Program monitoring and indicators", [GH + "bc-housing-indicators/"]],
     bikes:    ["Data analysis, cleaning, and quality checks", [GH + "bike-recall-surveillance/", GH + "gravel-geometry/"]],
     fire:     ["Data analysis, plus maps", [GH + "bc-wildfire-bigquery/"]],
-    wildlife: ["Maps and spatial analysis", [GH + "ontario-claims-caribou/", GH + "bc-sasquatch/"]],
+    wildlife: ["Maps and spatial analysis", [GH + "ontario-claims-caribou/", GH + "bc-sasquatch/", GH + "bc-bear-conflict/"]],
     fish:     ["Program monitoring and indicators", ["https://emmabranch.shinyapps.io/bc-salmon-explorer/", GH + "bc-fish-stock-status/"]],
     ocean:    ["Data cleaning and quality checks, plus scrollytelling", [GH + "salish-sea-whales/", GH + "bc-lightstation-qc/", GH + "scotland-seas-indicators/"]]
   };

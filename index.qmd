@@ -28,6 +28,7 @@ listing:
     <nav class="s2s-motif-row" aria-label="Portfolio projects">
     <a href="https://emmabranch.github.io/ontario-claims-caribou/" aria-label="Caribou: mining claims and caribou in Ontario" title="Caribou"><img src="assets/motifs/caribou.svg" alt=""></a>
     <a href="https://emmabranch.github.io/bc-sasquatch/" aria-label="Sasquatch: where would Sasquatch live?" title="Sasquatch"><img src="assets/motifs/bear-head.svg" alt=""></a>
+    <a href="https://emmabranch.github.io/bc-bear-conflict/" aria-label="Bears: bears, berries, and bins, black bear conflict in BC" title="Bears"><img src="assets/motifs/black-bear.svg" alt=""></a>
     <a href="https://emmabranch.github.io/bc-wildfire-bigquery/" aria-label="Wildfire: BC wildfire history in BigQuery" title="Wildfire"><img src="assets/motifs/flame.svg" alt=""></a>
     <a href="https://emmabranch.github.io/vch-climate-equity-profile/" aria-label="Equity: climate resilience and equity in VCH communities" title="Equity"><img src="assets/motifs/tree.svg" alt=""></a>
     <a href="https://emmabranch.github.io/gravel-geometry/" aria-label="Gravel: gravel bike geometry explorer" title="Gravel"><img src="assets/motifs/compass.svg" alt=""></a>
@@ -77,7 +78,7 @@ From database design to the final map. REDCap builds, data plans, analysis in R 
       <a class="s2s-tile" href="https://emmabranch.github.io/vch-climate-equity-profile/" aria-label="Tree (Equity): climate resilience and equity in VCH communities"><img src="assets/motifs/tree.svg" alt=""><span class="s2s-label"><span class="m">Tree</span><span class="p">Equity</span></span></a>
       <a class="s2s-tile" href="about.html" aria-label="Dog rose (About): about me"><img src="assets/motifs/dog-rose.svg" alt=""><span class="s2s-label"><span class="m">Dog rose</span><span class="p">About</span></span></a>
       <a class="s2s-tile" href="https://emmabranch.github.io/bc-sasquatch/" aria-label="Bear head (Sasquatch): where would Sasquatch live?"><img src="assets/motifs/bear-head.svg" alt=""><span class="s2s-label"><span class="m">Bear</span><span class="p">Sasquatch</span></span></a>
-      <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
+      <a class="s2s-tile" href="https://emmabranch.github.io/bc-bear-conflict/" aria-label="Black bear (Bears): bears, berries, and bins, black bear conflict in BC"><img src="assets/motifs/black-bear.svg" alt=""><span class="s2s-label"><span class="m">Black bear</span><span class="p">Bears</span></span></a>
     </div>
     <p class="mono" style="font-size:0.85rem;margin:1rem 0 0">Walk-ins welcome. Data sets by appointment.</p>
     <button type="button" class="s2s-curl" data-dir="1" aria-label="Turn to the next flash sheet"></button>

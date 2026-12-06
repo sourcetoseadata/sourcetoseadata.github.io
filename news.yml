@@ -8,6 +8,13 @@
 #   ink          date sticker colour: kelp, pink, sun, lilac, or tomato
 # Every card must link to something live.
 
+- title: "New project: bears, berries, and bins"
+  date: 2026-12-06
+  description: "Black bear conflict calls and outcomes in BC since 2011, with count models testing salmon, weather, and wildfire."
+  path: https://emmabranch.github.io/bc-bear-conflict/
+  motif: black-bear
+  ink: lilac
+
 - title: "Wildfire history: new Resources page"
   date: 2026-12-06
   description: "Key numbers, charts, and plain-language terms, free to reuse with credit."
