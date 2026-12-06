@@ -8,6 +8,13 @@
 #   ink          date sticker colour: kelp, pink, sun, lilac, or tomato
 # Every card must link to something live.
 
+- title: "Wildfire history: new Resources page"
+  date: 2026-12-06
+  description: "Key numbers, charts, and plain-language terms, free to reuse with credit."
+  path: https://emmabranch.github.io/bc-wildfire-bigquery/resources.html
+  motif: flame
+  ink: tomato
+
 - title: "New project: where would Sasquatch live?"
   date: 2026-12-04
   description: "A species distribution model for BC built on public sighting reports, with notes on observer bias."
@@ -35,11 +42,3 @@
   path: services.qmd
   motif: dog-rose
   ink: lilac
-
-# Ready once the wildfire Resources page is pushed and live:
-# - title: "Wildfire history: new Resources page"
-#   date: 2026-12-0X
-#   description: "Key numbers, charts, and plain-language terms, free to reuse with credit."
-#   path: https://emmabranch.github.io/bc-wildfire-bigquery/resources.html
-#   motif: flame
-#   ink: tomato
