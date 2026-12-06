@@ -107,6 +107,18 @@
   sb: "#2340FF"
   st: "#FFFFFF"
 
+- title: "The Big One, Block by Block"
+  description: "Who lives where NRCan's Cascadia M9.0 earthquake scenario would do the most damage, for 5,584 neighbourhoods in southwest BC."
+  path: https://emmabranch.github.io/bc-cascadia-scenario/
+  motif: teacup
+  sheet: People
+  skills: [Analysis, Maps]
+  tools: "R · Quarto · Observable Plot · Leaflet"
+  bg: "#00737D"
+  tx: "#FFFFFF"
+  sb: "#FF7A1A"
+  st: "#111111"
+
 - title: "Bike recall surveillance"
   description: "508 bicycle, e-bike, and component recalls in the US and Canada, read like surveillance data."
   path: https://emmabranch.github.io/bike-recall-surveillance/

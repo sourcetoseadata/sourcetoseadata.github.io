@@ -8,6 +8,13 @@
 #   ink          date sticker colour: kelp, pink, sun, lilac, or tomato
 # Every card must link to something live.
 
+- title: "New project: the Big One, block by block"
+  date: 2026-12-06
+  description: "Who lives where NRCan's Cascadia M9.0 earthquake scenario would do the most damage, for 5,584 neighbourhoods in southwest BC."
+  path: https://emmabranch.github.io/bc-cascadia-scenario/
+  motif: teacup
+  ink: sun
+
 - title: "New project: bears, berries, and bins"
   date: 2026-12-06
   description: "Black bear conflict calls and outcomes in BC since 2011, with count models testing salmon, weather, and wildfire."

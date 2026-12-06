@@ -36,6 +36,7 @@ listing:
     <a href="https://emmabranch.github.io/bc-housing-indicators/" aria-label="Housing: BC municipal housing indicators" title="Housing"><img src="assets/motifs/house.svg" alt=""></a>
     <a href="https://emmabranch.github.io/redcap-starter-kit/" aria-label="REDCap: REDCap starter kit" title="REDCap"><img src="assets/motifs/swallow.svg" alt=""></a>
     <a href="https://emmabranch.github.io/chronic-disease-sex-gaps/" aria-label="Sex gaps: Tipping the Scales, sex differences in recorded chronic disease" title="Sex gaps"><img src="assets/motifs/scales.svg" alt=""></a>
+    <a href="https://emmabranch.github.io/bc-cascadia-scenario/" aria-label="Cascadia: the Big One, block by block, a Cascadia earthquake scenario" title="Cascadia"><img src="assets/motifs/teacup.svg" alt=""></a>
     <a href="https://emmabranch.shinyapps.io/bc-salmon-explorer/" aria-label="Salmon: BC Salmon Explorer" title="Salmon"><img src="assets/motifs/salmon.svg" alt=""></a>
     <a href="https://emmabranch.github.io/bc-lightstation-qc/" aria-label="Heatwave: BC lightstation sea temperatures and the marine heatwave" title="Heatwave"><img src="assets/motifs/lighthouse.svg" alt=""></a>
     <a href="https://emmabranch.github.io/bc-fish-stock-status/" aria-label="Fisheries: BC fish stock status" title="Fisheries"><img src="assets/motifs/crab.svg" alt=""></a>
@@ -96,7 +97,7 @@ From database design to the final map. REDCap builds, data plans, analysis in R 
       <a class="s2s-tile" href="https://emmabranch.github.io/bc-housing-indicators/" aria-label="House (Housing): BC municipal housing indicators"><img src="assets/motifs/house.svg" alt=""><span class="s2s-label"><span class="m">House</span><span class="p">Housing</span></span></a>
       <a class="s2s-tile" href="https://emmabranch.github.io/vch-climate-equity-profile/" aria-label="Tree (Equity): climate resilience and equity in VCH communities"><img src="assets/motifs/tree.svg" alt=""><span class="s2s-label"><span class="m">Tree</span><span class="p">Equity</span></span></a>
       <a class="s2s-tile" href="https://emmabranch.github.io/chronic-disease-sex-gaps/" aria-label="Scales (Sex gaps): Tipping the Scales, sex differences in recorded chronic disease across Canada"><img src="assets/motifs/scales.svg" alt=""><span class="s2s-label"><span class="m">Scales</span><span class="p">Sex gaps</span></span></a>
-      <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
+      <a class="s2s-tile" href="https://emmabranch.github.io/bc-cascadia-scenario/" aria-label="Teacup (Cascadia): the Big One, block by block, a Cascadia earthquake scenario"><img src="assets/motifs/teacup.svg" alt=""><span class="s2s-label"><span class="m">Teacup</span><span class="p">Cascadia</span></span></a>
       <span class="s2s-tile s2s-tile-empty" aria-hidden="true"><img src="assets/motifs/fell.svg" alt=""><span class="s2s-label">Fell</span></span>
     </div>
     <p class="mono" style="font-size:0.85rem;margin:1rem 0 0">Walk-ins welcome. Data sets by appointment.</p>

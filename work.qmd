@@ -77,7 +77,7 @@ Work I've done for others stays confidential, so these are personal projects bui
   const GH = "https://emmabranch.github.io/";
   const RESULTS = {
     collect:  ["REDCap design, setup, and training", [GH + "redcap-starter-kit/"]],
-    who:      ["Data analysis, plus maps", [GH + "chronic-disease-sex-gaps/", GH + "vch-climate-equity-profile/"]],
+    who:      ["Data analysis, plus maps", [GH + "chronic-disease-sex-gaps/", GH + "vch-climate-equity-profile/", GH + "bc-cascadia-scenario/"]],
     housing:  ["Program monitoring and indicators", [GH + "bc-housing-indicators/"]],
     bikes:    ["Data analysis, cleaning, and quality checks", [GH + "bike-recall-surveillance/", GH + "gravel-geometry/"]],
     fire:     ["Data analysis, plus maps", [GH + "bc-wildfire-bigquery/"]],
