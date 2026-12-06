@@ -50,6 +50,41 @@ Fell, dog rose, thistle, bumblebee, salmon, wave, jellyfish, coral, seal, and sp
 
 Service icons: REDCap = bumblebee, data plans and access = thistle, analysis = salmon, visualization = dog rose, indicators = jellyfish.
 
+## Work page (work.qmd)
+
+From top to bottom: the page head, the showpiece and experience cards, the field key, "All projects" with the skill filters, a disclaimer line, and a tomato contact block.
+
+### Showpiece and experience cards
+
+- The showpiece (whales) is a full-width `.s2s-proj.featured` card in the project's own colours (`.ink-whales`: blue, with a pale pink sticker and button).
+- The experience card (`.s2s-exp`, lilac) lists real professional experience only, in general terms.
+
+### Project cards (projects.yml and projects.ejs)
+
+- projects.yml lists every portfolio project in source-to-sea order. The field notes at the top of the file explain each field.
+- projects.ejs groups the cards like the flash sheets: Source (land, forest, and fire), People (health, homes, and services), Roads (bikes and products), River (fish and fresh water), and Sea (oceans and marine life). An empty group is skipped.
+- Each card (`.s2s-pcard`) uses the project's own two main colours: `bg` and `tx` for the card, `sb` and `st` for the sticker. The sticker shows the first skill. Never use black as a card background, and check that each pairing passes 4.5:1.
+
+### Skill filters
+
+- Chip buttons (`.s2s-chip`, with `aria-pressed`) show only the cards tagged with that skill, hide any group left empty, and update a count.
+- The skills are Maps, Dashboards, Scrollytelling, Indicators, REDCap, Quality checks, and Analysis. A new skill needs a new chip button in work.qmd.
+- Without JavaScript the filters stay hidden and every project shows.
+
+### Field key
+
+- A dichotomous key, like in a field guide, for finding projects by interest. Each couplet has two leads; a lead goes to another couplet or to a result. The trail above it records the path (Start, then each lead, then Identified).
+- Each result names a related service and reuses the project cards from "All projects", matched by link, so a result link must match a `path` in projects.yml exactly.
+- Box colours: every box along any path is a different colour. First couplet: pink or tomato. Second (2 or 5): lilac or sunflower. Last (3, 4, 6, 7): cobalt or white. Start is paper and Identified is ink. A new couplet must keep this rule.
+- Without JavaScript the key stays hidden.
+
+### Adding a project
+
+1. Add its motif to assets/motifs/ (bold flash outline, flat inks, dotwork).
+2. Add a block to projects.yml in source-to-sea order, with its sheet group, skills, tools, a one-liner that matches the portfolio hub, and its own two colours.
+3. Add its link to one result in the field key (`RESULTS` in work.qmd), adding a couplet if needed and keeping every box on a path a different colour.
+4. Elsewhere on this site: add its motif to the homepage masthead row (source-to-sea order) and a tile on the right flash sheet, and add a Fresh ink item to news.yml with the date it went live.
+
 ## Voice
 
 - Canadian spelling: colour, centre, and licence, but organization, analyze, program, and visualization.
