@@ -71,6 +71,18 @@
   sb: "#B9AEF5"
   st: "#111111"
 
+- title: "Will it be a white Christmas?"
+  description: "Odds of snow on Christmas morning at 211 BC places since 1955, how they have changed by decade, and a map to look up your town."
+  path: https://emmabranch.github.io/bc-white-christmas/
+  motif: xmas-tree
+  sheet: Source
+  skills: [Analysis, Maps]
+  tools: "R · Quarto · plotly · Leaflet"
+  bg: "#9B0FA0"
+  tx: "#FFFFFF"
+  sb: "#8FE3FF"
+  st: "#111111"
+
 - title: "REDCap starter kit"
   description: "A national health survey rebuilt as a REDCap project, then cleaned, quality-checked, and analyzed with survey weights."
   path: https://emmabranch.github.io/redcap-starter-kit/

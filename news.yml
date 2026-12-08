@@ -8,6 +8,13 @@
 #   ink          date sticker colour: kelp, pink, sun, lilac, or tomato
 # Every card must link to something live.
 
+- title: "New project: will it be a white Christmas?"
+  date: 2026-12-08
+  description: "Odds of snow on Christmas morning at 211 BC places since 1955, how they have changed by decade, and a map to look up your town."
+  path: https://emmabranch.github.io/bc-white-christmas/
+  motif: xmas-tree
+  ink: pink
+
 - title: "New project: the Big One, block by block"
   date: 2026-12-06
   description: "Who lives where NRCan's Cascadia M9.0 earthquake scenario would do the most damage, for 5,584 neighbourhoods in southwest BC."

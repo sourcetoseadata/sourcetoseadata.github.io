@@ -26,6 +26,7 @@ listing:
       <img class="s2s-wordmark-spark" src="assets/motifs/sparkle.svg" alt="">
     </div>
     <nav class="s2s-motif-row" aria-label="Portfolio projects">
+    <a href="https://emmabranch.github.io/bc-white-christmas/" aria-label="White Christmas: will it be a white Christmas? Odds of snow on Christmas morning in BC" title="White Christmas"><img src="assets/motifs/xmas-tree.svg" alt=""></a>
     <a href="https://emmabranch.github.io/ontario-claims-caribou/" aria-label="Caribou: mining claims and caribou in Ontario" title="Caribou"><img src="assets/motifs/caribou.svg" alt=""></a>
     <a href="https://emmabranch.github.io/bc-sasquatch/" aria-label="Sasquatch: where would Sasquatch live?" title="Sasquatch"><img src="assets/motifs/bear-head.svg" alt=""></a>
     <a href="https://emmabranch.github.io/bc-bear-conflict/" aria-label="Bears: bears, berries, and bins, black bear conflict in BC" title="Bears"><img src="assets/motifs/black-bear.svg" alt=""></a>
@@ -76,7 +77,7 @@ From database design to the final map. REDCap builds, data plans, analysis in R 
     <div class="s2s-flash-grid">
       <a class="s2s-tile" href="https://emmabranch.github.io/ontario-claims-caribou/" aria-label="Caribou head (Caribou): mining claims and caribou in Ontario"><img src="assets/motifs/caribou.svg" alt=""><span class="s2s-label"><span class="m">Caribou</span><span class="p">Caribou</span></span></a>
       <a class="s2s-tile" href="https://emmabranch.github.io/bc-wildfire-bigquery/" aria-label="Flame (Wildfire): BC wildfire history in BigQuery"><img src="assets/motifs/flame.svg" alt=""><span class="s2s-label"><span class="m">Flame</span><span class="p">Wildfire</span></span></a>
-      <a class="s2s-tile" href="https://emmabranch.github.io/vch-climate-equity-profile/" aria-label="Tree (Equity): climate resilience and equity in VCH communities"><img src="assets/motifs/tree.svg" alt=""><span class="s2s-label"><span class="m">Tree</span><span class="p">Equity</span></span></a>
+      <a class="s2s-tile" href="https://emmabranch.github.io/bc-white-christmas/" aria-label="Christmas tree (White Christmas): will it be a white Christmas? Odds of snow on Christmas morning in BC"><img src="assets/motifs/xmas-tree.svg" alt=""><span class="s2s-label"><span class="m">Christmas tree</span><span class="p">White Christmas</span></span></a>
       <a class="s2s-tile" href="about.html" aria-label="Dog rose (About): about me"><img src="assets/motifs/dog-rose.svg" alt=""><span class="s2s-label"><span class="m">Dog rose</span><span class="p">About</span></span></a>
       <a class="s2s-tile" href="https://emmabranch.github.io/bc-sasquatch/" aria-label="Bear head (Sasquatch): where would Sasquatch live?"><img src="assets/motifs/bear-head.svg" alt=""><span class="s2s-label"><span class="m">Bear</span><span class="p">Sasquatch</span></span></a>
       <a class="s2s-tile" href="https://emmabranch.github.io/bc-bear-conflict/" aria-label="Black bear (Bears): bears, berries, and bins, black bear conflict in BC"><img src="assets/motifs/black-bear.svg" alt=""><span class="s2s-label"><span class="m">Black bear</span><span class="p">Bears</span></span></a>

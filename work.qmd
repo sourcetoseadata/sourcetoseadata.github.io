@@ -69,8 +69,8 @@ Work I've done for others stays confidential, so these are personal projects bui
     2: [["Health and health care", "Health", 3], ["Homes, cities, and bikes", "Homes and bikes", 4]],
     3: [["How health data is collected and checked", "Collecting data", "collect"], ["Who gets sick, and where", "Who and where", "who"]],
     4: [["Housing and cities", "Housing", "housing"], ["Bikes and product safety", "Bikes", "bikes"]],
-    5: [["Land: forests, fire, and wildlife", "Land", 6], ["Water: rivers and the sea", "Water", 7]],
-    6: [["Wildfire", "Fire", "fire"], ["Wildlife and where it lives", "Wildlife", "wildlife"]],
+    5: [["Land: snow, fire, and wildlife", "Land", 6], ["Water: rivers and the sea", "Water", 7]],
+    6: [["Snow and wildfire", "Snow and fire", "fire"], ["Wildlife and where it lives", "Wildlife", "wildlife"]],
     7: [["Fish and fisheries", "Fish", "fish"], ["Whales, seabirds, and ocean conditions", "Ocean", "ocean"]]
   };
   // Each result: the related service and the project links (as in projects.yml)
@@ -80,7 +80,7 @@ Work I've done for others stays confidential, so these are personal projects bui
     who:      ["Data analysis, plus maps", [GH + "chronic-disease-sex-gaps/", GH + "vch-climate-equity-profile/", GH + "bc-cascadia-scenario/"]],
     housing:  ["Program monitoring and indicators", [GH + "bc-housing-indicators/"]],
     bikes:    ["Data analysis, cleaning, and quality checks", [GH + "bike-recall-surveillance/", GH + "gravel-geometry/"]],
-    fire:     ["Data analysis, plus maps", [GH + "bc-wildfire-bigquery/"]],
+    fire:     ["Data analysis, plus maps", [GH + "bc-white-christmas/", GH + "bc-wildfire-bigquery/"]],
     wildlife: ["Maps and spatial analysis", [GH + "ontario-claims-caribou/", GH + "bc-sasquatch/", GH + "bc-bear-conflict/"]],
     fish:     ["Program monitoring and indicators", ["https://emmabranch.shinyapps.io/bc-salmon-explorer/", GH + "bc-fish-stock-status/"]],
     ocean:    ["Data cleaning and quality checks, plus scrollytelling", [GH + "salish-sea-whales/", GH + "bc-lightstation-qc/", GH + "scotland-seas-indicators/"]]
