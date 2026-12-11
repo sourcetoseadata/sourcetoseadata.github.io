@@ -1,6 +1,10 @@
 [
   {
-    "listing": "/news.html",
+    "listing": "/infographics.html",
+    "items": []
+  },
+  {
+    "listing": "/index.html",
     "items": [
       "/services.html"
     ]
@@ -10,7 +14,7 @@
     "items": []
   },
   {
-    "listing": "/index.html",
+    "listing": "/news.html",
     "items": [
       "/services.html"
     ]

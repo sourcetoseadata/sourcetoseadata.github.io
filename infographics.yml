@@ -1,0 +1,347 @@
+# Infographics page (infographics.qmd), newest first. To add one, copy a
+# block and edit it. Fields:
+#   title    the finding, as on the image
+#   num      the infographic's number (matches ~/projects/s2s-infographics)
+#   place    BC, Canada, or World (sets the filter)
+#   topic    Fire, Rivers and lakes, Sea and ice, Wildlife, Weather and sky,
+#            Earth and land, or People and travel (sets the topic filter and grid)
+#   kind     Map, Chart, or Animation (Animation adds the MP4 link)
+#   keywords extra search words, not shown (optional)
+#   source   short data credit; the full credits are printed on the image
+#   image    square web cover in assets/infographics/ (JPEG, 640 px)
+#   png, mp4 full-size files, attached to a GitHub release to keep the repo small
+
+- title: "The world's longest flights"
+  num: "44"
+  place: World
+  topic: "People and travel"
+  kind: Map
+  source: "OAG; Natural Earth"
+  image: /assets/infographics/44_longest_flights.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/44_longest_flights.png
+
+- title: "How far your clock is from the Sun"
+  num: "43"
+  place: World
+  topic: "Weather and sky"
+  kind: Map
+  source: "timezone-boundary-builder; GHSL"
+  image: /assets/infographics/43_clock_vs_sun.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/43_clock_vs_sun.png
+
+- title: "Where lightning strikes"
+  num: "42"
+  place: World
+  topic: "Weather and sky"
+  kind: Map
+  source: "NASA LIS/OTD"
+  image: /assets/infographics/42_world_lightning.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/42_world_lightning.png
+
+- title: "Where the world loses tree cover"
+  num: "41"
+  place: World
+  topic: "Earth and land"
+  kind: Map
+  source: "Global Forest Watch via OWID"
+  image: /assets/infographics/41_tree_cover_loss.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/41_tree_cover_loss.png
+
+- title: "6,000 years of big eruptions"
+  num: "40"
+  keywords: "volcanoes"
+  place: World
+  topic: "Earth and land"
+  kind: Map
+  source: "NOAA NCEI"
+  image: /assets/infographics/40_volcano_eruptions.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/40_volcano_eruptions.png
+
+- title: "The world at night is mostly dark"
+  num: "39"
+  place: World
+  topic: "Weather and sky"
+  kind: Map
+  source: "NASA Black Marble"
+  image: /assets/infographics/39_world_at_night.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/39_world_at_night.png
+
+- title: "The Arctic tern goes pole to pole"
+  num: "38"
+  keywords: "birds migration seabirds"
+  place: World
+  topic: "Wildlife"
+  kind: Map
+  source: "GBIF.org (CC BY and CC0)"
+  image: /assets/infographics/38_arctic_tern.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/38_arctic_tern.png
+
+- title: "The north turns white"
+  num: "37"
+  place: World
+  topic: "Weather and sky"
+  kind: Animation
+  source: "US National Ice Center IMS"
+  image: /assets/infographics/37_snow_cover_year.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/37_snow_cover_year.png
+  mp4: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/37_snow_cover_year.mp4
+
+- title: "A year of fire seen from space"
+  num: "36"
+  place: World
+  topic: "Fire"
+  kind: Animation
+  source: "NASA FIRMS"
+  image: /assets/infographics/36_world_fire_year.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/36_world_fire_year.png
+  mp4: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/36_world_fire_year.mp4
+
+- title: "Half the world lives in this circle"
+  num: "35"
+  place: World
+  topic: "People and travel"
+  kind: Map
+  source: "GHSL (CC BY 4.0)"
+  image: /assets/infographics/35_half_of_humanity.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/35_half_of_humanity.png
+
+- title: "Storm season goes around the world"
+  num: "34"
+  keywords: "hurricanes typhoons"
+  place: World
+  topic: "Weather and sky"
+  kind: Animation
+  source: "NOAA IBTrACS"
+  image: /assets/infographics/34_world_cyclones.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/34_world_cyclones.png
+  mp4: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/34_world_cyclones.mp4
+
+- title: "26 years of big earthquakes"
+  num: "33"
+  keywords: "quakes"
+  place: World
+  topic: "Earth and land"
+  kind: Animation
+  source: "USGS ANSS ComCat"
+  image: /assets/infographics/33_world_earthquakes.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/33_world_earthquakes.png
+  mp4: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/33_world_earthquakes.mp4
+
+- title: "A year of bikes in Montréal"
+  num: "32"
+  place: Canada
+  topic: "People and travel"
+  kind: Chart
+  source: "Ville de Montréal (CC BY 4.0)"
+  image: /assets/infographics/32_montreal_bike_year.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/32_montreal_bike_year.png
+
+- title: "Victoria is Canada's bike capital"
+  num: "31"
+  place: Canada
+  topic: "People and travel"
+  kind: Map
+  source: "Statistics Canada 2021 Census"
+  image: /assets/infographics/31_bike_commuting.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/31_bike_commuting.png
+
+- title: "Canada at night is almost all dark"
+  num: "30"
+  place: Canada
+  topic: "Weather and sky"
+  kind: Map
+  source: "NASA Black Marble"
+  image: /assets/infographics/30_dark_skies.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/30_dark_skies.png
+
+- title: "Most of Canada is far from any road"
+  num: "29"
+  place: Canada
+  topic: "Earth and land"
+  kind: Map
+  source: "National Road Network (OGL-Canada)"
+  image: /assets/infographics/29_road_distance.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/29_road_distance.png
+
+- title: "14% of Canada's land is conserved"
+  num: "28"
+  place: Canada
+  topic: "Earth and land"
+  kind: Map
+  source: "CPCAD 2025 (OGL-Canada)"
+  image: /assets/infographics/28_protected_areas.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/28_protected_areas.png
+
+- title: "Barn swallows swap hemispheres"
+  num: "27"
+  keywords: "birds migration"
+  place: World
+  topic: "Wildlife"
+  kind: Animation
+  source: "GBIF.org (CC BY and CC0)"
+  image: /assets/infographics/27_swallow_hemispheres.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/27_swallow_hemispheres.png
+  mp4: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/27_swallow_hemispheres.mp4
+
+- title: "The western sandpiper's flyway"
+  num: "26"
+  keywords: "birds migration shorebirds"
+  place: World
+  topic: "Wildlife"
+  kind: Animation
+  source: "GBIF.org (CC BY and CC0)"
+  image: /assets/infographics/26_sandpiper_flyway.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/26_sandpiper_flyway.png
+  mp4: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/26_sandpiper_flyway.mp4
+
+- title: "The rufous hummingbird's year"
+  num: "25"
+  keywords: "birds migration"
+  place: World
+  topic: "Wildlife"
+  kind: Animation
+  source: "GBIF.org (CC BY and CC0)"
+  image: /assets/infographics/25_hummingbird_loop.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/25_hummingbird_loop.png
+  mp4: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/25_hummingbird_loop.mp4
+
+- title: "Half of Canadians live south of 45.6°N"
+  num: "24"
+  place: Canada
+  topic: "People and travel"
+  kind: Map
+  source: "Statistics Canada 2021 Census"
+  image: /assets/infographics/24_half_south_of_line.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/24_half_south_of_line.png
+
+- title: "Most of the world's lakes are in Canada"
+  num: "23"
+  place: Canada
+  topic: "Rivers and lakes"
+  kind: Map
+  source: "HydroLAKES (Messager et al. 2016)"
+  image: /assets/infographics/23_canada_lakes.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/23_canada_lakes.png
+
+- title: "Where the world's rivers meet the sea"
+  num: "22"
+  place: World
+  topic: "Rivers and lakes"
+  kind: Map
+  source: "HydroRIVERS (Lehner and Grill 2013)"
+  image: /assets/infographics/22_world_rivers_ocean.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/22_world_rivers_ocean.png
+
+- title: "A year of daylight across Canada"
+  num: "21"
+  place: Canada
+  topic: "Weather and sky"
+  kind: Animation
+  source: "Calculated from sun position; Natural Earth"
+  image: /assets/infographics/21_daylight_year.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/21_daylight_year.png
+  mp4: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/21_daylight_year.mp4
+
+- title: "Arctic sea ice, one loop per year"
+  num: "20"
+  keywords: "climate"
+  place: World
+  topic: "Sea and ice"
+  kind: Animation
+  source: "NSIDC Sea Ice Index"
+  image: /assets/infographics/20_sea_ice_spiral.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/20_sea_ice_spiral.png
+  mp4: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/20_sea_ice_spiral.mp4
+
+- title: "Every BC wildfire, one year at a time"
+  num: "19"
+  place: BC
+  topic: "Fire"
+  kind: Animation
+  source: "BC Wildfire Service (OGL-BC)"
+  image: /assets/infographics/19_bc_wildfire_animation.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/19_bc_wildfire_animation.png
+  mp4: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/19_bc_wildfire_animation.mp4
+
+- title: "Where the sea ran warm in 2026"
+  num: "18"
+  keywords: "climate ocean"
+  place: World
+  topic: "Sea and ice"
+  kind: Map
+  source: "NOAA OISST v2.1"
+  image: /assets/infographics/18_ocean_temperature_2026.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/18_ocean_temperature_2026.png
+
+- title: "Arctic sea ice, 1979 vs 2026"
+  num: "17"
+  keywords: "climate"
+  place: World
+  topic: "Sea and ice"
+  kind: Map
+  source: "NSIDC Sea Ice Index"
+  image: /assets/infographics/17_arctic_sea_ice.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/17_arctic_sea_ice.png
+
+- title: "Canada's rivers meet the sea"
+  num: "16"
+  place: Canada
+  topic: "Rivers and lakes"
+  kind: Map
+  source: "HydroRIVERS (Lehner and Grill 2013)"
+  image: /assets/infographics/16_canada_rivers_ocean.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/16_canada_rivers_ocean.png
+
+- title: "Will it be a white Christmas?"
+  num: "15"
+  place: BC
+  topic: "Weather and sky"
+  kind: Map
+  source: "Environment and Climate Change Canada"
+  image: /assets/infographics/15_white_christmas_bc.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/15_white_christmas_bc.png
+
+- title: "Daylight on the shortest day"
+  num: "11"
+  place: Canada
+  topic: "Weather and sky"
+  kind: Map
+  source: "Calculated from sun position; Natural Earth"
+  image: /assets/infographics/11_solstice_daylight_canada.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/11_solstice_daylight_canada.png
+
+- title: "How big is BC?"
+  num: "09"
+  place: BC
+  topic: "People and travel"
+  kind: Map
+  source: "Statistics Canada; World Bank; Natural Earth"
+  image: /assets/infographics/09_how_big_is_bc.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/09_how_big_is_bc.png
+
+- title: "A century of BC sea temperatures"
+  num: "06"
+  place: BC
+  topic: "Sea and ice"
+  kind: Chart
+  source: "DFO via CIOOS Pacific (OGL-Canada)"
+  image: /assets/infographics/06_lightstation_stripes.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/06_lightstation_stripes.png
+
+- title: "Every BC wildfire mapped since 1917"
+  num: "04"
+  place: BC
+  topic: "Fire"
+  kind: Map
+  source: "BC Wildfire Service (OGL-BC)"
+  image: /assets/infographics/04_every_bc_wildfire.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/04_every_bc_wildfire.png
+
+- title: "59 countries are smaller than Vancouver Island"
+  num: "01"
+  place: BC
+  topic: "People and travel"
+  kind: Map
+  source: "Atlas of Canada; World Bank; Natural Earth"
+  image: /assets/infographics/01_smaller_than_vancouver_island.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/01_smaller_than_vancouver_island.png

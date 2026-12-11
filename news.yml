@@ -3,10 +3,20 @@
 #   title        short headline, sentence case
 #   date         YYYY-MM-DD (used for sorting; shown as month and year)
 #   description  one sentence, plain and factual
-#   path         where the card links (a project page or a page on this site)
+#   path         where the card links (a project page, a page on this site, or
+#                for press coverage, the published article)
 #   motif        file name in assets/motifs/, without .svg
 #   ink          date sticker colour: kelp, pink, sun, lilac, or tomato
 # Every card must link to something live.
+# Press coverage: title "In the news: <topic>", a description that names the
+# outlet and what it reported, the article link as path, and the project's motif.
+
+- title: "In the news: white Christmas odds in the Elk Valley"
+  date: 2026-12-09
+  description: "The Fernie Free Press reported the odds of a white Christmas in Fernie and Sparwood, from Will it be a white Christmas?"
+  path: https://thefreepress.ca/2026/12/09/fernie-and-sparwood-have-a-chance-of-snow-this-christmas/
+  motif: xmas-tree
+  ink: sun
 
 - title: "New project: will it be a white Christmas?"
   date: 2026-12-08

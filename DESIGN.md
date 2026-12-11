@@ -85,6 +85,25 @@ From top to bottom: the page head, the showpiece and experience cards, the field
 3. Add its link to one result in the field key (`RESULTS` in work.qmd), adding a couplet if needed and keeping every box on a path a different colour.
 4. Elsewhere on this site: add its motif to the homepage masthead row (source-to-sea order) and a tile on the right flash sheet, and add a Fresh ink item to news.yml with the date it went live.
 
+### Press coverage
+
+When a project is covered in the news, add a Fresh ink item to news.yml: title "In the news: <topic>", a one-sentence description naming the outlet and what it reported, the article as the link, the project's motif, and the date it was published. Only link articles that are live, and check that the numbers and credit in the article are accurate first.
+
+## Infographics page (infographics.qmd)
+
+A free-to-reuse gallery of the maps and charts made in ~/projects/s2s-infographics, newest first. A lilac "How to credit" card sits at the top (lilac, so it differs from the yellow sticker), then the finder, then one tile per graphic (`.s2s-ig`): a square web cover, a number tag, the place, the title, a short data credit, and download links.
+
+- Items come from infographics.yml, drawn by infographics.ejs.
+- The finder (`.s2s-finder`, hidden without JavaScript) has a search box (ignores case and accents; also searches each item's optional `keywords`), place buttons with counts, and an "Animations only" toggle. Each item also has a `topic` in infographics.yml; it isn't shown on the page, but it's there for checking where the gaps are.
+- Web covers are square and bright: each graphic gets its own bright colour (similar colours may repeat, never the same colour side by side), a white sticker, a big title (ink on light colours, white on darker ones), and the map and charts in a thick ink frame. They follow the style rules in ~/projects/s2s-infographics/STYLE.md (titles, stickers, and colours live in its series.csv), are saved as `output/NN_name/web/NN_web.png`, and are copied here as 640 px JPEGs in assets/infographics/. The title on this page is the two title lines from series.csv joined.
+- Full-size PNG and MP4 files are not in this repo. They're attached to a GitHub release (tag `infographics-2026-12`), so the site stays small.
+
+### Adding an infographic
+
+1. In ~/projects/s2s-infographics, run `zsh build/site_assets.sh` (in Terminal). It makes the JPEG thumbnails here and copies the full PNG (and MP4) into the release folder.
+2. Upload its PNG (and MP4, for an animation) to the release.
+3. Add a block at the top of infographics.yml.
+
 ## Voice
 
 - Canadian spelling: colour, centre, and licence, but organization, analyze, program, and visualization.

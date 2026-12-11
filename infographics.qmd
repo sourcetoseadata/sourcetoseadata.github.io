@@ -1,0 +1,97 @@
+---
+pagetitle: "Infographics"
+listing:
+  id: all-infographics
+  contents: infographics.yml
+  template: infographics.ejs
+  sort: false
+---
+
+::: {.s2s-page-head .column-page}
+[Free to reuse]{.s2s-sticker}
+
+# Infographics
+
+::: {.lede}
+Maps and charts made from open data, about BC, Canada, and the wider world. Share them, print them, or put them in a slide deck, with credit.
+:::
+:::
+
+::: {.column-page}
+```{=html}
+<div class="s2s-card ink-lilac stipple s2s-credit">
+  <div><strong>How to credit</strong>
+  <p class="mono">Emma Branch, Source to Sea Data (sourcetoseadata.ca), CC BY 4.0</p></div>
+  <p>Data sources are printed on each image. Please keep them.</p>
+</div>
+
+<!-- Finder: a search box, place buttons, and an animations toggle. It is built
+     for JavaScript, so it stays hidden without it, and every graphic shows. -->
+<div class="s2s-finder" hidden>
+  <div class="s2s-find-top">
+    <label class="s2s-search"><span class="visually-hidden">Search infographics</span>
+      <input type="search" placeholder="Try ice, birds, or Montréal" autocomplete="off"></label>
+  </div>
+  <div class="s2s-chips s2s-places" role="group" aria-label="Filter by place"></div>
+  <p class="s2s-chip-count mono" aria-live="polite"></p>
+</div>
+```
+
+::: {#all-infographics}
+:::
+
+```{=html}
+<p class="s2s-none mono" hidden>Nothing matches yet. Try another word.</p>
+<script>
+(() => {
+  const finder = document.querySelector('.s2s-finder');
+  const cards = [...document.querySelectorAll('.s2s-ig')];
+  if (!finder || !cards.length) return;
+  finder.hidden = false;
+
+  const PLACES = ['BC', 'Canada', 'World'];
+  const state = { place: 'All', anim: false, q: '' };
+  const input = finder.querySelector('input');
+  const count = finder.querySelector('.s2s-chip-count');
+  const none = document.querySelector('.s2s-none');
+
+  // One button per place, with how many graphics each has.
+  const n = (k, v) => cards.filter(c => c.dataset[k] === v).length;
+  const chip = (group, val, label) =>
+    `<button type="button" class="s2s-chip" data-${group}="${val}" aria-pressed="false">${label}</button>`;
+  finder.querySelector('.s2s-places').innerHTML = chip('place', 'All', 'Everywhere') +
+    PLACES.map(p => chip('place', p, `${p} <span class="n">${n('place', p)}</span>`)).join('') +
+    `<button type="button" class="s2s-chip s2s-anim" aria-pressed="false">Animations only</button>`;
+
+  // Search ignores case and accents, so "montreal" finds Montréal.
+  const fold = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  cards.forEach(c => { c.dataset.text = fold(c.textContent + ' ' + (c.dataset.keywords || '')); });
+  const apply = () => {
+    const q = fold(state.q.trim());
+    let shown = 0;
+    cards.forEach(c => {
+      const on = (state.place === 'All' || c.dataset.place === state.place) &&
+                 (!state.anim || c.dataset.kind === 'Animation') &&
+                 (!q || c.dataset.text.includes(q));
+      c.hidden = !on; if (on) shown++;
+    });
+    finder.querySelectorAll('[data-place]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.place === state.place)));
+    finder.querySelector('.s2s-anim').setAttribute('aria-pressed', String(state.anim));
+    count.textContent = shown === cards.length ? `${shown} infographics` : `${shown} of ${cards.length} infographics`;
+    none.hidden = shown > 0;
+  };
+
+  finder.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    if (b.dataset.place) state.place = b.dataset.place;
+    else if (b.classList.contains('s2s-anim')) state.anim = !state.anim;
+    else return;
+    apply();
+  });
+  input.addEventListener('input', () => { state.q = input.value; apply(); });
+  apply();
+})();
+</script>
+<p class="mono" style="font-size:0.85rem;color:#5A544A;margin:2rem 0 0">These graphics aren't affiliated with or endorsed by the organizations whose data they use.</p>
+```
+:::

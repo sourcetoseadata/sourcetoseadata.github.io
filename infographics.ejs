@@ -1,0 +1,21 @@
+```{=html}
+<!-- Infographics grid, used by the listing on infographics.qmd. Each item
+     comes from infographics.yml. Thumbnails live in assets/infographics/;
+     the full-size PNG and MP4 files are attached to a GitHub release. -->
+<div class="s2s-igrid">
+<% for (const item of items) { %>
+  <article class="s2s-ig" data-place="<%- item.place %>" data-topic="<%- item.topic %>" data-keywords="<%- item.keywords || "" %>" data-kind="<%- item.kind %>" <%= metadataAttrs(item) %>>
+    <a class="s2s-ig-img" href="<%- item.png %>" target="_blank" rel="noopener" aria-label="<%= item.title %> (full-size PNG, opens in a new tab)">
+      <img src="<%- item.image %>" alt="" loading="lazy" width="640" height="640">
+      <% if (item.kind === 'Animation') { %><span class="s2s-ig-play">Animation</span><% } %>
+    </a>
+    <div class="s2s-ig-body">
+      <span class="s2s-ig-meta"><span class="s2s-num">No. <%= item.num %></span> <%= item.place %></span>
+      <strong class="s2s-ig-title"><%= item.title %></strong>
+      <span class="s2s-ig-src">Data: <%= item.source %></span>
+      <span class="s2s-ig-links"><a href="<%- item.png %>" target="_blank" rel="noopener">Download PNG</a><% if (item.mp4) { %> · <a href="<%- item.mp4 %>" target="_blank" rel="noopener">MP4</a><% } %></span>
+    </div>
+  </article>
+<% } %>
+</div>
+```

@@ -563,3 +563,33 @@ p.s2s-flip-row { display: flex; }
   background: $s2s-sun; color: $s2s-ink; font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; cursor: pointer;
 }
 @media (prefers-reduced-motion: reduce) { .s2s-key-lead, .s2s-key-lead:hover { transition: none; transform: none; } }
+
+/* ---------- Infographics page ---------- */
+.s2s-credit { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem 2rem; margin: 0 0 1.5rem; }
+.s2s-credit p { margin: 0; }
+.s2s-igrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); gap: 1.5rem; margin-top: 0.5rem; }
+.s2s-ig { background: $s2s-white; border: var(--s2s-line); box-shadow: var(--s2s-shadow); display: flex; flex-direction: column; }
+.s2s-ig[hidden] { display: none; }
+.s2s-ig-img { position: relative; display: block; border-bottom: var(--s2s-line); aspect-ratio: 1 / 1; overflow: hidden; background: $s2s-ink; }
+.s2s-ig-img img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+.s2s-ig-play {
+  position: absolute; right: 0.6rem; bottom: 0.6rem; background: $s2s-tomato; color: $s2s-ink; border: var(--s2s-line);
+  padding: 0.1rem 0.5rem; font-family: "Space Mono", monospace; font-weight: 700; font-size: 0.75rem; transform: rotate(-3deg);
+}
+.s2s-ig-body { padding: 0.9rem 1rem 1rem; display: flex; flex-direction: column; gap: 0.45rem; flex: 1; }
+.s2s-ig-meta { font-family: "Space Mono", monospace; font-size: 0.75rem; }
+.s2s-ig-title { font-size: 1.1rem; line-height: 1.2; }
+.s2s-ig-src { font-family: "Space Mono", monospace; font-size: 0.72rem; color: $s2s-muted; }
+.s2s-ig-links { margin-top: auto; font-weight: 800; font-size: 0.9rem; }
+/* Finder on the Infographics page: search box, place buttons, animations toggle */
+.s2s-finder[hidden], .s2s-none[hidden] { display: none; }
+.s2s-find-top { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: stretch; margin-bottom: 0.75rem; }
+.s2s-search { flex: 1 1 280px; display: flex; }
+.s2s-search input {
+  flex: 1; min-height: 48px; padding: 0 0.9rem; border: var(--s2s-line); background: $s2s-white; color: $s2s-ink;
+  font-family: "Space Mono", monospace; font-size: 1rem; box-shadow: var(--s2s-shadow);
+}
+.s2s-search input:focus-visible { outline: 3px solid $s2s-cobalt; outline-offset: 2px; }
+.s2s-finder .s2s-chips { margin: 0 0 0.6rem; }
+.s2s-chip .n { font-family: "Space Mono", monospace; font-size: 0.75rem; font-weight: 700; margin-left: 0.25rem; }
+.s2s-chip.s2s-anim[aria-pressed="true"] { background: $s2s-tomato; color: $s2s-ink; }
