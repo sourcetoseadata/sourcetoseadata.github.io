@@ -132,7 +132,7 @@
   st: "#111111"
 
 - title: "Bike recall surveillance"
-  description: "508 bicycle, e-bike, and component recalls in the US and Canada, read like surveillance data."
+  description: "Every bicycle, e-bike, and component recall in the US and Canada since 2000, read like surveillance data and updated monthly."
   path: https://emmabranch.github.io/bike-recall-surveillance/
   motif: lightning-wheel
   sheet: Roads
