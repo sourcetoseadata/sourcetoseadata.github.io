@@ -13,7 +13,7 @@
       <span class="s2s-ig-meta"><span class="s2s-num">No. <%= item.num %></span> <%= item.place %></span>
       <strong class="s2s-ig-title"><%= item.title %></strong>
       <span class="s2s-ig-src">Data: <%= item.source %></span>
-      <span class="s2s-ig-links"><a href="<%- item.png %>" target="_blank" rel="noopener">Download PNG</a><% if (item.mp4) { %> · <a href="<%- item.mp4 %>" target="_blank" rel="noopener">MP4</a><% } %></span>
+      <span class="s2s-ig-links"><a href="<%- item.png %>" target="_blank" rel="noopener">Download PNG</a><% if (item.mp4) { %> · <a href="<%- item.mp4 %>" target="_blank" rel="noopener">MP4</a><% } %><% if (item.fineline) { %> · <a href="<%- item.fineline %>" target="_blank" rel="noopener">Fine lines</a><% } %><% if (item.bold) { %> · <a href="<%- item.bold %>" target="_blank" rel="noopener">Bold blocks</a><% } %></span>
     </div>
   </article>
 <% } %>

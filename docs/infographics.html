@@ -74,10 +74,10 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-num','listing-place','listing-topic','listing-kind','listing-source','listing-image','listing-png','listing-keywords','listing-mp4',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-title','listing-num','listing-place','listing-topic','listing-kind','listing-keywords','listing-source','listing-image','listing-png','listing-fineline','listing-bold','listing-mp4',{ data: ['index'] },{ data: ['categories'] }],
       page: 25,
     pagination: { item: "<li class='page-item'><a class='page page-link' href='#'></a></li>" },
-      searchColumns: ["listing-title","listing-num","listing-place","listing-topic","listing-kind","listing-source","listing-image","listing-png","listing-keywords","listing-mp4"],
+      searchColumns: ["listing-title","listing-num","listing-place","listing-topic","listing-kind","listing-keywords","listing-source","listing-image","listing-png","listing-fineline","listing-bold","listing-mp4"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -216,7 +216,20 @@ window.Quarto = {
      the full-size PNG and MP4 files are attached to a GitHub release. -->
 <div class="s2s-igrid">
 
-  <article class="s2s-ig" data-place="World" data-topic="People and travel" data-keywords="" data-kind="Map" data-index="0">
+  <article class="s2s-ig" data-place="BC" data-topic="Rivers and lakes" data-keywords="Fraser River polyptych mural nine posts" data-kind="Map" data-index="0">
+    <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/45_fraser_mural_grid.png" target="_blank" rel="noopener" aria-label="The Fraser, source to sea (full-size PNG, opens in a new tab)">
+      <img src="./assets/infographics/45_fraser_mural.jpg" alt="" loading="lazy" width="640" height="640">
+      
+    </a>
+    <div class="s2s-ig-body">
+      <span class="s2s-ig-meta"><span class="s2s-num">No. 45</span> BC</span>
+      <strong class="s2s-ig-title">The Fraser, source to sea</strong>
+      <span class="s2s-ig-src">Data: HydroRIVERS; Natural Earth</span>
+      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/45_fraser_mural_grid.png" target="_blank" rel="noopener">Download PNG</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/45_fraser_mural_fineline_reddit.png" target="_blank" rel="noopener">Fine lines</a></span>
+    </div>
+  </article>
+
+  <article class="s2s-ig" data-place="World" data-topic="People and travel" data-keywords="" data-kind="Map" data-index="1">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/44_longest_flights.png" target="_blank" rel="noopener" aria-label="The world's longest flights (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/44_longest_flights.jpg" alt="" loading="lazy" width="640" height="640">
       
@@ -229,7 +242,7 @@ window.Quarto = {
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="World" data-topic="Weather and sky" data-keywords="" data-kind="Map" data-index="1">
+  <article class="s2s-ig" data-place="World" data-topic="Weather and sky" data-keywords="" data-kind="Map" data-index="2">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/43_clock_vs_sun.png" target="_blank" rel="noopener" aria-label="How far your clock is from the Sun (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/43_clock_vs_sun.jpg" alt="" loading="lazy" width="640" height="640">
       
@@ -242,7 +255,7 @@ window.Quarto = {
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="World" data-topic="Weather and sky" data-keywords="" data-kind="Map" data-index="2">
+  <article class="s2s-ig" data-place="World" data-topic="Weather and sky" data-keywords="" data-kind="Map" data-index="3">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/42_world_lightning.png" target="_blank" rel="noopener" aria-label="Where lightning strikes (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/42_world_lightning.jpg" alt="" loading="lazy" width="640" height="640">
       
@@ -255,7 +268,7 @@ window.Quarto = {
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="World" data-topic="Earth and land" data-keywords="" data-kind="Map" data-index="3">
+  <article class="s2s-ig" data-place="World" data-topic="Earth and land" data-keywords="" data-kind="Map" data-index="4">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/41_tree_cover_loss.png" target="_blank" rel="noopener" aria-label="Where the world loses tree cover (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/41_tree_cover_loss.jpg" alt="" loading="lazy" width="640" height="640">
       
@@ -264,11 +277,11 @@ window.Quarto = {
       <span class="s2s-ig-meta"><span class="s2s-num">No. 41</span> World</span>
       <strong class="s2s-ig-title">Where the world loses tree cover</strong>
       <span class="s2s-ig-src">Data: Global Forest Watch via OWID</span>
-      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/41_tree_cover_loss.png" target="_blank" rel="noopener">Download PNG</a></span>
+      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/41_tree_cover_loss.png" target="_blank" rel="noopener">Download PNG</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/41_tree_cover_loss_fineline_reddit.png" target="_blank" rel="noopener">Fine lines</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/41_tree_cover_loss_bold_reddit.png" target="_blank" rel="noopener">Bold blocks</a></span>
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="World" data-topic="Earth and land" data-keywords="volcanoes" data-kind="Map" data-index="4">
+  <article class="s2s-ig" data-place="World" data-topic="Earth and land" data-keywords="volcanoes" data-kind="Map" data-index="5">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/40_volcano_eruptions.png" target="_blank" rel="noopener" aria-label="6,000 years of big eruptions (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/40_volcano_eruptions.jpg" alt="" loading="lazy" width="640" height="640">
       
@@ -281,7 +294,7 @@ window.Quarto = {
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="World" data-topic="Weather and sky" data-keywords="" data-kind="Map" data-index="5">
+  <article class="s2s-ig" data-place="World" data-topic="Weather and sky" data-keywords="" data-kind="Map" data-index="6">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/39_world_at_night.png" target="_blank" rel="noopener" aria-label="The world at night is mostly dark (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/39_world_at_night.jpg" alt="" loading="lazy" width="640" height="640">
       
@@ -290,11 +303,11 @@ window.Quarto = {
       <span class="s2s-ig-meta"><span class="s2s-num">No. 39</span> World</span>
       <strong class="s2s-ig-title">The world at night is mostly dark</strong>
       <span class="s2s-ig-src">Data: NASA Black Marble</span>
-      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/39_world_at_night.png" target="_blank" rel="noopener">Download PNG</a></span>
+      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/39_world_at_night.png" target="_blank" rel="noopener">Download PNG</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/39_world_at_night_bold_reddit.png" target="_blank" rel="noopener">Bold blocks</a></span>
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="World" data-topic="Wildlife" data-keywords="birds migration seabirds" data-kind="Map" data-index="6">
+  <article class="s2s-ig" data-place="World" data-topic="Wildlife" data-keywords="birds migration seabirds" data-kind="Map" data-index="7">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/38_arctic_tern.png" target="_blank" rel="noopener" aria-label="The Arctic tern goes pole to pole (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/38_arctic_tern.jpg" alt="" loading="lazy" width="640" height="640">
       
@@ -307,7 +320,7 @@ window.Quarto = {
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="World" data-topic="Weather and sky" data-keywords="" data-kind="Animation" data-index="7">
+  <article class="s2s-ig" data-place="World" data-topic="Weather and sky" data-keywords="" data-kind="Animation" data-index="8">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/37_snow_cover_year.png" target="_blank" rel="noopener" aria-label="The north turns white (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/37_snow_cover_year.jpg" alt="" loading="lazy" width="640" height="640">
       <span class="s2s-ig-play">Animation</span>
@@ -316,11 +329,11 @@ window.Quarto = {
       <span class="s2s-ig-meta"><span class="s2s-num">No. 37</span> World</span>
       <strong class="s2s-ig-title">The north turns white</strong>
       <span class="s2s-ig-src">Data: US National Ice Center IMS</span>
-      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/37_snow_cover_year.png" target="_blank" rel="noopener">Download PNG</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/37_snow_cover_year.mp4" target="_blank" rel="noopener">MP4</a></span>
+      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/37_snow_cover_year.png" target="_blank" rel="noopener">Download PNG</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/37_snow_cover_year.mp4" target="_blank" rel="noopener">MP4</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/37_snow_cover_year_fineline_reddit.png" target="_blank" rel="noopener">Fine lines</a></span>
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="World" data-topic="Fire" data-keywords="" data-kind="Animation" data-index="8">
+  <article class="s2s-ig" data-place="World" data-topic="Fire" data-keywords="" data-kind="Animation" data-index="9">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/36_world_fire_year.png" target="_blank" rel="noopener" aria-label="A year of fire seen from space (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/36_world_fire_year.jpg" alt="" loading="lazy" width="640" height="640">
       <span class="s2s-ig-play">Animation</span>
@@ -329,11 +342,11 @@ window.Quarto = {
       <span class="s2s-ig-meta"><span class="s2s-num">No. 36</span> World</span>
       <strong class="s2s-ig-title">A year of fire seen from space</strong>
       <span class="s2s-ig-src">Data: NASA FIRMS</span>
-      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/36_world_fire_year.png" target="_blank" rel="noopener">Download PNG</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/36_world_fire_year.mp4" target="_blank" rel="noopener">MP4</a></span>
+      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/36_world_fire_year.png" target="_blank" rel="noopener">Download PNG</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/36_world_fire_year.mp4" target="_blank" rel="noopener">MP4</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/36_world_fire_year_fineline_reddit.png" target="_blank" rel="noopener">Fine lines</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/36_world_fire_year_bold_reddit.png" target="_blank" rel="noopener">Bold blocks</a></span>
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="World" data-topic="People and travel" data-keywords="" data-kind="Map" data-index="9">
+  <article class="s2s-ig" data-place="World" data-topic="People and travel" data-keywords="" data-kind="Map" data-index="10">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/35_half_of_humanity.png" target="_blank" rel="noopener" aria-label="Half the world lives in this circle (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/35_half_of_humanity.jpg" alt="" loading="lazy" width="640" height="640">
       
@@ -342,11 +355,11 @@ window.Quarto = {
       <span class="s2s-ig-meta"><span class="s2s-num">No. 35</span> World</span>
       <strong class="s2s-ig-title">Half the world lives in this circle</strong>
       <span class="s2s-ig-src">Data: GHSL (CC BY 4.0)</span>
-      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/35_half_of_humanity.png" target="_blank" rel="noopener">Download PNG</a></span>
+      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/35_half_of_humanity.png" target="_blank" rel="noopener">Download PNG</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/35_half_of_humanity_fineline_reddit.png" target="_blank" rel="noopener">Fine lines</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/35_half_of_humanity_bold_reddit.png" target="_blank" rel="noopener">Bold blocks</a></span>
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="World" data-topic="Weather and sky" data-keywords="hurricanes typhoons" data-kind="Animation" data-index="10">
+  <article class="s2s-ig" data-place="World" data-topic="Weather and sky" data-keywords="hurricanes typhoons" data-kind="Animation" data-index="11">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/34_world_cyclones.png" target="_blank" rel="noopener" aria-label="Storm season goes around the world (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/34_world_cyclones.jpg" alt="" loading="lazy" width="640" height="640">
       <span class="s2s-ig-play">Animation</span>
@@ -359,7 +372,7 @@ window.Quarto = {
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="World" data-topic="Earth and land" data-keywords="quakes" data-kind="Animation" data-index="11">
+  <article class="s2s-ig" data-place="World" data-topic="Earth and land" data-keywords="quakes" data-kind="Animation" data-index="12">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/33_world_earthquakes.png" target="_blank" rel="noopener" aria-label="26 years of big earthquakes (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/33_world_earthquakes.jpg" alt="" loading="lazy" width="640" height="640">
       <span class="s2s-ig-play">Animation</span>
@@ -368,11 +381,11 @@ window.Quarto = {
       <span class="s2s-ig-meta"><span class="s2s-num">No. 33</span> World</span>
       <strong class="s2s-ig-title">26 years of big earthquakes</strong>
       <span class="s2s-ig-src">Data: USGS ANSS ComCat</span>
-      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/33_world_earthquakes.png" target="_blank" rel="noopener">Download PNG</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/33_world_earthquakes.mp4" target="_blank" rel="noopener">MP4</a></span>
+      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/33_world_earthquakes.png" target="_blank" rel="noopener">Download PNG</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/33_world_earthquakes.mp4" target="_blank" rel="noopener">MP4</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/33_world_earthquakes_bold_reddit.png" target="_blank" rel="noopener">Bold blocks</a></span>
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="Canada" data-topic="People and travel" data-keywords="" data-kind="Chart" data-index="12">
+  <article class="s2s-ig" data-place="Canada" data-topic="People and travel" data-keywords="" data-kind="Chart" data-index="13">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/32_montreal_bike_year.png" target="_blank" rel="noopener" aria-label="A year of bikes in Montréal (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/32_montreal_bike_year.jpg" alt="" loading="lazy" width="640" height="640">
       
@@ -381,11 +394,11 @@ window.Quarto = {
       <span class="s2s-ig-meta"><span class="s2s-num">No. 32</span> Canada</span>
       <strong class="s2s-ig-title">A year of bikes in Montréal</strong>
       <span class="s2s-ig-src">Data: Ville de Montréal (CC BY 4.0)</span>
-      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/32_montreal_bike_year.png" target="_blank" rel="noopener">Download PNG</a></span>
+      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/32_montreal_bike_year.png" target="_blank" rel="noopener">Download PNG</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/32_montreal_bike_year_fineline_reddit.png" target="_blank" rel="noopener">Fine lines</a></span>
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="Canada" data-topic="People and travel" data-keywords="" data-kind="Map" data-index="13">
+  <article class="s2s-ig" data-place="Canada" data-topic="People and travel" data-keywords="" data-kind="Map" data-index="14">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/31_bike_commuting.png" target="_blank" rel="noopener" aria-label="Victoria is Canada's bike capital (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/31_bike_commuting.jpg" alt="" loading="lazy" width="640" height="640">
       
@@ -394,11 +407,11 @@ window.Quarto = {
       <span class="s2s-ig-meta"><span class="s2s-num">No. 31</span> Canada</span>
       <strong class="s2s-ig-title">Victoria is Canada's bike capital</strong>
       <span class="s2s-ig-src">Data: Statistics Canada 2021 Census</span>
-      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/31_bike_commuting.png" target="_blank" rel="noopener">Download PNG</a></span>
+      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/31_bike_commuting.png" target="_blank" rel="noopener">Download PNG</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/31_bike_commuting_fineline_reddit.png" target="_blank" rel="noopener">Fine lines</a></span>
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="Canada" data-topic="Weather and sky" data-keywords="" data-kind="Map" data-index="14">
+  <article class="s2s-ig" data-place="Canada" data-topic="Weather and sky" data-keywords="" data-kind="Map" data-index="15">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/30_dark_skies.png" target="_blank" rel="noopener" aria-label="Canada at night is almost all dark (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/30_dark_skies.jpg" alt="" loading="lazy" width="640" height="640">
       
@@ -411,7 +424,7 @@ window.Quarto = {
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="Canada" data-topic="Earth and land" data-keywords="" data-kind="Map" data-index="15">
+  <article class="s2s-ig" data-place="Canada" data-topic="Earth and land" data-keywords="" data-kind="Map" data-index="16">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/29_road_distance.png" target="_blank" rel="noopener" aria-label="Most of Canada is far from any road (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/29_road_distance.jpg" alt="" loading="lazy" width="640" height="640">
       
@@ -420,11 +433,11 @@ window.Quarto = {
       <span class="s2s-ig-meta"><span class="s2s-num">No. 29</span> Canada</span>
       <strong class="s2s-ig-title">Most of Canada is far from any road</strong>
       <span class="s2s-ig-src">Data: National Road Network (OGL-Canada)</span>
-      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/29_road_distance.png" target="_blank" rel="noopener">Download PNG</a></span>
+      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/29_road_distance.png" target="_blank" rel="noopener">Download PNG</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/29_road_distance_bold_reddit.png" target="_blank" rel="noopener">Bold blocks</a></span>
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="Canada" data-topic="Earth and land" data-keywords="" data-kind="Map" data-index="16">
+  <article class="s2s-ig" data-place="Canada" data-topic="Earth and land" data-keywords="" data-kind="Map" data-index="17">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/28_protected_areas.png" target="_blank" rel="noopener" aria-label="14% of Canada's land is conserved (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/28_protected_areas.jpg" alt="" loading="lazy" width="640" height="640">
       
@@ -433,11 +446,11 @@ window.Quarto = {
       <span class="s2s-ig-meta"><span class="s2s-num">No. 28</span> Canada</span>
       <strong class="s2s-ig-title">14% of Canada's land is conserved</strong>
       <span class="s2s-ig-src">Data: CPCAD 2025 (OGL-Canada)</span>
-      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/28_protected_areas.png" target="_blank" rel="noopener">Download PNG</a></span>
+      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/28_protected_areas.png" target="_blank" rel="noopener">Download PNG</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/28_protected_areas_fineline_reddit.png" target="_blank" rel="noopener">Fine lines</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/28_protected_areas_bold_reddit.png" target="_blank" rel="noopener">Bold blocks</a></span>
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="World" data-topic="Wildlife" data-keywords="birds migration" data-kind="Animation" data-index="17">
+  <article class="s2s-ig" data-place="World" data-topic="Wildlife" data-keywords="birds migration" data-kind="Animation" data-index="18">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/27_swallow_hemispheres.png" target="_blank" rel="noopener" aria-label="Barn swallows swap hemispheres (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/27_swallow_hemispheres.jpg" alt="" loading="lazy" width="640" height="640">
       <span class="s2s-ig-play">Animation</span>
@@ -450,7 +463,7 @@ window.Quarto = {
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="World" data-topic="Wildlife" data-keywords="birds migration shorebirds" data-kind="Animation" data-index="18">
+  <article class="s2s-ig" data-place="World" data-topic="Wildlife" data-keywords="birds migration shorebirds" data-kind="Animation" data-index="19">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/26_sandpiper_flyway.png" target="_blank" rel="noopener" aria-label="The western sandpiper's flyway (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/26_sandpiper_flyway.jpg" alt="" loading="lazy" width="640" height="640">
       <span class="s2s-ig-play">Animation</span>
@@ -463,7 +476,7 @@ window.Quarto = {
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="World" data-topic="Wildlife" data-keywords="birds migration" data-kind="Animation" data-index="19">
+  <article class="s2s-ig" data-place="World" data-topic="Wildlife" data-keywords="birds migration" data-kind="Animation" data-index="20">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/25_hummingbird_loop.png" target="_blank" rel="noopener" aria-label="The rufous hummingbird's year (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/25_hummingbird_loop.jpg" alt="" loading="lazy" width="640" height="640">
       <span class="s2s-ig-play">Animation</span>
@@ -472,11 +485,11 @@ window.Quarto = {
       <span class="s2s-ig-meta"><span class="s2s-num">No. 25</span> World</span>
       <strong class="s2s-ig-title">The rufous hummingbird's year</strong>
       <span class="s2s-ig-src">Data: GBIF.org (CC BY and CC0)</span>
-      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/25_hummingbird_loop.png" target="_blank" rel="noopener">Download PNG</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/25_hummingbird_loop.mp4" target="_blank" rel="noopener">MP4</a></span>
+      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/25_hummingbird_loop.png" target="_blank" rel="noopener">Download PNG</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/25_hummingbird_loop.mp4" target="_blank" rel="noopener">MP4</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/25_hummingbird_loop_fineline_reddit.png" target="_blank" rel="noopener">Fine lines</a></span>
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="Canada" data-topic="People and travel" data-keywords="" data-kind="Map" data-index="20">
+  <article class="s2s-ig" data-place="Canada" data-topic="People and travel" data-keywords="" data-kind="Map" data-index="21">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/24_half_south_of_line.png" target="_blank" rel="noopener" aria-label="Half of Canadians live south of 45.6°N (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/24_half_south_of_line.jpg" alt="" loading="lazy" width="640" height="640">
       
@@ -489,7 +502,7 @@ window.Quarto = {
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="Canada" data-topic="Rivers and lakes" data-keywords="" data-kind="Map" data-index="21">
+  <article class="s2s-ig" data-place="Canada" data-topic="Rivers and lakes" data-keywords="" data-kind="Map" data-index="22">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/23_canada_lakes.png" target="_blank" rel="noopener" aria-label="Most of the world's lakes are in Canada (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/23_canada_lakes.jpg" alt="" loading="lazy" width="640" height="640">
       
@@ -498,11 +511,11 @@ window.Quarto = {
       <span class="s2s-ig-meta"><span class="s2s-num">No. 23</span> Canada</span>
       <strong class="s2s-ig-title">Most of the world's lakes are in Canada</strong>
       <span class="s2s-ig-src">Data: HydroLAKES (Messager et al. 2016)</span>
-      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/23_canada_lakes.png" target="_blank" rel="noopener">Download PNG</a></span>
+      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/23_canada_lakes.png" target="_blank" rel="noopener">Download PNG</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/23_canada_lakes_fineline_reddit.png" target="_blank" rel="noopener">Fine lines</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/23_canada_lakes_bold_reddit.png" target="_blank" rel="noopener">Bold blocks</a></span>
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="World" data-topic="Rivers and lakes" data-keywords="" data-kind="Map" data-index="22">
+  <article class="s2s-ig" data-place="World" data-topic="Rivers and lakes" data-keywords="" data-kind="Map" data-index="23">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/22_world_rivers_ocean.png" target="_blank" rel="noopener" aria-label="Where the world's rivers meet the sea (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/22_world_rivers_ocean.jpg" alt="" loading="lazy" width="640" height="640">
       
@@ -511,11 +524,11 @@ window.Quarto = {
       <span class="s2s-ig-meta"><span class="s2s-num">No. 22</span> World</span>
       <strong class="s2s-ig-title">Where the world's rivers meet the sea</strong>
       <span class="s2s-ig-src">Data: HydroRIVERS (Lehner and Grill 2013)</span>
-      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/22_world_rivers_ocean.png" target="_blank" rel="noopener">Download PNG</a></span>
+      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/22_world_rivers_ocean.png" target="_blank" rel="noopener">Download PNG</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/22_world_rivers_ocean_bold_reddit.png" target="_blank" rel="noopener">Bold blocks</a></span>
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="Canada" data-topic="Weather and sky" data-keywords="" data-kind="Animation" data-index="23">
+  <article class="s2s-ig" data-place="Canada" data-topic="Weather and sky" data-keywords="" data-kind="Animation" data-index="24">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/21_daylight_year.png" target="_blank" rel="noopener" aria-label="A year of daylight across Canada (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/21_daylight_year.jpg" alt="" loading="lazy" width="640" height="640">
       <span class="s2s-ig-play">Animation</span>
@@ -524,11 +537,11 @@ window.Quarto = {
       <span class="s2s-ig-meta"><span class="s2s-num">No. 21</span> Canada</span>
       <strong class="s2s-ig-title">A year of daylight across Canada</strong>
       <span class="s2s-ig-src">Data: Calculated from sun position; Natural Earth</span>
-      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/21_daylight_year.png" target="_blank" rel="noopener">Download PNG</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/21_daylight_year.mp4" target="_blank" rel="noopener">MP4</a></span>
+      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/21_daylight_year.png" target="_blank" rel="noopener">Download PNG</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/21_daylight_year.mp4" target="_blank" rel="noopener">MP4</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/21_daylight_year_fineline_reddit.png" target="_blank" rel="noopener">Fine lines</a></span>
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="World" data-topic="Sea and ice" data-keywords="climate" data-kind="Animation" data-index="24">
+  <article class="s2s-ig" data-place="World" data-topic="Sea and ice" data-keywords="climate" data-kind="Animation" data-index="25">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/20_sea_ice_spiral.png" target="_blank" rel="noopener" aria-label="Arctic sea ice, one loop per year (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/20_sea_ice_spiral.jpg" alt="" loading="lazy" width="640" height="640">
       <span class="s2s-ig-play">Animation</span>
@@ -537,11 +550,11 @@ window.Quarto = {
       <span class="s2s-ig-meta"><span class="s2s-num">No. 20</span> World</span>
       <strong class="s2s-ig-title">Arctic sea ice, one loop per year</strong>
       <span class="s2s-ig-src">Data: NSIDC Sea Ice Index</span>
-      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/20_sea_ice_spiral.png" target="_blank" rel="noopener">Download PNG</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/20_sea_ice_spiral.mp4" target="_blank" rel="noopener">MP4</a></span>
+      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/20_sea_ice_spiral.png" target="_blank" rel="noopener">Download PNG</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/20_sea_ice_spiral.mp4" target="_blank" rel="noopener">MP4</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/20_sea_ice_spiral_fineline_reddit.png" target="_blank" rel="noopener">Fine lines</a></span>
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="BC" data-topic="Fire" data-keywords="" data-kind="Animation" data-index="25">
+  <article class="s2s-ig" data-place="BC" data-topic="Fire" data-keywords="" data-kind="Animation" data-index="26">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/19_bc_wildfire_animation.png" target="_blank" rel="noopener" aria-label="Every BC wildfire, one year at a time (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/19_bc_wildfire_animation.jpg" alt="" loading="lazy" width="640" height="640">
       <span class="s2s-ig-play">Animation</span>
@@ -554,7 +567,7 @@ window.Quarto = {
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="World" data-topic="Sea and ice" data-keywords="climate ocean" data-kind="Map" data-index="26">
+  <article class="s2s-ig" data-place="World" data-topic="Sea and ice" data-keywords="climate ocean" data-kind="Map" data-index="27">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/18_ocean_temperature_2026.png" target="_blank" rel="noopener" aria-label="Where the sea ran warm in 2026 (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/18_ocean_temperature_2026.jpg" alt="" loading="lazy" width="640" height="640">
       
@@ -567,7 +580,7 @@ window.Quarto = {
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="World" data-topic="Sea and ice" data-keywords="climate" data-kind="Map" data-index="27">
+  <article class="s2s-ig" data-place="World" data-topic="Sea and ice" data-keywords="climate" data-kind="Map" data-index="28">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/17_arctic_sea_ice.png" target="_blank" rel="noopener" aria-label="Arctic sea ice, 1979 vs 2026 (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/17_arctic_sea_ice.jpg" alt="" loading="lazy" width="640" height="640">
       
@@ -580,7 +593,7 @@ window.Quarto = {
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="Canada" data-topic="Rivers and lakes" data-keywords="" data-kind="Map" data-index="28">
+  <article class="s2s-ig" data-place="Canada" data-topic="Rivers and lakes" data-keywords="" data-kind="Map" data-index="29">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/16_canada_rivers_ocean.png" target="_blank" rel="noopener" aria-label="Canada's rivers meet the sea (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/16_canada_rivers_ocean.jpg" alt="" loading="lazy" width="640" height="640">
       
@@ -589,11 +602,11 @@ window.Quarto = {
       <span class="s2s-ig-meta"><span class="s2s-num">No. 16</span> Canada</span>
       <strong class="s2s-ig-title">Canada's rivers meet the sea</strong>
       <span class="s2s-ig-src">Data: HydroRIVERS (Lehner and Grill 2013)</span>
-      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/16_canada_rivers_ocean.png" target="_blank" rel="noopener">Download PNG</a></span>
+      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/16_canada_rivers_ocean.png" target="_blank" rel="noopener">Download PNG</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/16_canada_rivers_ocean_bold_reddit.png" target="_blank" rel="noopener">Bold blocks</a></span>
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="BC" data-topic="Weather and sky" data-keywords="" data-kind="Map" data-index="29">
+  <article class="s2s-ig" data-place="BC" data-topic="Weather and sky" data-keywords="" data-kind="Map" data-index="30">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/15_white_christmas_bc.png" target="_blank" rel="noopener" aria-label="Will it be a white Christmas? (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/15_white_christmas_bc.jpg" alt="" loading="lazy" width="640" height="640">
       
@@ -606,7 +619,7 @@ window.Quarto = {
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="Canada" data-topic="Weather and sky" data-keywords="" data-kind="Map" data-index="30">
+  <article class="s2s-ig" data-place="Canada" data-topic="Weather and sky" data-keywords="" data-kind="Map" data-index="31">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/11_solstice_daylight_canada.png" target="_blank" rel="noopener" aria-label="Daylight on the shortest day (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/11_solstice_daylight_canada.jpg" alt="" loading="lazy" width="640" height="640">
       
@@ -615,11 +628,11 @@ window.Quarto = {
       <span class="s2s-ig-meta"><span class="s2s-num">No. 11</span> Canada</span>
       <strong class="s2s-ig-title">Daylight on the shortest day</strong>
       <span class="s2s-ig-src">Data: Calculated from sun position; Natural Earth</span>
-      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/11_solstice_daylight_canada.png" target="_blank" rel="noopener">Download PNG</a></span>
+      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/11_solstice_daylight_canada.png" target="_blank" rel="noopener">Download PNG</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/11_solstice_daylight_canada_fineline_reddit.png" target="_blank" rel="noopener">Fine lines</a></span>
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="BC" data-topic="People and travel" data-keywords="" data-kind="Map" data-index="31">
+  <article class="s2s-ig" data-place="BC" data-topic="People and travel" data-keywords="" data-kind="Map" data-index="32">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/09_how_big_is_bc.png" target="_blank" rel="noopener" aria-label="How big is BC? (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/09_how_big_is_bc.jpg" alt="" loading="lazy" width="640" height="640">
       
@@ -632,7 +645,7 @@ window.Quarto = {
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="BC" data-topic="Sea and ice" data-keywords="" data-kind="Chart" data-index="32">
+  <article class="s2s-ig" data-place="BC" data-topic="Sea and ice" data-keywords="" data-kind="Chart" data-index="33">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/06_lightstation_stripes.png" target="_blank" rel="noopener" aria-label="A century of BC sea temperatures (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/06_lightstation_stripes.jpg" alt="" loading="lazy" width="640" height="640">
       
@@ -641,11 +654,11 @@ window.Quarto = {
       <span class="s2s-ig-meta"><span class="s2s-num">No. 06</span> BC</span>
       <strong class="s2s-ig-title">A century of BC sea temperatures</strong>
       <span class="s2s-ig-src">Data: DFO via CIOOS Pacific (OGL-Canada)</span>
-      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/06_lightstation_stripes.png" target="_blank" rel="noopener">Download PNG</a></span>
+      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/06_lightstation_stripes.png" target="_blank" rel="noopener">Download PNG</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/06_lightstation_stripes_fineline_reddit.png" target="_blank" rel="noopener">Fine lines</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/06_lightstation_stripes_bold_reddit.png" target="_blank" rel="noopener">Bold blocks</a></span>
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="BC" data-topic="Fire" data-keywords="" data-kind="Map" data-index="33">
+  <article class="s2s-ig" data-place="BC" data-topic="Fire" data-keywords="" data-kind="Map" data-index="34">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/04_every_bc_wildfire.png" target="_blank" rel="noopener" aria-label="Every BC wildfire mapped since 1917 (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/04_every_bc_wildfire.jpg" alt="" loading="lazy" width="640" height="640">
       
@@ -654,11 +667,11 @@ window.Quarto = {
       <span class="s2s-ig-meta"><span class="s2s-num">No. 04</span> BC</span>
       <strong class="s2s-ig-title">Every BC wildfire mapped since 1917</strong>
       <span class="s2s-ig-src">Data: BC Wildfire Service (OGL-BC)</span>
-      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/04_every_bc_wildfire.png" target="_blank" rel="noopener">Download PNG</a></span>
+      <span class="s2s-ig-links"><a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/04_every_bc_wildfire.png" target="_blank" rel="noopener">Download PNG</a> · <a href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/04_every_bc_wildfire_bold_reddit.png" target="_blank" rel="noopener">Bold blocks</a></span>
     </div>
   </article>
 
-  <article class="s2s-ig" data-place="BC" data-topic="People and travel" data-keywords="" data-kind="Map" data-index="34">
+  <article class="s2s-ig" data-place="BC" data-topic="People and travel" data-keywords="" data-kind="Map" data-index="35">
     <a class="s2s-ig-img" href="https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/01_smaller_than_vancouver_island.png" target="_blank" rel="noopener" aria-label="59 countries are smaller than Vancouver Island (full-size PNG, opens in a new tab)">
       <img src="./assets/infographics/01_smaller_than_vancouver_island.jpg" alt="" loading="lazy" width="640" height="640">
       

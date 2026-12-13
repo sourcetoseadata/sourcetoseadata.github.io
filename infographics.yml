@@ -10,6 +10,19 @@
 #   source   short data credit; the full credits are printed on the image
 #   image    square web cover in assets/infographics/ (JPEG, 640 px)
 #   png, mp4 full-size files, attached to a GitHub release to keep the repo small
+#   fineline, bold  optional extra versions of the same graphic (fine-line and bold-blocks
+#            Reddit cards), also on the release; each adds a download link
+
+- title: "The Fraser, source to sea"
+  num: "45"
+  place: BC
+  topic: "Rivers and lakes"
+  kind: Map
+  keywords: "Fraser River polyptych mural nine posts"
+  source: "HydroRIVERS; Natural Earth"
+  image: /assets/infographics/45_fraser_mural.jpg
+  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/45_fraser_mural_grid.png
+  fineline: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/45_fraser_mural_fineline_reddit.png
 
 - title: "The world's longest flights"
   num: "44"
@@ -46,6 +59,8 @@
   source: "Global Forest Watch via OWID"
   image: /assets/infographics/41_tree_cover_loss.jpg
   png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/41_tree_cover_loss.png
+  fineline: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/41_tree_cover_loss_fineline_reddit.png
+  bold: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/41_tree_cover_loss_bold_reddit.png
 
 - title: "6,000 years of big eruptions"
   num: "40"
@@ -65,6 +80,7 @@
   source: "NASA Black Marble"
   image: /assets/infographics/39_world_at_night.jpg
   png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/39_world_at_night.png
+  bold: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/39_world_at_night_bold_reddit.png
 
 - title: "The Arctic tern goes pole to pole"
   num: "38"
@@ -85,6 +101,7 @@
   image: /assets/infographics/37_snow_cover_year.jpg
   png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/37_snow_cover_year.png
   mp4: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/37_snow_cover_year.mp4
+  fineline: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/37_snow_cover_year_fineline_reddit.png
 
 - title: "A year of fire seen from space"
   num: "36"
@@ -95,6 +112,8 @@
   image: /assets/infographics/36_world_fire_year.jpg
   png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/36_world_fire_year.png
   mp4: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/36_world_fire_year.mp4
+  fineline: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/36_world_fire_year_fineline_reddit.png
+  bold: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/36_world_fire_year_bold_reddit.png
 
 - title: "Half the world lives in this circle"
   num: "35"
@@ -104,6 +123,8 @@
   source: "GHSL (CC BY 4.0)"
   image: /assets/infographics/35_half_of_humanity.jpg
   png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/35_half_of_humanity.png
+  fineline: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/35_half_of_humanity_fineline_reddit.png
+  bold: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/35_half_of_humanity_bold_reddit.png
 
 - title: "Storm season goes around the world"
   num: "34"
@@ -126,6 +147,7 @@
   image: /assets/infographics/33_world_earthquakes.jpg
   png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/33_world_earthquakes.png
   mp4: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/33_world_earthquakes.mp4
+  bold: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/33_world_earthquakes_bold_reddit.png
 
 - title: "A year of bikes in Montréal"
   num: "32"
@@ -135,6 +157,7 @@
   source: "Ville de Montréal (CC BY 4.0)"
   image: /assets/infographics/32_montreal_bike_year.jpg
   png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/32_montreal_bike_year.png
+  fineline: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/32_montreal_bike_year_fineline_reddit.png
 
 - title: "Victoria is Canada's bike capital"
   num: "31"
@@ -144,6 +167,7 @@
   source: "Statistics Canada 2021 Census"
   image: /assets/infographics/31_bike_commuting.jpg
   png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/31_bike_commuting.png
+  fineline: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/31_bike_commuting_fineline_reddit.png
 
 - title: "Canada at night is almost all dark"
   num: "30"
@@ -162,6 +186,7 @@
   source: "National Road Network (OGL-Canada)"
   image: /assets/infographics/29_road_distance.jpg
   png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/29_road_distance.png
+  bold: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/29_road_distance_bold_reddit.png
 
 - title: "14% of Canada's land is conserved"
   num: "28"
@@ -171,6 +196,8 @@
   source: "CPCAD 2025 (OGL-Canada)"
   image: /assets/infographics/28_protected_areas.jpg
   png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/28_protected_areas.png
+  fineline: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/28_protected_areas_fineline_reddit.png
+  bold: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/28_protected_areas_bold_reddit.png
 
 - title: "Barn swallows swap hemispheres"
   num: "27"
@@ -204,6 +231,7 @@
   image: /assets/infographics/25_hummingbird_loop.jpg
   png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/25_hummingbird_loop.png
   mp4: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/25_hummingbird_loop.mp4
+  fineline: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/25_hummingbird_loop_fineline_reddit.png
 
 - title: "Half of Canadians live south of 45.6°N"
   num: "24"
@@ -222,6 +250,8 @@
   source: "HydroLAKES (Messager et al. 2016)"
   image: /assets/infographics/23_canada_lakes.jpg
   png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/23_canada_lakes.png
+  fineline: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/23_canada_lakes_fineline_reddit.png
+  bold: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/23_canada_lakes_bold_reddit.png
 
 - title: "Where the world's rivers meet the sea"
   num: "22"
@@ -231,6 +261,7 @@
   source: "HydroRIVERS (Lehner and Grill 2013)"
   image: /assets/infographics/22_world_rivers_ocean.jpg
   png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/22_world_rivers_ocean.png
+  bold: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/22_world_rivers_ocean_bold_reddit.png
 
 - title: "A year of daylight across Canada"
   num: "21"
@@ -241,6 +272,7 @@
   image: /assets/infographics/21_daylight_year.jpg
   png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/21_daylight_year.png
   mp4: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/21_daylight_year.mp4
+  fineline: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/21_daylight_year_fineline_reddit.png
 
 - title: "Arctic sea ice, one loop per year"
   num: "20"
@@ -252,6 +284,7 @@
   image: /assets/infographics/20_sea_ice_spiral.jpg
   png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/20_sea_ice_spiral.png
   mp4: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/20_sea_ice_spiral.mp4
+  fineline: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/20_sea_ice_spiral_fineline_reddit.png
 
 - title: "Every BC wildfire, one year at a time"
   num: "19"
@@ -291,6 +324,7 @@
   source: "HydroRIVERS (Lehner and Grill 2013)"
   image: /assets/infographics/16_canada_rivers_ocean.jpg
   png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/16_canada_rivers_ocean.png
+  bold: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/16_canada_rivers_ocean_bold_reddit.png
 
 - title: "Will it be a white Christmas?"
   num: "15"
@@ -309,6 +343,7 @@
   source: "Calculated from sun position; Natural Earth"
   image: /assets/infographics/11_solstice_daylight_canada.jpg
   png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/11_solstice_daylight_canada.png
+  fineline: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/11_solstice_daylight_canada_fineline_reddit.png
 
 - title: "How big is BC?"
   num: "09"
@@ -327,6 +362,8 @@
   source: "DFO via CIOOS Pacific (OGL-Canada)"
   image: /assets/infographics/06_lightstation_stripes.jpg
   png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/06_lightstation_stripes.png
+  fineline: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/06_lightstation_stripes_fineline_reddit.png
+  bold: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/06_lightstation_stripes_bold_reddit.png
 
 - title: "Every BC wildfire mapped since 1917"
   num: "04"
@@ -336,6 +373,7 @@
   source: "BC Wildfire Service (OGL-BC)"
   image: /assets/infographics/04_every_bc_wildfire.jpg
   png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/04_every_bc_wildfire.png
+  bold: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/04_every_bc_wildfire_bold_reddit.png
 
 - title: "59 countries are smaller than Vancouver Island"
   num: "01"
