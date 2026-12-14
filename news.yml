@@ -11,6 +11,13 @@
 # Press coverage: title "In the news: <topic>", a description that names the
 # outlet and what it reported, the article link as path, and the project's motif.
 
+- title: "New project: danger rated, avalanche deaths in BC"
+  date: 2026-12-13
+  description: "Fatal avalanches in BC from 2011/12 to 2025/26 compared with the forecast danger rating that day, with rates and rate ratios by danger level, from Avalanche Canada data."
+  path: https://emmabranch.github.io/bc-avalanche-deaths/
+  motif: shovel-axe
+  ink: tomato
+
 - title: "Bike recall surveillance now updates monthly"
   date: 2026-12-13
   description: "New US and Canadian recall notices are added each month, reviewed before they are published, and checked for unusual counts, with a flag history on the Signals page."

@@ -4,7 +4,7 @@
 #   description  one line, plain and factual (matches the portfolio hub)
 #   path         link to the live project
 #   motif        file name in assets/motifs/, without .svg
-#   sheet        Source, People, Roads, River, or Sea (sets the group)
+#   sheet        Source, Snow, People, Roads, River, or Sea (sets the group)
 #   skills       for the skill filters; the first one shows on the card
 #   tools        shown in small print at the bottom of the card
 #   bg, tx       card background and text: the project's main colour
@@ -75,12 +75,24 @@
   description: "Odds of snow on Christmas morning at 211 BC places since 1955, how they have changed by decade, and a map to look up your town."
   path: https://emmabranch.github.io/bc-white-christmas/
   motif: xmas-tree
-  sheet: Source
+  sheet: Snow
   skills: [Analysis, Maps]
   tools: "R · Quarto · plotly · Leaflet"
   bg: "#9B0FA0"
   tx: "#FFFFFF"
   sb: "#8FE3FF"
+  st: "#111111"
+
+- title: "Danger rated: avalanche deaths in BC"
+  description: "Fatal avalanches in BC compared with the forecast danger rating, 2011/12 to 2025/26: rates and rate ratios by danger level, who, doing what, and where, from Avalanche Canada data."
+  path: https://emmabranch.github.io/bc-avalanche-deaths/
+  motif: shovel-axe
+  sheet: Snow
+  skills: [Analysis, Maps]
+  tools: "R · Quarto · plotly · Observable JS"
+  bg: "#A84000"
+  tx: "#FFFFFF"
+  sb: "#E6FF00"
   st: "#111111"
 
 - title: "REDCap starter kit"
