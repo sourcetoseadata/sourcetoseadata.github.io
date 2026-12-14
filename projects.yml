@@ -143,6 +143,18 @@
   sb: "#FF7A1A"
   st: "#111111"
 
+- title: "Measles in Canada"
+  description: "Canada's 2024 to 2026 measles outbreak and the 12-month clock to regain elimination status, from PHAC surveillance data."
+  path: https://emmabranch.github.io/canada-measles-clock/
+  motif: plague-doctor
+  sheet: People
+  skills: [Analysis, Dashboards]
+  tools: "R · Quarto · JavaScript · GitHub Actions"
+  bg: "#8B1E7E"
+  tx: "#FFFFFF"
+  sb: "#4FE0B6"
+  st: "#111111"
+
 - title: "Bike recall surveillance"
   description: "Every bicycle, e-bike, and component recall in the US and Canada since 2000, read like surveillance data and updated monthly."
   path: https://emmabranch.github.io/bike-recall-surveillance/

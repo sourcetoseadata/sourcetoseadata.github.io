@@ -11,6 +11,13 @@
 # Press coverage: title "In the news: <topic>", a description that names the
 # outlet and what it reported, the article link as path, and the project's motif.
 
+- title: "New project: measles in Canada"
+  date: 2026-12-13
+  description: "Canada's 2024 to 2026 measles outbreak, from PHAC surveillance data, with a live clock to the date Canada could regain measles elimination status."
+  path: https://emmabranch.github.io/canada-measles-clock/
+  motif: plague-doctor
+  ink: lilac
+
 - title: "New project: danger rated, avalanche deaths in BC"
   date: 2026-12-13
   description: "Fatal avalanches in BC from 2011/12 to 2025/26 compared with the forecast danger rating that day, with rates and rate ratios by danger level, from Avalanche Canada data."
