@@ -11,6 +11,13 @@
 # Press coverage: title "In the news: <topic>", a description that names the
 # outlet and what it reported, the article link as path, and the project's motif.
 
+- title: "New project: where the years went"
+  date: 2026-12-13
+  description: "What moved life expectancy in Canada from 2019 to 2024, broken down by cause of death and by age, with a What if? calculator and a personal life table."
+  path: https://emmabranch.github.io/canada-life-expectancy/
+  motif: hourglass-gold
+  ink: pink
+
 - title: "New project: measles in Canada"
   date: 2026-12-13
   description: "Canada's 2024 to 2026 measles outbreak, from PHAC surveillance data, with a live clock to the date Canada could regain measles elimination status."

@@ -4,7 +4,7 @@
 #   description  one line, plain and factual (matches the portfolio hub)
 #   path         link to the live project
 #   motif        file name in assets/motifs/, without .svg
-#   sheet        Source, Snow, People, Roads, River, or Sea (sets the group)
+#   sheet        Source, Snow, People, Health, Roads, River, or Sea (sets the group)
 #   skills       for the skill filters; the first one shows on the card
 #   tools        shown in small print at the bottom of the card
 #   bg, tx       card background and text: the project's main colour
@@ -123,7 +123,7 @@
   description: "Sex differences in recorded rates of 21 chronic conditions, for every province and territory, 2000 to 2024."
   path: https://emmabranch.github.io/chronic-disease-sex-gaps/
   motif: scales
-  sheet: People
+  sheet: Health
   skills: [Indicators, Dashboards]
   tools: "Python · Quarto · JavaScript"
   bg: "#FFE135"
@@ -147,12 +147,24 @@
   description: "Canada's 2024 to 2026 measles outbreak and the 12-month clock to regain elimination status, from PHAC surveillance data."
   path: https://emmabranch.github.io/canada-measles-clock/
   motif: plague-doctor
-  sheet: People
+  sheet: Health
   skills: [Analysis, Dashboards]
   tools: "R · Quarto · JavaScript · GitHub Actions"
   bg: "#8B1E7E"
   tx: "#FFFFFF"
   sb: "#4FE0B6"
+  st: "#111111"
+
+- title: "Where the years went"
+  description: "Life expectancy at birth in Canada was 82.2 years in 2019 and 82.2 again in 2024; this project breaks the changes since 2019 down by cause of death and by age, with a What if? calculator and a personal life table."
+  path: https://emmabranch.github.io/canada-life-expectancy/
+  motif: hourglass-gold
+  sheet: Health
+  skills: [Analysis, Dashboards]
+  tools: "R · Quarto · Observable Plot"
+  bg: "#E0002B"
+  tx: "#FFFFFF"
+  sb: "#FFB8DA"
   st: "#111111"
 
 - title: "Bike recall surveillance"
