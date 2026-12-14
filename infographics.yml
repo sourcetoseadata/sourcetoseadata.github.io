@@ -13,17 +13,6 @@
 #   fineline, bold  optional extra versions of the same graphic (fine-line and bold-blocks
 #            Reddit cards), also on the release; each adds a download link
 
-- title: "The Fraser, source to sea"
-  num: "45"
-  place: BC
-  topic: "Rivers and lakes"
-  kind: Map
-  keywords: "Fraser River polyptych mural nine posts"
-  source: "HydroRIVERS; Natural Earth"
-  image: /assets/infographics/45_fraser_mural.jpg
-  png: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/45_fraser_mural_grid.png
-  fineline: https://github.com/sourcetoseadata/sourcetoseadata.github.io/releases/download/infographics-2026-12/45_fraser_mural_fineline_reddit.png
-
 - title: "The world's longest flights"
   num: "44"
   place: World
