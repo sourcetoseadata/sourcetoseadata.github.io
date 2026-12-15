@@ -44,6 +44,11 @@ Both are served from this site (assets/fonts, SIL Open Font Licence), not from G
 - `.s2s-masthead`, `.s2s-wordmark`, `.s2s-motif-row`: homepage shop sign with the business name and one motif per live project (added 5 December 2026, option B on the "Source to Sea Data: homepage options" canvas). New projects go in the motif row and on a flash sheet.
 - `.s2s-prices`, `.s2s-price`: package list with sunflower price tags.
 
+## Hidden doors to undercurrent.ink
+- Small doors drawn by Emma lead to the poster gallery at undercurrent.ink. They are meant to be found, not advertised: no labels, no buttons.
+- Footer (every page): `.uc-door` link, 72 px wide, standing on the top edge of the footer at the right, in ballpoint blue on the page paper. Image strip `assets/uc-door/door_strip.webp` (16 frames); `assets/uc-door/uc-door.js` plays the frames on hover so the door opens, and on touch screens makes the first tap open the door and the second tap follow the link.
+- Other spots (planned): 404 page, last flash sheet tile, end of the motif row, About page.
+
 ## Motifs (assets/motifs/)
 
 Fell, dog rose, thistle, bumblebee, salmon, wave, jellyfish, coral, seal, and sparkle. Bold flash outlines, flat inks, and dotwork shading, drawn from Emma's tattoos. The dog rose is the logo mark.

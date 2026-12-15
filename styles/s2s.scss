@@ -593,3 +593,11 @@ p.s2s-flip-row { display: flex; }
 .s2s-finder .s2s-chips { margin: 0 0 0.6rem; }
 .s2s-chip .n { font-family: "Space Mono", monospace; font-size: 0.75rem; font-weight: 700; margin-left: 0.25rem; }
 .s2s-chip.s2s-anim[aria-pressed="true"] { background: $s2s-tomato; color: $s2s-ink; }
+
+/* Hidden door to undercurrent.ink: Em's arched door stands on top of the footer at the right.
+   One strip of 16 frames; assets/uc-door/uc-door.js plays them on hover so the door swings open and the river pours out. */
+.nav-footer { position: relative; }
+.uc-door { position: absolute; right: 32px; width: 72px; aspect-ratio: 160 / 186;
+  bottom: calc(100% - 72px * 186 / 160 * 0.22);                 /* the doorstep sits on the footer's top edge */
+  background: url("/assets/uc-door/door_strip.webp") 0 0 / 1600% 100% no-repeat; text-decoration: none; border: 0; z-index: 2; }
+.uc-door:focus-visible { outline: 1px dotted currentColor; outline-offset: 3px; }

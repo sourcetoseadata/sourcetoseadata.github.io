@@ -21,6 +21,8 @@ project:
     - assets/email/dog-rose-sig.png   # email signature logo, loaded from the live site
     - assets/email/signature-card.png  # boxed email signature card, loaded from the live site
     - resources/redcap-dictionary-template.csv
+    - assets/uc-door/door_strip.webp   # hidden door to undercurrent.ink (stands on the footer)
+    - assets/uc-door/uc-door.js
 
 website:
   title: "Source to Sea Data"
@@ -45,7 +47,7 @@ website:
   page-footer:
     left: "Emma Branch | Source to Sea Data"
     center: "[Privacy](/privacy.qmd)"
-    right: "British Columbia. Powered by R, SAS, and Cumbrian stubbornness."
+    right: 'British Columbia. Powered by R, SAS, and Cumbrian stubbornness. <a class="uc-door" href="https://undercurrent.ink" aria-label="A little door"></a>'
 
 format:
   html:
@@ -56,3 +58,5 @@ format:
     anchor-sections: false
     include-in-header:
       text: '<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">'
+    include-after-body:
+      text: '<script src="/assets/uc-door/uc-door.js"></script>'
