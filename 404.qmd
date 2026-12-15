@@ -1,0 +1,15 @@
+---
+pagetitle: "Page not found"
+---
+
+::: {.s2s-page-head .column-page .s2s-404}
+[404]{.s2s-sticker}
+
+# Wrong door
+
+::: {.lede}
+This page doesn't exist, or it has moved. Try the [homepage](/index.qmd) or [my work](/work.qmd).
+:::
+
+<a class="uc-house" href="https://undercurrent.ink" aria-label="A little door"><img src="/assets/uc-door/house_404.svg" alt="A small house drawn in blue ink, with coloured threads leaking out from under its front door"></a>
+:::

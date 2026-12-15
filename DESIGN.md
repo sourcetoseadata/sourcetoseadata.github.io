@@ -47,7 +47,8 @@ Both are served from this site (assets/fonts, SIL Open Font Licence), not from G
 ## Hidden doors to undercurrent.ink
 - Small doors drawn by Emma lead to the poster gallery at undercurrent.ink. They are meant to be found, not advertised: no labels, no buttons.
 - Footer (every page): `.uc-door` link, 72 px wide, standing on the top edge of the footer at the right, in ballpoint blue on the page paper. Image strip `assets/uc-door/door_strip.webp` (16 frames); `assets/uc-door/uc-door.js` plays the frames on hover so the door opens, and on touch screens makes the first tap open the door and the second tap follow the link.
-- Other spots (planned): 404 page, last flash sheet tile, end of the motif row, About page.
+- 404 page (`404.qmd`): Emma's house front with the river leaking out under the door (`assets/uc-door/house_404.svg`); the house links to undercurrent.ink.
+- Other spots (planned): last flash sheet tile, end of the motif row, About page.
 
 ## Motifs (assets/motifs/)
 

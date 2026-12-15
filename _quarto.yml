@@ -11,6 +11,7 @@ project:
     - news.qmd
     - infographics.qmd
     - privacy.qmd
+    - 404.qmd
     - resources/dmp-template.qmd
     - resources/redcap-starter-pack.qmd
     - resources/ethics-wording.qmd
@@ -23,9 +24,11 @@ project:
     - resources/redcap-dictionary-template.csv
     - assets/uc-door/door_strip.webp   # hidden door to undercurrent.ink (stands on the footer)
     - assets/uc-door/uc-door.js
+    - assets/uc-door/house_404.svg   # 404 page: Em's house front with the river leaking under the door
 
 website:
   title: "Source to Sea Data"
+  site-url: "https://sourcetoseadata.ca"   # lets Quarto make the 404 page's links absolute
   favicon: assets/favicon.png
   search: false
   navbar:

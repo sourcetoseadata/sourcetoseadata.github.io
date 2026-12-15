@@ -601,3 +601,9 @@ p.s2s-flip-row { display: flex; }
   bottom: calc(100% - 72px * 186 / 160 * 0.22);                 /* the doorstep sits on the footer's top edge */
   background: url("/assets/uc-door/door_strip.webp") 0 0 / 1600% 100% no-repeat; text-decoration: none; border: 0; z-index: 2; }
 .uc-door:focus-visible { outline: 1px dotted currentColor; outline-offset: 3px; }
+
+/* 404 page: Em's house front, with the river leaking out under the door. The house is a hidden door to undercurrent.ink. */
+.s2s-404 .uc-house { display: block; width: min(520px, 90%); margin: 1.5rem auto 0; border: 0; text-decoration: none; }
+.s2s-404 .uc-house img { width: 100%; height: auto; display: block; transition: transform .4s ease; }
+.s2s-404 .uc-house:hover img { transform: translateY(-3px) rotate(-.6deg); }
+@media (prefers-reduced-motion: reduce) { .s2s-404 .uc-house img { transition: none; } }
